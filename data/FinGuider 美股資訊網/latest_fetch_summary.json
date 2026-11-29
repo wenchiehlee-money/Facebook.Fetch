@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-11-28T08:50:36.750649+00:00",
+  "fetched_at_utc": "2026-11-29T08:37:19.667690+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "1640725741430900",
+    "1640481844788623"
+  ],
+  "new_markdown_files": [
+    "data/FinGuider 美股資訊網/2026-11-29_美股將進入每天交易-23-小時的時代.md",
+    "data/FinGuider 美股資訊網/2026-11-29_黃仁勳重返輝達後AI-股一度大漲但市場信心尚未完全恢復戴爾的-AI-伺服器積壓訂單再創新高股價在財報後卻依然走弱本週輪到高速互連與企業軟體公司發布業績市場正持續.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",
   "notes": [

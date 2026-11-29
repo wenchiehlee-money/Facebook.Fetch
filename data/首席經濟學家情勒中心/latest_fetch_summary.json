@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-11-28T08:51:13.889881+00:00",
+  "fetched_at_utc": "2026-11-29T08:38:04.891634+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "122137360671311439",
+    "122137281663311439"
+  ],
+  "new_markdown_files": [
+    "data/首席經濟學家情勒中心/2026-11-29_2027年AI進步不會變慢但是狂牛變慢牛本益比回歸合理區間.md",
+    "data/首席經濟學家情勒中心/2026-11-29_選舉選完了喔.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [

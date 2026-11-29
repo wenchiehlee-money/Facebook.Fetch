@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-11-28T08:50:47.033281+00:00",
+  "fetched_at_utc": "2026-11-29T08:37:31.096544+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1589339856573279",
-    "1589298599910738"
+    "1590494119791186"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-11-28_感恩節假期提振一下樂觀情緒1950年以來美股1011月均下跌共發生8次8次12月都上漲.md",
-    "data/美股探路客/2026-11-28_SPY本次回檔在黃金分割比例Fibonacci-0.382見到支撐昨天站回黃金比例0.618-下週挑戰關鍵的200日均線.md"
+    "data/美股探路客/2026-11-29_AI的傑文斯悖論Jevons-Paradox能否持續.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

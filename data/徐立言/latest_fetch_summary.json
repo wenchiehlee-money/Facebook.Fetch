@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-11-28T08:51:11.015351+00:00",
+  "fetched_at_utc": "2026-11-29T08:38:01.845496+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1440149291616554",
-    "1440090354955781",
-    "1440046211626862"
+    "1441107608187389",
+    "1441026858195464",
+    "1440428521588631"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-11-28_下週國會山莊見.md",
-    "data/徐立言/2026-11-28_股價彈信貸市場說不信.md",
-    "data/徐立言/2026-11-28_大家有沒有想過慈善一定要經過機構才算數我以前都是這樣想錢要經過基金會經過審核經過一層層人手才會落到真正需要的人手上這個才是穩妥的做法.md"
+    "data/徐立言/2026-11-29_新增-16.5-萬個職位但-196-萬人等了半年以上.md",
+    "data/徐立言/2026-11-29_當借錢的代價變成-13.md",
+    "data/徐立言/2026-11-28_1986年的一則廣告.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",

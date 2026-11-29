@@ -4,22 +4,22 @@ title: "Elon Musk 在 X 上宣布加碼，要送全美每位兒童兩股 SpaceX 
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02XTFy9S4dGtfrXM8zg6LpeM4kpSwa7M3uQLsxGYsmMZKZ11aEejCheFfRNbHcHtjSl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0TucnEGSGReqaPSbenHrDKw61G6zoCihMgXZsfzr4VgyejVurHSZdYCU58fu7DUsol&id=61573146584049"
 creation_time_utc: "2026-11-27T14:32:27+00:00"
-fetched_at_utc: "2026-11-28T08:50:50.333705+00:00"
+fetched_at_utc: "2026-11-29T08:37:34.061463+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/921896013_122207113868771552_3133833414554791736_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=a1eHaNZi4zsQ7kNvwHkeeUg&_nc_oc=AdqUPDRXWtjtR1GRMqDYRW4t_dYxXMpcYml1uMoQ_xuh1BwcwwMfhXGTKT2KqmA6LOE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=jJ_n0QuerPLzwGqdK-GiCw&_nc_ss=7932e&oh=00_AQV0OzL4Gta7RqOEbAaHbfJTCsrfZS56Nc0GZlrmg9DckA&oe=6B1060BE"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMlhURnk5UzRkR3RmclhNOHpnNkxwZU00a3BTd2E3TTN1UUxzeEdZc21NWktaMTFhRWVqQ2hlRmZSTmJIY0h0alNs"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/921896013_122207113868771552_3133833414554791736_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=a1eHaNZi4zsQ7kNvwF7KPb_&_nc_oc=Adq3bL8Ni9VTeIqt5bsjP7ofeoLVgMwxedAEglqcClG2A4l6ItJcEqnaLmZxJdltQ7c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=kNXCwhak5RNXH0XKWT0x_Q&_nc_ss=7932e&oh=00_AQUbPwbjH86HZ3hrQiq1a4rBB6PDyvkwbi_Frt5rxsx-Yw&oe=6B11B23E"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwVHVjbkVHU0dSZXFhUFNiZW5IckRLdzYxRzZ6b0NpaE1nWFpzZnpyNFZneWVqVnVySFNaZFlDVTU4ZnU3RFVzb2w="
 page_canonical_url: ""
 ---
 
 # Elon Musk 在 X 上宣布加碼，要送全美每位兒童兩股 SpaceX 股票，一股由公司出，一股由他個人出。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02XTFy9S4dGtfrXM8zg6LpeM4kpSwa7M3uQLsxGYsmMZKZ11aEejCheFfRNbHcHtjSl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0TucnEGSGReqaPSbenHrDKw61G6zoCihMgXZsfzr4VgyejVurHSZdYCU58fu7DUsol&id=61573146584049
 
-![Elon Musk 在 X 上宣布加碼，要送全美每位兒童兩股 SpaceX 股票，一股由公司出，一股由他個人出。](https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/921896013_122207113868771552_3133833414554791736_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=a1eHaNZi4zsQ7kNvwHkeeUg&_nc_oc=AdqUPDRXWtjtR1GRMqDYRW4t_dYxXMpcYml1uMoQ_xuh1BwcwwMfhXGTKT2KqmA6LOE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=jJ_n0QuerPLzwGqdK-GiCw&_nc_ss=7932e&oh=00_AQV0OzL4Gta7RqOEbAaHbfJTCsrfZS56Nc0GZlrmg9DckA&oe=6B1060BE)
+![Elon Musk 在 X 上宣布加碼，要送全美每位兒童兩股 SpaceX 股票，一股由公司出，一股由他個人出。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/921896013_122207113868771552_3133833414554791736_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=a1eHaNZi4zsQ7kNvwF7KPb_&_nc_oc=Adq3bL8Ni9VTeIqt5bsjP7ofeoLVgMwxedAEglqcClG2A4l6ItJcEqnaLmZxJdltQ7c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=kNXCwhak5RNXH0XKWT0x_Q&_nc_ss=7932e&oh=00_AQUbPwbjH86HZ3hrQiq1a4rBB6PDyvkwbi_Frt5rxsx-Yw&oe=6B11B23E)
 Elon Musk 在 X 上宣布加碼，要送全美每位兒童兩股 SpaceX 股票，一股由公司出，一股由他個人出。
  
 只看新聞標題，確實覺得他很大方。

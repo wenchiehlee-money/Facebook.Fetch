@@ -4,22 +4,22 @@ title: "警訊：Google、Meta開始稀釋股權籌資"
 page_title: ""
 requested_url: "https://www.facebook.com/iqvalue"
 final_url: "https://www.facebook.com/iqvalue"
-post_url: "https://www.facebook.com/iqvalue/posts/pfbid0aArG173aLn5BV7NHrhsUbtS5tcjh9Y7AxVF8p6Umx7sTxE5wY5YFPFftcUpqiNgCl"
+post_url: "https://www.facebook.com/iqvalue/posts/pfbid02dYLSd8QCNZug4HLe78hGoiAjPSDVhWqfwRFQF3RbHHQ9R31rKMopDFjqusoUEBhal"
 creation_time_utc: "2026-11-28T08:08:29+00:00"
-fetched_at_utc: "2026-11-28T08:51:20.062986+00:00"
+fetched_at_utc: "2026-11-29T08:38:12.825566+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/938104301_1615220643953046_7080913780823882799_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Zsko6wvrPa0Q7kNvwHxQ1RO&_nc_oc=AdqeerolVlMkgZQYIq_LKu9-0qovwEi07XYpgtmtPx6LR5q5oQPOcN00n8ZPQj75ICM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=K37-MtkPzwq8iULhP5Z6VA&_nc_ss=7932e&oh=00_AQXcvdw4a6cfDPCJ6FwPl3-4yjOUQb36GFVAXXUzRDQOnQ&oe=6B1057AB"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwYUFyRzE3M2FMbjVCVjdOSHJoc1VidFM1dGNqaDlZN0F4VkY4cDZVbXg3c1R4RTV3WTVZRlBGZnRjVXBxaU5nQ2w="
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938104301_1615220643953046_7080913780823882799_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Zsko6wvrPa0Q7kNvwGo1P7Q&_nc_oc=AdoSAj_58O7a-37aEl5oFvZM81tj5CFtpYmrrs3VvnmQm1Fz51xF3mEv-JLaD40cQBw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=TeiwyrgwOe6XBgVLtYyYLw&_nc_ss=7932e&oh=00_AQWF8phG_EGcAE23s3-T7fp8bFDo-KvBIaOxzJzcUM4Y_Q&oe=6B11A92B"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMmRZTFNkOFFDTlp1ZzRITGU3OGhHb2lBalBTRFZoV3Fmd1JGUUYzUmJISFE5UjMxcktNb3BERmpxdXNvVUVCaGFs"
 page_canonical_url: ""
 ---
 
 # 警訊：Google、Meta開始稀釋股權籌資
 
-原文連結: https://www.facebook.com/iqvalue/posts/pfbid0aArG173aLn5BV7NHrhsUbtS5tcjh9Y7AxVF8p6Umx7sTxE5wY5YFPFftcUpqiNgCl
+原文連結: https://www.facebook.com/iqvalue/posts/pfbid02dYLSd8QCNZug4HLe78hGoiAjPSDVhWqfwRFQF3RbHHQ9R31rKMopDFjqusoUEBhal
 
-![警訊：Google、Meta開始稀釋股權籌資](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/938104301_1615220643953046_7080913780823882799_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Zsko6wvrPa0Q7kNvwHxQ1RO&_nc_oc=AdqeerolVlMkgZQYIq_LKu9-0qovwEi07XYpgtmtPx6LR5q5oQPOcN00n8ZPQj75ICM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=K37-MtkPzwq8iULhP5Z6VA&_nc_ss=7932e&oh=00_AQXcvdw4a6cfDPCJ6FwPl3-4yjOUQb36GFVAXXUzRDQOnQ&oe=6B1057AB)
+![警訊：Google、Meta開始稀釋股權籌資](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938104301_1615220643953046_7080913780823882799_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Zsko6wvrPa0Q7kNvwGo1P7Q&_nc_oc=AdoSAj_58O7a-37aEl5oFvZM81tj5CFtpYmrrs3VvnmQm1Fz51xF3mEv-JLaD40cQBw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=TeiwyrgwOe6XBgVLtYyYLw&_nc_ss=7932e&oh=00_AQWF8phG_EGcAE23s3-T7fp8bFDo-KvBIaOxzJzcUM4Y_Q&oe=6B11A92B)
 警訊：Google、Meta開始稀釋股權籌資
 
 當全球最會賺錢的科技巨頭都開始以稀釋股權的方式來獲得資金，這是資本過度擴張的警訊嗎？

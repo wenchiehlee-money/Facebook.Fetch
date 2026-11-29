@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-11-28T08:51:20.062986+00:00",
+  "fetched_at_utc": "2026-11-29T08:38:12.825566+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 2,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1615222393952871"
-  ],
-  "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-11-28_警訊GoogleMeta開始稀釋股權籌資.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",
   "notes": [

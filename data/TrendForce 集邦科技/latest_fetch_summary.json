@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-11-28T08:51:34.348196+00:00",
+  "fetched_at_utc": "2026-11-29T08:38:29.334321+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1568841851932901"
+    "1570028921814194"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-11-28_川普力挺董事會全票通過黃仁勳回任輝達CEO.md"
+    "data/TrendForce 集邦科技/2026-11-29_川普出席台積電亞利桑那-124-擴建典禮2-奈米廠考慮落腳德州.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
