@@ -4,20 +4,20 @@ title: "我最新的產業調查顯示，Google 下修 2027 年、由 Broadcom �
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573992511738"
 final_url: "https://www.facebook.com/profile.php?id=61573992511738"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02Eox7yHboFqYd2Ru6PkLc47XQogGspgpL8ToNdTUzB8KszSyVNHq84EFKWiVHoVKnl&id=61573992511738"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0AnMQVUQEat5CbkcPvU9R4X6VwdvZvnA2v3BgF98XnjWPoCxS6ZwZ6smxSTgx1KyBl&id=61573992511738"
 creation_time_utc: "2026-11-20T14:55:17+00:00"
-fetched_at_utc: "2026-11-29T08:38:08.430349+00:00"
+fetched_at_utc: "2026-11-30T09:45:15.787702+00:00"
 source: "public_graphql"
 attachment_type: ""
 attachment_url: ""
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMkVveDd5SGJvRnFZZDJSdTZQa0xjNDdYUW9nR3NwZ3BMOFRvTmRUVXpCOEtzelN5Vk5IcTg0RUZLV2lWSG9WS25s"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwQW5NUVZVUUVhdDVDYmtjUHZVOVI0WDZWd2R2WnZuQTJ2M0JnRjk4WG5qV1BvQ3hTNlp3WjZzbXhTVGd4MUt5Qmw="
 page_canonical_url: ""
 ---
 
 # 我最新的產業調查顯示，Google 下修 2027 年、由 Broadcom 設計的 TPU 8i 系列共約 100 萬顆（以單價較高的 8i Max / Whalefish 為主）。此下修約佔 2027 年 TPU 8i 系列出貨量約 20%。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02Eox7yHboFqYd2Ru6PkLc47XQogGspgpL8ToNdTUzB8KszSyVNHq84EFKWiVHoVKnl&id=61573992511738
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0AnMQVUQEat5CbkcPvU9R4X6VwdvZvnA2v3BgF98XnjWPoCxS6ZwZ6smxSTgx1KyBl&id=61573992511738
 我最新的產業調查顯示，Google 下修 2027 年、由 Broadcom 設計的 TPU 8i 系列共約 100 萬顆（以單價較高的 8i Max / Whalefish 為主）。此下修約佔 2027 年 TPU 8i 系列出貨量約 20%。
 
 本次調查也指出，Google 預計增加 2027 年由聯發科設計的 TPU 8t 系列出貨，但細節尚未確定。Google 近幾個月反覆強調前沿模型研發優先取得算力，此次 8t 與 8i 系列出貨比重的改變，正是在供應鏈緊張與資料中心供電受限下所做的調整。

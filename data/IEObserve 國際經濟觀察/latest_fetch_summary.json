@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-11-29T08:37:50.578022+00:00",
+  "fetched_at_utc": "2026-11-30T09:45:00.895683+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1680169213467700",
-    "1679963533488268",
-    "1679957030155585"
+    "1681271120024176",
+    "1681186480032640",
+    "1681090016708953"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-11-29_Stripe-Link-最新數據顯示2026-年黑色星期五成為-AI-agents-購物迄今最忙碌的一天.md",
-    "data/IEObserve 國際經濟觀察/2026-11-29_Leopold的SALP情境意識基金最諷刺的就是他們的Claude花費指數級上升然後基金表現斷崖式下降這是不是證明他們也是AI-Slop的受害者而不是以此證明A.md",
-    "data/IEObserve 國際經濟觀察/2026-11-29_一家避險基金單月暴跌-67差點直接畢業結果老闆反手寫了-167-頁投資人信宣稱-2027-年-AI-實驗室營收會破-1-兆美元NVIDIAASMLMicroso.md"
+    "data/IEObserve 國際經濟觀察/2026-11-30_基本面多空策略基金beta調整後淨槓桿率已跌至約48回到2022年與2025年4月低點.md",
+    "data/IEObserve 國際經濟觀察/2026-11-30_搞到大老闆要出來滅火了.md",
+    "data/IEObserve 國際經濟觀察/2026-11-30_Tesla最近這麼硬的原因之一應該就是SpaceX正在推進合併全股票合併開太低的估值股東也不會同意.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

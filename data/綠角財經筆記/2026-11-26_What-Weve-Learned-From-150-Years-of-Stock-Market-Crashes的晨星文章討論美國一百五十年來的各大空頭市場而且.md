@@ -4,22 +4,22 @@ title: "\"What We’ve Learned From 150 Years of Stock Market Crashes\"的晨星
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0CFyPB8USb25zb8Cmrv7gs7hUfnTCjrpW6GYmpwNPFvtz6Xz9eQrkRLGaGUyfgHSml"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid02G7R6MoQGSLnJNT6cebXsCFnGqKHkvK6DH5Arveuz9buMxMTSt8iv21mDddy24Aisl"
 creation_time_utc: "2026-11-26T02:56:48+00:00"
-fetched_at_utc: "2026-11-29T08:37:23.526944+00:00"
+fetched_at_utc: "2026-11-30T09:44:39.244249+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/931942714_1573908441209217_2011566456361376687_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO-U11LoGusQ7kNvwGJil69&_nc_oc=AdoEFEDCXoUBDmgCCSxL3dlDQykwe01GkuSzDmWnpFAhUI75gz03FZl0-i2ZRgp2jH0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=_6wTYslydaaI0p0trIDwyA&_nc_ss=7932e&oh=00_AQVLnl-517kSsgMDiuZpser6DTOh-5jHUPNzTiByYWXyPQ&oe=6B11BFFA"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwQ0Z5UEI4VVNiMjV6YjhDbXJ2N2dzN2hVZm5UQ2pycFc2R1ltcHdOUEZ2dHo2WHo5ZVFya1JMR2FHVXlmZ0hTbWw="
+image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/931942714_1573908441209217_2011566456361376687_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO-U11LoGusQ7kNvwFjWeUN&_nc_oc=Adr_1cK3TJuPSVWvq4nQNl7H40kQa1172ppDC2fInBNgxLZoc68b_KACO88VxBg-x5c&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=ogmYVHZYixeqrQ1uT0R87g&_nc_ss=7932e&oh=00_AQW0CHxL4nkOjFByLk6eiTVd50FLySohW3auqJhyyW_MBg&oe=6B13117A"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMkc3UjZNb1FHU0xuSk5UNmNlYlhzQ0ZuR3FLSGt2SzZESDVBcnZldXo5YnVNeE1UU3Q4aXYyMW1EZGR5MjRBaXNs"
 page_canonical_url: ""
 ---
 
 # "What We’ve Learned From 150 Years of Stock Market Crashes"的晨星文章，討論美國一百五十年來的各大空頭市場，而且提出一個很好的熊市嚴重度的衡量標準。
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0CFyPB8USb25zb8Cmrv7gs7hUfnTCjrpW6GYmpwNPFvtz6Xz9eQrkRLGaGUyfgHSml
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid02G7R6MoQGSLnJNT6cebXsCFnGqKHkvK6DH5Arveuz9buMxMTSt8iv21mDddy24Aisl
 
-!["What We’ve Learned From 150 Years of Stock Market Crashes"的晨星文章，討論美國一百五十年來的各大空頭市場，而且提出一個很好的熊市嚴重度的衡量標準。](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/931942714_1573908441209217_2011566456361376687_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO-U11LoGusQ7kNvwGJil69&_nc_oc=AdoEFEDCXoUBDmgCCSxL3dlDQykwe01GkuSzDmWnpFAhUI75gz03FZl0-i2ZRgp2jH0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=_6wTYslydaaI0p0trIDwyA&_nc_ss=7932e&oh=00_AQVLnl-517kSsgMDiuZpser6DTOh-5jHUPNzTiByYWXyPQ&oe=6B11BFFA)
+!["What We’ve Learned From 150 Years of Stock Market Crashes"的晨星文章，討論美國一百五十年來的各大空頭市場，而且提出一個很好的熊市嚴重度的衡量標準。](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/931942714_1573908441209217_2011566456361376687_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO-U11LoGusQ7kNvwFjWeUN&_nc_oc=Adr_1cK3TJuPSVWvq4nQNl7H40kQa1172ppDC2fInBNgxLZoc68b_KACO88VxBg-x5c&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=ogmYVHZYixeqrQ1uT0R87g&_nc_ss=7932e&oh=00_AQW0CHxL4nkOjFByLk6eiTVd50FLySohW3auqJhyyW_MBg&oe=6B13117A)
 "What We’ve Learned From 150 Years of Stock Market Crashes"的晨星文章，討論美國一百五十年來的各大空頭市場，而且提出一個很好的熊市嚴重度的衡量標準。
 
 文章一開始有這張圖，檢視美國21世紀以來的幾次空頭。

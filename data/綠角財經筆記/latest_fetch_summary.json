@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-11-29T08:37:23.526944+00:00",
+  "fetched_at_utc": "2026-11-30T09:44:39.244249+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1577076434225751"
+    "1577973314136063"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-11-29_今早跑步所見.md"
+    "data/綠角財經筆記/2026-11-29_在綠角財經筆記成立初期2006成立每當談到以幾十年為單位的長期持有投資概念很常看到的一個反駁論點就是假如變日本怎麼辦.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

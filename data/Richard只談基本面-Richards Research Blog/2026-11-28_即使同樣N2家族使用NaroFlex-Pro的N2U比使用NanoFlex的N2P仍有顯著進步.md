@@ -4,22 +4,22 @@ title: "即使同樣N2家族，使用NaroFlex Pro的N2U，比使用NanoFlex的N2
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=100054201473657"
 final_url: "https://www.facebook.com/profile.php?id=100054201473657"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0nEESMTeVJVho9P33Ls7gHyEv2DZUoNRJK3k44zhMjQc8h1GBixEmrHBW7oWteGnql&id=100054201473657"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02qbicyV17L4XJAmfogz6tUC5KWBLNWtE5V5a9JxYeviZgQRECxpdwYAn22ENZrXLLl&id=100054201473657"
 creation_time_utc: "2026-11-28T17:25:37+00:00"
-fetched_at_utc: "2026-11-29T08:37:46.213125+00:00"
+fetched_at_utc: "2026-11-30T09:44:57.953411+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928925013_1684467096703323_4500279336479857410_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkJBd-UCOe8Q7kNvwGzZnNV&_nc_oc=Adot0TGd3vkwZmPaJ8ZdnnQG0rgAXUPzPVxPindr59i5qU391BJvap8ll6hggEAZ2yc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=svc9t-A-yHJumXA6oBcX_g&_nc_ss=7932e&oh=00_AQX74mWJJ89BdYKHpug2BCm1o3dApQpYg-goDGLNHTZuWA&oe=6B11B08C"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwbkVFU01UZVZKVmhvOVAzM0xzN2dIeUV2MkRaVW9OUkpLM2s0NHpoTWpRYzhoMUdCaXhFbXJIQlc3b1d0ZUducWw="
+image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928925013_1684467096703323_4500279336479857410_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkJBd-UCOe8Q7kNvwFDSMqG&_nc_oc=AdpmeTgflaOC8OWwVG8hjFtUK2WQwr9cQPvcG8WRrWB9vROSPePYAzLGAJiI1HP8jlI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=epYSgWAKQuwA3vKnNX7Vqw&_nc_ss=7932e&oh=00_AQVh3MUeKQq2ev5tzxCQV9EVJJXCN4PNpscenE2m9EB26Q&oe=6B13020C"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnFiaWN5VjE3TDRYSkFtZm9nejZ0VUM1S1dCTE5XdEU1VjVhOUp4WWV2aVpnUVJFQ3hwZHdZQW4yMkVOWnJYTExs"
 page_canonical_url: ""
 ---
 
 # 即使同樣N2家族，使用NaroFlex Pro的N2U，比使用NanoFlex的N2P，仍有顯著進步
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0nEESMTeVJVho9P33Ls7gHyEv2DZUoNRJK3k44zhMjQc8h1GBixEmrHBW7oWteGnql&id=100054201473657
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02qbicyV17L4XJAmfogz6tUC5KWBLNWtE5V5a9JxYeviZgQRECxpdwYAn22ENZrXLLl&id=100054201473657
 
-![即使同樣N2家族，使用NaroFlex Pro的N2U，比使用NanoFlex的N2P，仍有顯著進步](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928925013_1684467096703323_4500279336479857410_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkJBd-UCOe8Q7kNvwGzZnNV&_nc_oc=Adot0TGd3vkwZmPaJ8ZdnnQG0rgAXUPzPVxPindr59i5qU391BJvap8ll6hggEAZ2yc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=svc9t-A-yHJumXA6oBcX_g&_nc_ss=7932e&oh=00_AQX74mWJJ89BdYKHpug2BCm1o3dApQpYg-goDGLNHTZuWA&oe=6B11B08C)
+![即使同樣N2家族，使用NaroFlex Pro的N2U，比使用NanoFlex的N2P，仍有顯著進步](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928925013_1684467096703323_4500279336479857410_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkJBd-UCOe8Q7kNvwFDSMqG&_nc_oc=AdpmeTgflaOC8OWwVG8hjFtUK2WQwr9cQPvcG8WRrWB9vROSPePYAzLGAJiI1HP8jlI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=epYSgWAKQuwA3vKnNX7Vqw&_nc_ss=7932e&oh=00_AQVh3MUeKQq2ev5tzxCQV9EVJJXCN4PNpscenE2m9EB26Q&oe=6B13020C)
 即使同樣N2家族，使用NaroFlex Pro的N2U，比使用NanoFlex的N2P，仍有顯著進步
 
 ------------"台積電同時推出 NanoFlex Pro，這是其 N2 製程家族中所採用的 NanoFlex 標準cell架構的進化版。NanoFlex Pro 為設計師提供更多機會，根據特定應用需求優化功耗、效能與面積（PPA）。

@@ -4,20 +4,20 @@ title: "AI的傑文斯悖論Jevons Paradox能否持續🤔"
 page_title: ""
 requested_url: "https://www.facebook.com/raikk6"
 final_url: "https://www.facebook.com/raikk6"
-post_url: "https://www.facebook.com/raikk6/posts/pfbid0TCt9suZRz1XzzW2L7SPuq58praA16cniyR4oReKa1ZscAq3hwR79jSfMuH2hjpmMl"
+post_url: "https://www.facebook.com/raikk6/posts/pfbid02X4Ks4aVFqRDJGTBYJCCrncEdQtaYe53t722TZvpAaioiNRdFFsAgr7hAYpMjz97el"
 creation_time_utc: "2026-11-29T05:02:03+00:00"
-fetched_at_utc: "2026-11-29T08:37:31.096544+00:00"
+fetched_at_utc: "2026-11-30T09:44:45.728976+00:00"
 source: "public_graphql"
 attachment_type: ""
-attachment_url: "https://www.facebook.com/raikk6/posts/pfbid0TCt9suZRz1XzzW2L7SPuq58praA16cniyR4oReKa1ZscAq3hwR79jSfMuH2hjpmMl"
+attachment_url: "https://www.facebook.com/raikk6/posts/pfbid02X4Ks4aVFqRDJGTBYJCCrncEdQtaYe53t722TZvpAaioiNRdFFsAgr7hAYpMjz97el"
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwVEN0OXN1WlJ6MVh6elcyTDdTUHVxNThwcmFBMTZjbml5UjRvUmVLYTFac2NBcTNod1I3OWpTZk11SDJoanBtTWw="
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMlg0S3M0YVZGcVJESkdUQllKQ0NybmNFZFF0YVllNTN0NzIyVFp2cEFhaW9pTlJkRkZzQWdyN2hBWXBNano5N2Vs"
 page_canonical_url: ""
 ---
 
 # AI的傑文斯悖論Jevons Paradox能否持續🤔
 
-原文連結: https://www.facebook.com/raikk6/posts/pfbid0TCt9suZRz1XzzW2L7SPuq58praA16cniyR4oReKa1ZscAq3hwR79jSfMuH2hjpmMl
+原文連結: https://www.facebook.com/raikk6/posts/pfbid02X4Ks4aVFqRDJGTBYJCCrncEdQtaYe53t722TZvpAaioiNRdFFsAgr7hAYpMjz97el
 AI的傑文斯悖論Jevons Paradox能否持續🤔
 
 先說結論，根據OpenRouter的分析，悖論目前仍有效，但已快速接近臨界點
