@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-11-30T09:44:57.953411+00:00",
+  "fetched_at_utc": "2026-12-01T17:16:18.273375+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1686051126544920",
-    "1685258449957521"
+    "1687302456419787",
+    "1687244936425539",
+    "1686479629835403"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-11-30_EE-Times.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-11-29_產業鏈正進入3D測試調整期需要時間再平衡.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-01_早在11月16日Anthropic就已提前向部分密碼學界分享這項研究成果隨後由史丹佛教授Dan-BonehMIT教授Vinod-Vaikuntanathan等2.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-01_英伟达要求海外AI云服务商部署Fleet-Intelligence实现芯片位置验证.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-11-30_GPU可以地理定位追蹤.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",

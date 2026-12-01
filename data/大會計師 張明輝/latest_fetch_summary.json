@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-11-30T09:44:24.798598+00:00",
+  "fetched_at_utc": "2026-12-01T17:15:44.836889+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122148857271207208"
+    "122148982863207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-11-30_民生通路業-負債比率80可能還算太客氣.md"
+    "data/大會計師 張明輝/2026-12-01_AI第二波戰場看電力台達電-大轉型盯緊3訊號.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",
