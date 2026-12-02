@@ -4,20 +4,20 @@ title: "------------\"英伟达要求海外AI云服务商部署Fleet Intelligenc
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=100054201473657"
 final_url: "https://www.facebook.com/profile.php?id=100054201473657"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02MkcN7TsFWgr8hx1JWABByDoLdGr4moKMSjxV5GpXdhBRMP8QKRu5TB2CA4uh9V1zl&id=100054201473657"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0JCyBCJEtfQuz6vsAfUzrpDy5XBJJHqCZFaPQoBNdPSyE1j5NmXSbTajEdYz2gDXkl&id=100054201473657"
 creation_time_utc: "2026-12-01T09:43:02+00:00"
-fetched_at_utc: "2026-12-01T17:16:18.273375+00:00"
+fetched_at_utc: "2026-12-02T22:38:34.184029+00:00"
 source: "public_graphql"
 attachment_type: ""
 attachment_url: ""
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMk1rY043VHNGV2dyOGh4MUpXQUJCeURvTGRHcjRtb0tNU2p4VjVHcFhkaEJSTVA4UUtSdTVUQjJDQTR1aDlWMXps"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwSkN5QkNKRXRmUXV6NnZzQWZVenJwRHk1WEJKSkhxQ1pGYVBRb0JOZFBTeUUxajVObVhTYlRhakVkWXoyZ0RYa2w="
 page_canonical_url: ""
 ---
 
 # ------------"英伟达要求海外AI云服务商部署Fleet Intelligence，实现芯片位置验证
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02MkcN7TsFWgr8hx1JWABByDoLdGr4moKMSjxV5GpXdhBRMP8QKRu5TB2CA4uh9V1zl&id=100054201473657
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0JCyBCJEtfQuz6vsAfUzrpDy5XBJJHqCZFaPQoBNdPSyE1j5NmXSbTajEdYz2gDXkl&id=100054201473657
 ------------"英伟达要求海外AI云服务商部署Fleet Intelligence，实现芯片位置验证
 ......
 并不是遥控锁

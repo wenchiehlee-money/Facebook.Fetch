@@ -4,22 +4,22 @@ title: "還記得半年前嗎？那陣子市場特別熱衷 Leopold Aschenbrenne
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02Ejuq7VbSRbuxcUtvmum9nP2H712xNhqugFZaMNVDgdtdrab7Kd9SuSHkNAik6LRjl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02EZkppMKhc3yGriX5G66M7RpwAtNpdcuiNLYsi8SkrCGRnMQhL5xzgkP1Z3K3XWHnl&id=61573146584049"
 creation_time_utc: "2026-11-30T10:56:24+00:00"
-fetched_at_utc: "2026-12-01T17:16:08.231808+00:00"
+fetched_at_utc: "2026-12-02T22:38:22.796166+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935880814_122207436368771552_4394810916501969804_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lsFY0EubD8kQ7kNvwE36lyH&_nc_oc=AdolugzpP7y4c7dOJwzf0w-4-kpuJRRbHCyPWwyssM0vAI9g5Te0-Mzb7qUIy3v_p4s&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=e_1u1aAsymPTF_ULcw955w&_nc_ss=7932e&oh=00_AQVZ513VvTt0x1yTeczEXCHWcjBaitNfj77MzohGyGJmPA&oe=6B14BD8E"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMkVqdXE3VmJTUmJ1eGNVdHZtdW05blAySDcxMnhOaHF1Z0ZaYU1OVkRnZHRkcmFiN0tkOVN1U0hrTkFpazZMUmps"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935880814_122207436368771552_4394810916501969804_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=20pdxoY0glcQ7kNvwGsi53G&_nc_oc=AdoW6xDnDBxyxIq2WK4cWml8pxtxWC9ICjsfTehOX3dldSfYB2ArOLGNPnWtX0LX_aI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=_oxAPplFt17SZRS2yY1vMQ&_nc_ss=7932e&oh=00_AQVxpDHEWhBZw4XKfimJBp3ag9U-nYXj-46fcInx4vL1GQ&oe=6B167F8E"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMkVaa3BwTUtoYzN5R3JpWDVHNjZNN1Jwd0F0TnBkY3VpTkxZc2k4U2tyQ0dSbk1RaEw1eHpna1AxWjNLM1hXSG5s"
 page_canonical_url: ""
 ---
 
 # 還記得半年前嗎？那陣子市場特別熱衷 Leopold Aschenbrenner 旗下基金 Situational Awareness LP 的持倉，猶如追星一般，人人都想窺探這位「新少年股神」究竟買入了甚麼股份。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02Ejuq7VbSRbuxcUtvmum9nP2H712xNhqugFZaMNVDgdtdrab7Kd9SuSHkNAik6LRjl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02EZkppMKhc3yGriX5G66M7RpwAtNpdcuiNLYsi8SkrCGRnMQhL5xzgkP1Z3K3XWHnl&id=61573146584049
 
-![還記得半年前嗎？那陣子市場特別熱衷 Leopold Aschenbrenner 旗下基金 Situational Awareness LP 的持倉，猶如追星一般，人人都想窺探這位「新少年股神」究竟買入了甚麼股份。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935880814_122207436368771552_4394810916501969804_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lsFY0EubD8kQ7kNvwE36lyH&_nc_oc=AdolugzpP7y4c7dOJwzf0w-4-kpuJRRbHCyPWwyssM0vAI9g5Te0-Mzb7qUIy3v_p4s&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=e_1u1aAsymPTF_ULcw955w&_nc_ss=7932e&oh=00_AQVZ513VvTt0x1yTeczEXCHWcjBaitNfj77MzohGyGJmPA&oe=6B14BD8E)
+![還記得半年前嗎？那陣子市場特別熱衷 Leopold Aschenbrenner 旗下基金 Situational Awareness LP 的持倉，猶如追星一般，人人都想窺探這位「新少年股神」究竟買入了甚麼股份。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935880814_122207436368771552_4394810916501969804_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=20pdxoY0glcQ7kNvwGsi53G&_nc_oc=AdoW6xDnDBxyxIq2WK4cWml8pxtxWC9ICjsfTehOX3dldSfYB2ArOLGNPnWtX0LX_aI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=_oxAPplFt17SZRS2yY1vMQ&_nc_ss=7932e&oh=00_AQVxpDHEWhBZw4XKfimJBp3ag9U-nYXj-46fcInx4vL1GQ&oe=6B167F8E)
 還記得半年前嗎？那陣子市場特別熱衷 Leopold Aschenbrenner 旗下基金 Situational Awareness LP 的持倉，猶如追星一般，人人都想窺探這位「新少年股神」究竟買入了甚麼股份。
 ​
 後來的故事，大家大概都還記得。

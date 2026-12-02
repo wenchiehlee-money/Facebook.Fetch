@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-01T17:15:58.298558+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:10.979236+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1580026853930709"
+  ],
+  "new_markdown_files": [
+    "data/綠角財經筆記/2026-12-01_雙清講堂是雙清文教基金會與北醫共同贊助舉辦的講座定期邀請在各領域有所成的人士演講.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",
   "notes": [

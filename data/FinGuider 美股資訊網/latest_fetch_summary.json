@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-01T17:15:54.907495+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:06.924535+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1643424644494343",
-    "1643218577848283",
-    "1643090324527775"
+    "1644642387705902",
+    "1644552754381532",
+    "1644266387743502"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-01_輝達攜手-SpaceX-進軍太空算力川普政府傳有意入股輝達.md",
-    "data/FinGuider 美股資訊網/2026-12-01_市場押注明年-3-月前升息兩次大摩仍喊買進.md",
-    "data/FinGuider 美股資訊網/2026-12-01_OpenAI-募資遇阻力上市計畫延至-2027-上半年.md"
+    "data/FinGuider 美股資訊網/2026-12-02_英特爾客製晶片年化營收逾-50-億美元伺服器擴產翻倍仍不夠.md",
+    "data/FinGuider 美股資訊網/2026-12-02_美股誰在買避險基金回頭內部人買賣比創-18-個月新高.md",
+    "data/FinGuider 美股資訊網/2026-12-02_高速傳輸大廠-CredoCRDOFY2027Q2-營收與-EPS-優於市場共識但獲利能力表現不如市場預期成長動能放緩盤後大跌近--10.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

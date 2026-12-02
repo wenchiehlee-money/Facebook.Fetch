@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-01T17:16:24.628529+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:42.033662+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122240089982502956",
-    "122240087462502956",
-    "122240086478502956"
+    "122240184950502956",
+    "122240184536502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-01_黃仁勳今天121的國會閉門訪談預計約-7-小時.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-01_人緣好的最高境界放學有人開車來接你.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-01_AI-能源七大層級撐起人工智慧革命的電力供應鏈.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-02_波克夏哈撒韋公司自-1964-年以來的股價走勢.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-02_別浪費時間改變別人.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

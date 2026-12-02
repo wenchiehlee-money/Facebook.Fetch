@@ -4,20 +4,20 @@ title: "早在11月16日，Anthropic就已提前向部分密碼學界分享這�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=100054201473657"
 final_url: "https://www.facebook.com/profile.php?id=100054201473657"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0bqwUVTCirrV7bp6txWL4SvSrYRaM6o16VVQSzDBVZQPX5nVCxLa6gCRmCgKDhqctl&id=100054201473657"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02fhPBg88YiPz7mY51TgumrFar2TREGPcYm8i2QHtZ7w6aj3TTsmiZLenB3nw1rsqLl&id=100054201473657"
 creation_time_utc: "2026-12-01T10:57:34+00:00"
-fetched_at_utc: "2026-12-01T17:16:18.273375+00:00"
+fetched_at_utc: "2026-12-02T22:38:34.184029+00:00"
 source: "public_graphql"
 attachment_type: ""
 attachment_url: ""
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwYnF3VVZUQ2lyclY3YnA2dHhXTDRTdlNyWVJhTTZvMTZWVlFTekRCVlpRUFg1blZDeExhNmdDUm1DZ0tEaHFjdGw="
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMmZoUEJnODhZaVB6N21ZNTFUZ3VtckZhcjJUUkVHUGNZbThpMlFIdFo3dzZhajNUVHNtaVpMZW5CM253MXJzcUxs"
 page_canonical_url: ""
 ---
 
 # 早在11月16日，Anthropic就已提前向部分密碼學界分享這項研究成果，隨後，由史丹佛教授Dan Boneh、MIT教授Vinod Vaikuntanathan等21位密碼學家組成的獨立審查組織(Cryptography Incident Review Group，CIRG)正式上線，並在論文公開當天發布了首份評估報告
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0bqwUVTCirrV7bp6txWL4SvSrYRaM6o16VVQSzDBVZQPX5nVCxLa6gCRmCgKDhqctl&id=100054201473657
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02fhPBg88YiPz7mY51TgumrFar2TREGPcYm8i2QHtZ7w6aj3TTsmiZLenB3nw1rsqLl&id=100054201473657
 早在11月16日，Anthropic就已提前向部分密碼學界分享這項研究成果，隨後，由史丹佛教授Dan Boneh、MIT教授Vinod Vaikuntanathan等21位密碼學家組成的獨立審查組織(Cryptography Incident Review Group，CIRG)正式上線，並在論文公開當天發布了首份評估報告
 
 結論是尚不足以威脅現行後量子密碼標準，全球正在推進的後量子密碼遷移也無須暫停，但結論也提到，一種新演算法的提出往往只是起點，即使最初的計算成本極高(Anthropic方法無法威脅現行後量子密碼的原因)，後續研究也可能透過改進數學方法，大幅降低運算成本(就有更高可行機會威脅現行後量子密碼標準)

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-01T17:16:30.892524+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:49.626706+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1443676201263863",
-    "1443588634605953",
-    "1443570524607764"
+    "1444707441160739",
+    "1444691607828989",
+    "1444583814506435"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-12-01_破解加密的標題底下被觸及的是後量子路線圖.md",
-    "data/徐立言/2026-12-01_18.7垃圾債息尖叫違約大摩卻劍指8700點這場12月冰火迷局你信債市還是信大行.md",
-    "data/徐立言/2026-12-01_四千八百六十億這個數字很刺眼更長的圖表卻寫著另一句話.md"
+    "data/徐立言/2026-12-02_當巴菲特合上最後一頁黃仁勳換上灰西裝五厘高息下的逆市狂歡究竟誰在替誰埋單.md",
+    "data/徐立言/2026-12-02_被說成注資的隔夜回購數字對不上.md",
+    "data/徐立言/2026-12-02_油價圖上升了但當天的消息不只一則.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",

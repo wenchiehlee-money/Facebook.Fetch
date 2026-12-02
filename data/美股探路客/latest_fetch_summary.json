@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-01T17:16:05.299687+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:19.473654+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1593055899535008",
-    "1592797046227560",
-    "1592761379564460"
+    "1594622056045059",
+    "1594366662737265",
+    "1593530086154256"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-01_應今週刊的邀請在Podcast分享了輝達黃仁勳回歸輝達國會聽證以及輝達沒有接班人的看法節目還談了AI需求熊市風險佈局方向.md",
-    "data/美股探路客/2026-12-01_彭博報導美股上市公司內部人士11月買股賣股比例創下2025年5月以來最高紀錄.md",
-    "data/美股探路客/2026-12-01_數據中心在美國成為嫌惡設施開始往河流海洋上蓋三星重工將贏得全球首個大型訂單在德州內陸河流上打造漂浮數據中心潛在租戶是某家超大型數據中心業者.md"
+    "data/美股探路客/2026-12-02_少了皮夾克的Nvidia-GTC-Washington雖然發表了太空版Vera-Rubin的Kyber-Galaxy還是少了那種令人興奮的感覺.md",
+    "data/美股探路客/2026-12-02_當你以任何方式幫助別人時你就是在幫助世界善良無須成本卻是無價蘋果官網.md",
+    "data/美股探路客/2026-12-01_大賣空Michael-Burry放空AppleJPMorgan及兩家必需消費品公司CostcoCoca-Cola.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

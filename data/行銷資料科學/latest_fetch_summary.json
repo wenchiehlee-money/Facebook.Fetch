@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-01T17:15:51.770455+00:00",
+  "fetched_at_utc": "2026-12-02T22:38:03.093479+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1455804523329855"
+    "1456976089879365",
+    "1456868646556776"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-01_公司要選-AI-模型你會先看跑分還是先拿手上的工作來測.md"
+    "data/行銷資料科學/2026-12-02_AI-愈強人類愈該有雄心從做得更快到想得更遠.md",
+    "data/行銷資料科學/2026-12-02_一行程式都不用寫用-Codex-自己做財富達成器.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",
