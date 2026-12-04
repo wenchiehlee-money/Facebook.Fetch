@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-02T22:38:34.184029+00:00",
+  "fetched_at_utc": "2026-12-04T01:56:59.062063+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,10 +9,16 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "checked_post_count": 2,
+  "new_post_count": 2,
+  "new_post_ids": [
+    "1689640389519327",
+    "1689437756206257"
+  ],
+  "new_markdown_files": [
+    "data/Richard只談基本面-Richards Research Blog/2026-12-03_重要的產業發展領先閉源模型將進入本地推論市場以前只能用性能較差的開放權重模型.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-03_日經亞洲鏈新聞報導民間合規審核需要八週以上不止東南亞客戶包括美國客戶在內的全球訂單......這麼高額的產品金額增加兩個月所需的供應鏈working-capit.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
   "notes": [
@@ -20,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

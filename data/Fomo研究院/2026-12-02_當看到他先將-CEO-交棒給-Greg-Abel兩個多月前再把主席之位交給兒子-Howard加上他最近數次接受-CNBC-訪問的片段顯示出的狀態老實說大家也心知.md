@@ -4,22 +4,22 @@ title: "當看到他先將 CEO 交棒給 Greg Abel，兩個多月前再把主席
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0ZXcT5QX2odpHwSQZhJdYTjLH1TJanLoQTBjdcmD7Xjy2M6K844Gtizg4vF1T1V6Nl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02dP4AG5Srf4sbyUeBaH1MepRhcnP4cGe5h2r5w8681bFYTZsyye2KFn1k9janBYCAl&id=61573146584049"
 creation_time_utc: "2026-12-02T10:07:59+00:00"
-fetched_at_utc: "2026-12-02T22:38:22.796166+00:00"
+fetched_at_utc: "2026-12-04T01:56:47.234589+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938418236_122207684192771552_7736218873207332001_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gNqlYguHR8MQ7kNvwFns-ne&_nc_oc=AdpgXKSYjOC9IolcJRczUnguJpbUm4wQNdSV2txIaYGDFhSs8z0U5vl6_A6lLYCFNmE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=_oxAPplFt17SZRS2yY1vMQ&_nc_ss=7932e&oh=00_AQV2Jog8Fxb2Ixc9jfuydYpseUGi5dLJkiXV2sAUfG3PtQ&oe=6B16842C"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwWlhjVDVRWDJvZHBId1NRWmhKZFlUakxIMVRKYW5Mb1FUQmpkY21EN1hqeTJNNks4NDRHdGl6ZzR2RjFUMVY2Tmw="
+image_url: "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938418236_122207684192771552_7736218873207332001_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gNqlYguHR8MQ7kNvwEThwQE&_nc_oc=AdoNl65hMO37odam7zoLAgtX2-zDtY0PMf-emiilcKCYoT70D8XPYUDs_WdOZzYe0Uw&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=WY5-WHb6NXt3qiHoPEpskQ&_nc_ss=7932e&oh=00_AQVr-cetb6eEsfJmqJzMcocGcRdWs8tK6IYXHK6T31qdEA&oe=6B17D5AC"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMmRQNEFHNVNyZjRzYnlVZUJhSDFNZXBSaGNuUDRjR2U1aDJyNXc4NjgxYkZZVFpzeXllMktGbjFrOWphbkJZQ0Fs"
 page_canonical_url: ""
 ---
 
 # 當看到他先將 CEO 交棒給 Greg Abel，兩個多月前再把主席之位交給兒子 Howard，加上他最近數次接受 CNBC 訪問的片段顯示出的狀態，老實說，大家也心知肚明，這一天應該很快會到來。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0ZXcT5QX2odpHwSQZhJdYTjLH1TJanLoQTBjdcmD7Xjy2M6K844Gtizg4vF1T1V6Nl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02dP4AG5Srf4sbyUeBaH1MepRhcnP4cGe5h2r5w8681bFYTZsyye2KFn1k9janBYCAl&id=61573146584049
 
-![當看到他先將 CEO 交棒給 Greg Abel，兩個多月前再把主席之位交給兒子 Howard，加上他最近數次接受 CNBC 訪問的片段顯示出的狀態，老實說，大家也心知肚明，這一天應該很快會到來。](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938418236_122207684192771552_7736218873207332001_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gNqlYguHR8MQ7kNvwFns-ne&_nc_oc=AdpgXKSYjOC9IolcJRczUnguJpbUm4wQNdSV2txIaYGDFhSs8z0U5vl6_A6lLYCFNmE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=_oxAPplFt17SZRS2yY1vMQ&_nc_ss=7932e&oh=00_AQV2Jog8Fxb2Ixc9jfuydYpseUGi5dLJkiXV2sAUfG3PtQ&oe=6B16842C)
+![當看到他先將 CEO 交棒給 Greg Abel，兩個多月前再把主席之位交給兒子 Howard，加上他最近數次接受 CNBC 訪問的片段顯示出的狀態，老實說，大家也心知肚明，這一天應該很快會到來。](https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938418236_122207684192771552_7736218873207332001_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gNqlYguHR8MQ7kNvwEThwQE&_nc_oc=AdoNl65hMO37odam7zoLAgtX2-zDtY0PMf-emiilcKCYoT70D8XPYUDs_WdOZzYe0Uw&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=WY5-WHb6NXt3qiHoPEpskQ&_nc_ss=7932e&oh=00_AQVr-cetb6eEsfJmqJzMcocGcRdWs8tK6IYXHK6T31qdEA&oe=6B17D5AC)
 當看到他先將 CEO 交棒給 Greg Abel，兩個多月前再把主席之位交給兒子 Howard，加上他最近數次接受 CNBC 訪問的片段顯示出的狀態，老實說，大家也心知肚明，這一天應該很快會到來。
 ​
 不過，當真正看到這個消息的時候，心還是揪了一下。

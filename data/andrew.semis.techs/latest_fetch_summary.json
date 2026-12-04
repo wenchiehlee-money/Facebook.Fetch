@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-02T22:39:05.291482+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:26.669795+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1705340960949376"
-  ],
-  "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-02_雖然這週我們才剛選出-MarvellCredo-成為2027年的美國科技及半導體產業的10家-Beta-狗之2來做領先指標2家公司也提供了4Q26-20-24.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

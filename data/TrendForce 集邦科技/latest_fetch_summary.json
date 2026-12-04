@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-02T22:39:18.404820+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:37.781079+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1573617138122039",
-    "1573500031467083",
-    "1573479881469098"
-  ],
-  "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-02_AI-推論架構演進與-Agentic-AI-普及帶動-enterprise-SSD-剛性需求第三季前五大-NAND-Flash-品牌營收季增25.2消費性應用需.md",
-    "data/TrendForce 集邦科技/2026-12-02_NAND下季需求展望偏弱512Gb-TLC-Wafer現貨價下跌8.18.md",
-    "data/TrendForce 集邦科技/2026-12-02_庫存去化供應商讓利致DRAM現貨價承壓主流DDR4下跌2.66.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [

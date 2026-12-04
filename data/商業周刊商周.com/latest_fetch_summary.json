@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-02T22:39:14.135043+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:33.669534+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1593096766185867",
-    "1592986776196866",
-    "1592936432868567"
+    "1594803232681887",
+    "1594748939353983",
+    "1594243526071191"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-02_全球僅-7.5-企業靠-AI-獲利員工天天用為何財報看不到-ROI.md",
-    "data/商業周刊商周.com/2026-12-02_以主動投資聞名的巴菲特卻曾只用一檔指數基金向華爾街發起一場長達10年的賭局.md",
-    "data/商業周刊商周.com/2026-12-02_鎂要睡前吃還是運動前吃先別急著挑時間看看今天三餐吃了什麼.md"
+    "data/商業周刊商周.com/2026-12-04_晶片走私第二段婚外情白宮的影子黃仁勳聽證會一次看懂.md",
+    "data/商業周刊商周.com/2026-12-03_AI時代企業拚算力但機房準備好了嗎.md",
+    "data/商業周刊商周.com/2026-12-03_當醫療走出病房台灣醫療創新還能走多遠.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

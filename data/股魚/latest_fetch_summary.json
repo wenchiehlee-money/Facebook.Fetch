@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-02T22:38:15.245267+00:00",
+  "fetched_at_utc": "2026-12-04T01:56:41.735834+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1629291922570224"
+    "1630936232405793",
+    "1630566459109437"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-01_股神巴菲特去世標誌著一個時代的結束感謝巴爺爺價值投資的觀念帶領投資人走過一輪又一輪的動盪RIP.md"
+    "data/股魚/2026-12-03_好消息-量子電腦的題材浮現.md",
+    "data/股魚/2026-12-03_年底領息衝一波這檔五檔年化殖利率衝破13有夠香.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-02T22:38:45.438275+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:08.253576+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122212923278486922",
-    "122212922402486922",
-    "122212920416486922"
+    "122213053688486922",
+    "122213019884486922",
+    "122213018708486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-02_週二中年打鬧.md",
-    "data/美股老司機 3.0/2026-12-02_中午.md",
-    "data/美股老司機 3.0/2026-12-02_今天.md"
+    "data/美股老司機 3.0/2026-12-03_1203.md",
+    "data/美股老司機 3.0/2026-12-03_Elizabeth-Karen--正在參議院銀行委員會聽證會上對村長進行了一番拷問-...md",
+    "data/美股老司機 3.0/2026-12-03_市場.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

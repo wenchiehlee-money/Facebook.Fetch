@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-02T22:38:42.033662+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:05.721141+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "122240184950502956",
-    "122240184536502956"
+    "122240317958502956",
+    "122240312834502956",
+    "122240309828502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-02_波克夏哈撒韋公司自-1964-年以來的股價走勢.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-02_別浪費時間改變別人.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-03_AI-開始挑戰全球網路安全八大科技巨頭聯手推動加密技術升級.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-03_投資不必搶快與其太早押注一家還沒證明自己的公司不如等它的商業模式與獲利能力逐漸成熟.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-03_數學界天才陶哲軒向美國國會示警AI-發展太快人類可能連它怎麼運作都還沒搞懂.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

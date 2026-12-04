@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-02T22:38:53.378694+00:00",
+  "fetched_at_utc": "2026-12-04T01:57:14.612479+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122137724823311439",
-    "122137678527311439"
+    "122138040009311439"
   ],
   "new_markdown_files": [
-    "data/首席經濟學家情勒中心/2026-12-02_好久以前的受訪我自己都忘記了.md",
-    "data/首席經濟學家情勒中心/2026-12-02_皮衣老黃的五頁開場聲明前兩頁還蠻感人的講他的美國夢後面三頁基本上應該是律師幫他寫的充滿了律師幫客戶脫罪的用語.md"
+    "data/首席經濟學家情勒中心/2026-12-04_比較麻煩的是這段被問及未來幾天看完整場聽證會後是否可能改變對黃仁勳的支持立場川普表示他很容易就會改變想法他尚未考慮黃仁勳若再次下台誰是最佳接班人選若黃仁勳被控違.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-02T22:38:22.796166+00:00",
+  "fetched_at_utc": "2026-12-04T01:56:47.234589+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122207685440771552"
+    "122207787224771552",
+    "122207766278771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-02_當看到他先將-CEO-交棒給-Greg-Abel兩個多月前再把主席之位交給兒子-Howard加上他最近數次接受-CNBC-訪問的片段顯示出的狀態老實說大家也心知.md"
+    "data/Fomo研究院/2026-12-03_短線預測股市是傻子才做的事但既然好玩不妨就當一次傻子.md",
+    "data/Fomo研究院/2026-12-03_過去這兩個月我猜很多投資者都十分氣餒.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-02T22:38:10.979236+00:00",
+  "fetched_at_utc": "2026-12-04T01:56:37.575038+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1580026853930709"
+    "1581080883825306"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-01_雙清講堂是雙清文教基金會與北醫共同贊助舉辦的講座定期邀請在各領域有所成的人士演講.md"
+    "data/綠角財經筆記/2026-12-02_1930八月30日出生有股神稱號的美國投資者巴菲特在2026十二月1日過世享年96歲.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",
