@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-04T01:56:33.784681+00:00",
+  "fetched_at_utc": "2026-12-05T08:56:42.913689+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1646309824205825",
-    "1645640887606052",
-    "1645502110953263"
+    "1647475947422546",
+    "1647473977422743",
+    "1646971117473029"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-04_金融時報觸發-NSA-加密警報的是-OpenAIAnthropic-未公開的新發現RSA-2048-未被破解.md",
-    "data/FinGuider 美股資訊網/2026-12-03_Meta-傳洽租-375-MW-的-Google-TPU.md",
-    "data/FinGuider 美股資訊網/2026-12-03_Snowflake-EPS-低於預期上修全年財測.md"
+    "data/FinGuider 美股資訊網/2026-12-05_OpenAI-上市前改以營收為首要指標多數專案瞄準半年內成效.md",
+    "data/FinGuider 美股資訊網/2026-12-04_輝達第三季-10-Q-遲交財報內控查出重大缺失.md",
+    "data/FinGuider 美股資訊網/2026-12-04_美國非農爆冷降息利多還是衰退警訊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-04T01:56:41.735834+00:00",
+  "fetched_at_utc": "2026-12-05T08:56:48.873936+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1630936232405793",
-    "1630566459109437"
+    "1632728945559855",
+    "1632024842296932"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-03_好消息-量子電腦的題材浮現.md",
-    "data/股魚/2026-12-03_年底領息衝一波這檔五檔年化殖利率衝破13有夠香.md"
+    "data/股魚/2026-12-04_加密貨幣的恐慌敘事還在繼續雖然一堆人出來講說加密技術被破解只是無稽之談現在根本沒證據證明AI已經有能力被破解但價格止不住啊.md",
+    "data/股魚/2026-12-04_台股今天收跌1000多點鬼故事也很快就浮出來了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

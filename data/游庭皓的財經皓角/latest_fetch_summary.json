@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-04T01:56:26.636991+00:00",
+  "fetched_at_utc": "2026-12-05T08:56:38.253674+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1869182054287050",
-    "1229418386316179",
-    "1229409399650411"
-  ],
-  "new_markdown_files": [
-    "data/游庭皓的財經皓角/2026-12-04_2026124五老黃闖關-美股脫險了幣圈重挫-流動性告急美股漲勢能持續早晨財經速解讀.md",
-    "data/游庭皓的財經皓角/2026-12-03_投資道路中當年看似昂貴的價格經常可能成為一生中相對便宜的買進成本.md",
-    "data/游庭皓的財經皓角/2026-12-03_日本出口業隕落台灣出口規模正式超越日本2000年台灣出口金額僅1513億美元不到日本的三分之一全球出口排名第15名日本則高居第3名.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

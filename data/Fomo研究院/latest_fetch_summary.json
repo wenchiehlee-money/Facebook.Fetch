@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-04T01:56:47.234589+00:00",
+  "fetched_at_utc": "2026-12-05T08:56:54.444763+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122207787224771552",
-    "122207766278771552"
+    "122207956442771552",
+    "122207916674771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-03_短線預測股市是傻子才做的事但既然好玩不妨就當一次傻子.md",
-    "data/Fomo研究院/2026-12-03_過去這兩個月我猜很多投資者都十分氣餒.md"
+    "data/Fomo研究院/2026-12-04_這週的國會聽證會上黃仁勳被質詢了超過十幾個小時他最常給出的答案只有三個字不知道.md",
+    "data/Fomo研究院/2026-12-04_黃仁勳在眾議院閉門聽證會上於宣誓下承認部分-NVIDIA-晶片確實被轉運到了中國.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-04T01:57:33.669534+00:00",
+  "fetched_at_utc": "2026-12-05T08:57:28.217864+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1594803232681887",
-    "1594748939353983",
-    "1594243526071191"
+    "1596279879200889",
+    "1596142909214586",
+    "1592802272881983"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-04_晶片走私第二段婚外情白宮的影子黃仁勳聽證會一次看懂.md",
-    "data/商業周刊商周.com/2026-12-03_AI時代企業拚算力但機房準備好了嗎.md",
-    "data/商業周刊商周.com/2026-12-03_當醫療走出病房台灣醫療創新還能走多遠.md"
+    "data/商業周刊商周.com/2026-12-05_超商買杯咖啡請店員加熱便當再到櫃檯結帳尖峰時間這些事都排在同一條隊伍裡.md",
+    "data/商業周刊商周.com/2026-12-05_巴菲特每天喝可樂早餐常吃麥當勞還愛吃冰淇淋和糖果他曾開玩笑說自己查過精算生命表發現6歲小孩的死亡率最低於是決定像6歲小孩一樣吃東西.md",
+    "data/商業周刊商周.com/2026-12-04_AI轉型還在想降本增效嗎省下來的錢換不到競爭力.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",
