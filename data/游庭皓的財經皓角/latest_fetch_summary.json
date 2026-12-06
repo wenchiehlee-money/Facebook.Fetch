@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-05T08:56:38.253674+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:04.484330+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1231770156081002",
+    "1231766222748062",
+    "1231755719415779"
+  ],
+  "new_markdown_files": [
+    "data/游庭皓的財經皓角/2026-12-05_根據最新資安審查OpenAI與Anthropic的安全防護能力在美國蘭德公司制定的五級資安標準中僅達到或略低於第三級足以抵禦一般網路犯罪組織卻不足以防範中國等國.md",
+    "data/游庭皓的財經皓角/2026-12-05_一環扣一環黃仁勳已證實盧特尼克是白宮主要聯絡人根據美國國會公布的閉門質詢逐字稿雙方一年內曾多次見面平時也透過簡訊及電話保持聯繫.md",
+    "data/游庭皓的財經皓角/2026-12-05_摩根大通針對2027至2028年全球經濟提出五種情境僅有25的機率能在維持強勁經濟成長的同時讓核心通膨降至2.5以下其餘75的情境皆面臨通膨居高不下的問題.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

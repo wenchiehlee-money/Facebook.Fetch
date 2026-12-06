@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61591563193133",
   "final_url": "https://www.facebook.com/profile.php?id=61591563193133",
-  "fetched_at_utc": "2026-12-05T08:57:32.859309+00:00",
+  "fetched_at_utc": "2026-12-06T08:45:20.866228+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "122153986503385439"
-  ],
-  "new_markdown_files": [
-    "data/艾立克日記/2026-12-04_35年只有6次像現在的週線3次大漲3次下跌分水嶺還是那個前低-追蹤者.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/艾立克日記",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-05T08:56:51.364325+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:23.261663+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 2,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1596909045816360",
-    "1596573809183217"
+    "1598152609025337"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-04_全球最強大的兩個美國AI實驗室其中A社一天到晚說自己的模型多可怕駭客能力驚人結果被金融時報爆料資安防護能力不足無法防止被中國駭客入侵竊取模型研究數據.md",
-    "data/美股探路客/2026-12-04_非農就業大幅爆冷就業減少-6k大幅低於預期的90k.md"
+    "data/美股探路客/2026-12-05_這位愚蠢的議員看到AI惡搞的影片信以為真不自知還在全球直播電視上信以為真的拿來質問黃仁勳政客落後現實太多.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

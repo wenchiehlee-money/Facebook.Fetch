@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-05T08:56:42.913689+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:12.648520+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1647475947422546",
-    "1647473977422743",
-    "1646971117473029"
+    "1649037923933015",
+    "1648193400684134"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-05_OpenAI-上市前改以營收為首要指標多數專案瞄準半年內成效.md",
-    "data/FinGuider 美股資訊網/2026-12-04_輝達第三季-10-Q-遲交財報內控查出重大缺失.md",
-    "data/FinGuider 美股資訊網/2026-12-04_美國非農爆冷降息利多還是衰退警訊.md"
+    "data/FinGuider 美股資訊網/2026-12-06_後量子換鎖加速哪些資安股能把升級變成收入.md",
+    "data/FinGuider 美股資訊網/2026-12-05_鎧俠赴美掛牌遞件宣布最高-2.2-兆日圓庫藏股.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

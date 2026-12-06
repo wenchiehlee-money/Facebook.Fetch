@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-05T08:57:07.516180+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:42.846277+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122240512802502956",
-    "122240511818502956",
-    "122240499260502956"
+    "122240550050502956",
+    "122240549306502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-05_艋舺青山宮廟會這種台灣文化輸出怎麼能缺席-一定要讓美國-美股老司機-3.0馬來西亞的朋友見識一下什麼叫台灣廟會的真正實力-唱歌的實力.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-05_台積電-CEO-魏哲家在美國亞利桑那州鳳凰城擴建揭幕典禮上幽默喊話不是不想擴產而是設備商交貨跟不上.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-05_台股這麼洗不知道大家還在場內嗎.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-05_不只回購股票更要登陸美股鎧俠啟動-137-億美元資本大布局.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-05_根據彭博社報道三星即將以約150億美元的全現金交易收購Modexus-Solutions股票代號MOD.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

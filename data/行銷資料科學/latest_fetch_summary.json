@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-05T08:56:40.461926+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:09.690536+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1458923783017929"
-  ],
-  "new_markdown_files": [
-    "data/行銷資料科學/2026-12-04_一份-PDF-竟然變短影片NotebookLM-3-步生成-AI-影片.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-05T08:57:05.115325+00:00",
+  "fetched_at_utc": "2026-12-06T08:44:39.682221+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1686505569500731",
-    "1686344046183550",
-    "1686318986186056"
+    "1687468342737787",
+    "1687369986080956",
+    "1686790206138934"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-05_A社嫌大家FUD還不夠共同創辦人跳出來講說其實訓練前沿模型根本不用那麼大的算力然後要推動管制更小的算力.md",
-    "data/IEObserve 國際經濟觀察/2026-12-05_OpenAI的財務長竟然自己公開摧毀自己的可信度他用傳統電商可能全年最高廣告開支期間的那一天直接乘以-365換算OpenAI的廣告ARR可以有30億..md",
-    "data/IEObserve 國際經濟觀察/2026-12-05_Nvidia延遲交10-Q承認公司內控有重大缺失結果AMD和博通跌更慘這是什麼隔山打牛.md"
+    "data/IEObserve 國際經濟觀察/2026-12-06_老馬說得很清楚了算力也有品質之分他也不想用大砲打小鳥是種浪費.md",
+    "data/IEObserve 國際經濟觀察/2026-12-05_如果你沒有感覺到NYT紐時有多垃圾的話這個例子就很明顯了.md",
+    "data/IEObserve 國際經濟觀察/2026-12-05_Google來吃前沿實驗室的午餐這可能也是他們成長降速的原因之一.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",
