@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-06T08:44:52.830108+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:32.156163+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 2,
   "new_post_count": 1,
   "new_post_ids": [
-    "122138445195311439"
+    "122138869761311439"
   ],
   "new_markdown_files": [
-    "data/首席經濟學家情勒中心/2026-12-05_聽證報告出爐了有新版的舊版有漏.md"
+    "data/首席經濟學家情勒中心/2026-12-07_週報出來了記得跟業務窗口拿.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",

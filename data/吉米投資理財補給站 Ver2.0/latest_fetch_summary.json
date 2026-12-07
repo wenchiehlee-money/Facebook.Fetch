@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-06T08:44:42.846277+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:25.028668+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "122240550050502956",
-    "122240549306502956"
+    "122240764436502956",
+    "122240745944502956",
+    "122240745080502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-05_不只回購股票更要登陸美股鎧俠啟動-137-億美元資本大布局.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-05_根據彭博社報道三星即將以約150億美元的全現金交易收購Modexus-Solutions股票代號MOD.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-07_美股邁向-23-小時交易NYSE-Arca-推動-235-新制.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-07_台股盤中跌2000點不加嗎-小編知道你口袋還有錢.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-07_美國國家安全局NSA要求那些利用人工智能從事敏感密碼學研究的研究人員必須持有美國安全許可NSA正考慮對人工智能行業內涉及AI技術的密碼學工作實施廣泛限制.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

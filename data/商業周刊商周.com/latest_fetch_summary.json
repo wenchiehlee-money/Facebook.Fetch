@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-06T08:45:13.548683+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:46.821531+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1597439862418224",
-    "1597298745765669",
-    "1596470395848504"
+    "1598758128953064",
+    "1598711395624404",
+    "1598662775629266"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-06_媽媽打來的時候麥迪正要去接孩子放學.md",
-    "data/商業周刊商周.com/2026-12-06_19歲那年金孝貞獨自到義大利旅行她選了一間有兩百多則網路好評的寄宿家庭住進去後寄宿家庭的兒子卻走進她的房間對著她手淫.md",
-    "data/商業周刊商周.com/2026-12-05_股價回檔-10該逢低加碼還是果斷砍倉KP-兩招教你判斷.md"
+    "data/商業周刊商周.com/2026-12-07_輝達重查台灣供應鏈分析師更關心黃仁勳職位.md",
+    "data/商業周刊商周.com/2026-12-07_全臺唯一戶外滑冰場溫馨迎耶誕.md",
+    "data/商業周刊商周.com/2026-12-07_賣跑步機的喬山現在開起火鍋店還喊出10年內餐飲營收挑戰200億元健身器材和火鍋怎麼會變成同一家公司的生意.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

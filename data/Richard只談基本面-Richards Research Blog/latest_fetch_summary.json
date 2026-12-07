@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-06T08:44:36.296940+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:19.696235+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,13 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 1,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1692648769218489"
+    "1693917295758303",
+    "1693680125782020",
+    "1693655225784510"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-06_貼文報導韓國機構自認領先中國記憶體產業僅剩23年DRAM領先較多NAND基本差距已經消失.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-07_Claude-地端推論改變的是哪一段資料路徑.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-07_AWS大會.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-07_沒想到瑞典一個國家資料中心有這麼大的量目前因為電力不夠暫停新用戶審核2.75GW的申請受到直接影響6.9GW可能延後暫停審核到2027630看來不是美國的問題而.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -24,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

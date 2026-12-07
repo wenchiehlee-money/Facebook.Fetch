@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-06T08:44:25.813466+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:11.799202+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122208072110771552"
+    "122208296108771552",
+    "122208213686771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-05_AI-的使用量今年暴增了-44-倍但-OpenAI-的營收卻連續兩個月原地踏步.md"
+    "data/Fomo研究院/2026-12-07_別再跟我說有多少人免費在用-ChatGPT告訴我這些人未來能幫我們賺多少錢.md",
+    "data/Fomo研究院/2026-12-06_NVIDIA-延遲提交了-10-Q-季度報告在美股市場延遲交卷通常有兩種可能一是會計帳目算錯了要重編二是公司的內部控制出了大問題.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

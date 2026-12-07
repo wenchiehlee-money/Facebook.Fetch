@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-06T08:44:39.682221+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:22.733684+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1687468342737787",
-    "1687369986080956",
-    "1686790206138934"
+    "1688766909274597",
+    "1688672812617340",
+    "1688616559289632"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-06_老馬說得很清楚了算力也有品質之分他也不想用大砲打小鳥是種浪費.md",
-    "data/IEObserve 國際經濟觀察/2026-12-05_如果你沒有感覺到NYT紐時有多垃圾的話這個例子就很明顯了.md",
-    "data/IEObserve 國際經濟觀察/2026-12-05_Google來吃前沿實驗室的午餐這可能也是他們成長降速的原因之一.md"
+    "data/IEObserve 國際經濟觀察/2026-12-07_其實Dario知道中國不會停也不會讓美國同業可以去驗證換句話說馬會照跑A社也不會停但是他能夠做到的是加大對中國開源模型使用的管制還有加大晶片封鎖範圍.md",
+    "data/IEObserve 國際經濟觀察/2026-12-07_打造前沿經濟不能只靠一座塞滿天才的資料中心微軟執行長-Satya-Nadella-撰文指出我們正面臨智慧的兩大前沿一是打造智慧二是運用智慧來打造他直言只推進第一.md",
+    "data/IEObserve 國際經濟觀察/2026-12-07_今天明顯是台股的恐慌帶賽.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

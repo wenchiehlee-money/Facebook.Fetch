@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-06T08:45:16.967634+00:00",
+  "fetched_at_utc": "2026-12-07T09:43:49.301016+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "1579483140868772",
+    "1579298857553867"
+  ],
+  "new_markdown_files": [
+    "data/TrendForce 集邦科技/2026-12-07_北美-AI-Agent-服務持續擴大帶動-Enterprise-SSD-需求攀升第三季前五大品牌營收季增-48.2Samsung-以近-32-市占穩居第一季增幅.md",
+    "data/TrendForce 集邦科技/2026-12-07_美國出口管制收緊NVIDIA-據報要求伺服器供應商全面暫停出貨連已核准訂單都須重新接受逾-8-週審查當-10-大-AI-伺服器供應商有-9-家前三季自由現金流為.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [
