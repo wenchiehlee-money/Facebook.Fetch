@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-07T09:43:40.847594+00:00",
+  "fetched_at_utc": "2026-12-08T11:49:08.525996+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1711768610306611"
+  ],
+  "new_markdown_files": [
+    "data/andrew.semis.techs/2026-12-07_這次國泰證券座談時間真的選的很好我今天下午就來分享一下看法.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

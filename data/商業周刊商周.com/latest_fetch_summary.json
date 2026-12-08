@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-07T09:43:46.821531+00:00",
+  "fetched_at_utc": "2026-12-08T11:49:18.870469+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1598758128953064",
-    "1598711395624404",
-    "1598662775629266"
+    "1600029642159246",
+    "1599975545497989",
+    "1599925045503039"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-07_輝達重查台灣供應鏈分析師更關心黃仁勳職位.md",
-    "data/商業周刊商周.com/2026-12-07_全臺唯一戶外滑冰場溫馨迎耶誕.md",
-    "data/商業周刊商周.com/2026-12-07_賣跑步機的喬山現在開起火鍋店還喊出10年內餐飲營收挑戰200億元健身器材和火鍋怎麼會變成同一家公司的生意.md"
+    "data/商業周刊商周.com/2026-12-08_為什麼許多人認同巴菲特的價值投資法卻很難貫徹執行.md",
+    "data/商業周刊商周.com/2026-12-08_台灣人不是不花錢只是更願意留在國外花從主計總處的數據看錢往哪裡跑.md",
+    "data/商業周刊商周.com/2026-12-08_輝達法務長泰特我馬上通知了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

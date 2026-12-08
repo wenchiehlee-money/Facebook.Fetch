@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-07T09:43:03.487324+00:00",
+  "fetched_at_utc": "2026-12-08T11:48:10.824371+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1586518976614830"
+  ],
+  "new_markdown_files": [
+    "data/綠角財經筆記/2026-12-07_我注意到老黑已經有一段時間對他的郵輪旅行街頭表演與面對疾病的坦率印象深刻但直到最近才看了他的著作-老黑的FIRE生活實踐.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-07T09:43:00.245805+00:00",
+  "fetched_at_utc": "2026-12-08T11:48:06.670825+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1650444443792363",
-    "1650279207142220",
-    "1650196570483817"
+    "1651727450330729",
+    "1651581950345279",
+    "1651539307016210"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-07_127-1211-美股投資看什麼.md",
-    "data/FinGuider 美股資訊網/2026-12-07_不用開-App-也能辦事傳蘋果研議-AI-代理商店.md",
-    "data/FinGuider 美股資訊網/2026-12-07_融資與建設受阻彭博智庫下修-Neocloud-資本支出預測逾四成.md"
+    "data/FinGuider 美股資訊網/2026-12-08_比特幣上週末反彈現貨-ETF-仍連-6-週失血.md",
+    "data/FinGuider 美股資訊網/2026-12-08_薛丁格的輝達-10-Q週三在交與不交之間.md",
+    "data/FinGuider 美股資訊網/2026-12-08_禮來加碼-300-億庫藏股週打藥擊敗-Zepbound月打藥也在推進.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

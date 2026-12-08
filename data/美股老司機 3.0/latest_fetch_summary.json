@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-07T09:43:27.453011+00:00",
+  "fetched_at_utc": "2026-12-08T11:48:47.388016+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122213418176486922",
-    "122213413196486922",
-    "122213409212486922"
+    "122213535362486922",
+    "122213533490486922",
+    "122213473016486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-07_Peter-Lynch.md",
-    "data/美股老司機 3.0/2026-12-07_週日晚開心.md",
-    "data/美股老司機 3.0/2026-12-07_AI-算力租賃.md"
+    "data/美股老司機 3.0/2026-12-08_信念決定你看得到什麼耐心決定你拿得住什麼時間則把這兩者放大成真正的護城河.md",
+    "data/美股老司機 3.0/2026-12-08_235-小時交易首夜及隔夜交易表現.md",
+    "data/美股老司機 3.0/2026-12-07_VKTX-增加信念.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",
