@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-08T11:48:40.861239+00:00",
+  "fetched_at_utc": "2026-12-09T12:37:29.512192+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1689880345829920",
-    "1689819002502721",
-    "1689700385847916"
+    "1691338979017390",
+    "1691093215708633",
+    "1691041309047157"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-08_八爪博士不是科幻片了.md",
-    "data/IEObserve 國際經濟觀察/2026-12-08_老馬因為有利害關係要迴避不能參與SpaceX和Tesla的合併談判但是在網路上自嘴兩句還是可以的.md",
-    "data/IEObserve 國際經濟觀察/2026-12-08_Nvidia-法務長-Tim-Teter-到底說了什麼.md"
+    "data/IEObserve 國際經濟觀察/2026-12-09_Lululemon-Q3營收年減9美洲大幅衰減16淨利年減37.md",
+    "data/IEObserve 國際經濟觀察/2026-12-09_你準備好了嗎.md",
+    "data/IEObserve 國際經濟觀察/2026-12-09_阿川還是想在Fed開會前做最後一次精神喊話希望他們降息.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

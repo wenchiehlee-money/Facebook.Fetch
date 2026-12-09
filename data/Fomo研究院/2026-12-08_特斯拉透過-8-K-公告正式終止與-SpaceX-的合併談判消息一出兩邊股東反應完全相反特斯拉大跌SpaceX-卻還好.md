@@ -4,22 +4,22 @@ title: "特斯拉透過 8-K 公告，正式終止與 SpaceX 的合併談判。�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02nd4VgBXL8dvpTwQ3qki4M9m4xReR5KFJuRdeFjrsJk4NLVTqSNTFHFCEpDckMvgXl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0ibTnCNKmTkdnQ1fh3nyLLhNBCT9w2wxz1pc83PUJ4D419xAURguAChdkJfShDYCMl&id=61573146584049"
 creation_time_utc: "2026-12-08T02:45:25+00:00"
-fetched_at_utc: "2026-12-08T11:48:24.451839+00:00"
+fetched_at_utc: "2026-12-09T12:37:13.008927+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782685_122208439220771552_2194950327059257930_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SN2LnULws_MQ7kNvwFHqHxo&_nc_oc=AdpMPDpqG11bJkLhP5KsQ60KR3PbxgNPKRx1kxLu3O0_V8f_HC3UfA9QavDLtSpaAEM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=bVM2j9l8BZvtUmPFl_Fpow&_nc_ss=7932e&oh=00_AQVXWoU9Qb5JUJMjMbnS5VxQjyqBy8Uxk28eVauhqc3cRQ&oe=6B1DBF94"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMm5kNFZnQlhMOGR2cFR3UTNxa2k0TTltNHhSZVI1S0ZKdVJkZUZqcnNKazROTFZUcVNOVEZIRkNFcERja012Z1hs"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935782685_122208439220771552_2194950327059257930_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VKkhXBaznO8Q7kNvwEl8kdA&_nc_oc=AdotMmUeWmpryLVtOdESWoK-8G3LQUL2vtOzF4OFSPaFI3f2NAo8JvzvP8SJIelMViM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=o2HpSN5TtYjm6hWSM16wEg&_nc_ss=7932e&oh=00_AQWQIG47nVOgYCDfRfalmyaw25bEei00RYmIZpJVpAujGQ&oe=6B1F1114"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwaWJUbkNOS21Ua2RuUTFmaDNueUxMaE5CQ1Q5dzJ3eHoxcGM4M1BVSjRENDE5eEFVUmd1QUNoZGtKZlNoRFlDTWw="
 page_canonical_url: ""
 ---
 
 # 特斯拉透過 8-K 公告，正式終止與 SpaceX 的合併談判。消息一出，兩邊股東反應完全相反：特斯拉大跌，SpaceX 卻還好。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02nd4VgBXL8dvpTwQ3qki4M9m4xReR5KFJuRdeFjrsJk4NLVTqSNTFHFCEpDckMvgXl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0ibTnCNKmTkdnQ1fh3nyLLhNBCT9w2wxz1pc83PUJ4D419xAURguAChdkJfShDYCMl&id=61573146584049
 
-![特斯拉透過 8-K 公告，正式終止與 SpaceX 的合併談判。消息一出，兩邊股東反應完全相反：特斯拉大跌，SpaceX 卻還好。](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782685_122208439220771552_2194950327059257930_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SN2LnULws_MQ7kNvwFHqHxo&_nc_oc=AdpMPDpqG11bJkLhP5KsQ60KR3PbxgNPKRx1kxLu3O0_V8f_HC3UfA9QavDLtSpaAEM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=bVM2j9l8BZvtUmPFl_Fpow&_nc_ss=7932e&oh=00_AQVXWoU9Qb5JUJMjMbnS5VxQjyqBy8Uxk28eVauhqc3cRQ&oe=6B1DBF94)
+![特斯拉透過 8-K 公告，正式終止與 SpaceX 的合併談判。消息一出，兩邊股東反應完全相反：特斯拉大跌，SpaceX 卻還好。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935782685_122208439220771552_2194950327059257930_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VKkhXBaznO8Q7kNvwEl8kdA&_nc_oc=AdotMmUeWmpryLVtOdESWoK-8G3LQUL2vtOzF4OFSPaFI3f2NAo8JvzvP8SJIelMViM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=o2HpSN5TtYjm6hWSM16wEg&_nc_ss=7932e&oh=00_AQWQIG47nVOgYCDfRfalmyaw25bEei00RYmIZpJVpAujGQ&oe=6B1F1114)
 特斯拉透過 8-K 公告，正式終止與 SpaceX 的合併談判。消息一出，兩邊股東反應完全相反：特斯拉大跌，SpaceX 卻還好。
 ​
 特斯拉之所以跌得這麼重，很大一部分是因為先前市場普遍看好合併會成真，吸引不少短線資金提前進場押寶、推高了股價；如今交易告吹，這些投機買盤自然快速撤退，把先前的漲幅直接吐了回去。

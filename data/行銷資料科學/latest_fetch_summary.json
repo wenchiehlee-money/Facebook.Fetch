@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-08T11:48:02.193865+00:00",
+  "fetched_at_utc": "2026-12-09T12:36:51.246991+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1463332289243745",
-    "1463288729248101",
-    "1462244386019202"
+    "1464543345789306"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-08_AI-短劇別再亂生成3-步驟用-ChatGPTFlow-做出電影感短片.md",
-    "data/行銷資料科學/2026-12-08_沒有-AI-就無法生存的才是-AI-原生企業.md",
-    "data/行銷資料科學/2026-12-07_AI週報小模型逆襲筆電也能跑高效-AI最強修圖模型再刷新紀錄.md"
+    "data/行銷資料科學/2026-12-09_別再叫-AI-重複做事教你-1-分鐘打造專屬-AI-技能.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

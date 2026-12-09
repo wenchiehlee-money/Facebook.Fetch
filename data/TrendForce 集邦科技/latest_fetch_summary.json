@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-08T11:49:25.047716+00:00",
+  "fetched_at_utc": "2026-12-09T12:38:10.618086+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1580581084092311"
+    "1581775237306229",
+    "1581667547316998",
+    "1581644217319331"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-08_2027-年-AI-晶片出貨年增逾-50液冷滲透率將突破-60當電力成為算力擴張的主要瓶頸儲能如何從備援躍升為交付加速器TrendForce-剖析-2027-年.md"
+    "data/TrendForce 集邦科技/2026-12-09_NAND-Flash-原廠供給持續向-AI-server-與資料中心傾斜2025-年全球通路-SSD-出貨量年減-19整體零售大盤衰退之際HiksemiAGI.md",
+    "data/TrendForce 集邦科技/2026-12-09_高庫存引發模組廠代理商拋售512Gb-TLC-NAND-Wafer現貨重挫20.46.md",
+    "data/TrendForce 集邦科技/2026-12-09_DRAM現貨加速走跌DDR5亦見修正DDR4主流顆粒跌1.85.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

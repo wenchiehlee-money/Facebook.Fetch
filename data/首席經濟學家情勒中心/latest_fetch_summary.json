@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-08T11:48:55.664128+00:00",
+  "fetched_at_utc": "2026-12-09T12:37:45.264268+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "122138970339311439"
-  ],
-  "new_markdown_files": [
-    "data/首席經濟學家情勒中心/2026-12-08_油電補貼已經都做了CPI-還壓不下來那費沙政府該提醒那些該做事的單位就要出來做點事了.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [

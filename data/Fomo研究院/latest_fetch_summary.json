@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-08T11:48:24.451839+00:00",
+  "fetched_at_utc": "2026-12-09T12:37:13.008927+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122208439628771552",
-    "122208337370771552"
+    "122208565214771552",
+    "122208486770771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-08_特斯拉透過-8-K-公告正式終止與-SpaceX-的合併談判消息一出兩邊股東反應完全相反特斯拉大跌SpaceX-卻還好.md",
-    "data/Fomo研究院/2026-12-07_過去這一年Anthropic-在-AI-圈最鮮明的招牌就是最重視安全但這個質疑從來沒有停過.md"
+    "data/Fomo研究院/2026-12-09_這幾天網路上越來越多聲音說黃仁勳賣國甚至說他準備要被拉去關了.md",
+    "data/Fomo研究院/2026-12-08_熟悉-Elon-Musk-的人都知道他極少在公開場合向對手示弱.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

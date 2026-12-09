@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-08T11:48:35.922320+00:00",
+  "fetched_at_utc": "2026-12-09T12:37:24.814812+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1694251582391541",
-    "1694242429059123",
-    "1694152979068068"
+    "1695450922271607",
+    "1695259565624076"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-07_第一次TF七項觀察產業中有四項供應緊張程度有所舒緩leadtime縮短.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-07_TrendForce調整AI-serverGPU出貨展望以及對九大CSP業者資本支出的估計其中2027年AI-server出貨量年增率從原本預估的36下調至近3.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-07_Bloomberg-Intelligence下修20272030-CSPNeocloud-CAPEX預測其中Neocloud下修40期中選舉後美國境內受電力限制.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-08_L11-指的是-Dell-機架層級的工廠整合與測試階段在此階段完整的伺服器網路電源分配與散熱硬體在出貨前會組裝接線並驗證為單一機架Dell-不再把一堆零件箱運到.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-08_執行長潘健成在活動中痛批外界傳言低價庫存用完是分析師隨便亂講強調手上已備妥約1千億元庫存與採購承諾只要價格合理就越便宜越買.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
