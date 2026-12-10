@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-09T12:37:05.369598+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:10.760573+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1637904955042254"
+    "1638768241622592",
+    "1638436361655780",
+    "1638387931660623"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-09_最近市場修正看到殖利率飆到-1520你是不是也在想高股息放著領息到底幾年能回本.md"
+    "data/股魚/2026-12-09_重點消息.md",
+    "data/股魚/2026-12-09_最近看到帳面上的數字一直縮水是不是很想把定期定額按暫停千萬不要如果你現在停扣等過幾年回頭看你一定會後悔.md",
+    "data/股魚/2026-12-09_夜盤忽然漲了800多點是不是今晚輝達會有否極泰來的好消息啊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-09T12:37:24.814812+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:26.007466+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
+  "checked_post_count": 2,
   "new_post_count": 2,
   "new_post_ids": [
-    "1695450922271607",
-    "1695259565624076"
+    "1697579372058762",
+    "1697487762067923"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-08_L11-指的是-Dell-機架層級的工廠整合與測試階段在此階段完整的伺服器網路電源分配與散熱硬體在出貨前會組裝接線並驗證為單一機架Dell-不再把一堆零件箱運到.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-08_執行長潘健成在活動中痛批外界傳言低價庫存用完是分析師隨便亂講強調手上已備妥約1千億元庫存與採購承諾只要價格合理就越便宜越買.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-10_中國租客海外算力限制跨國Neocloud融資問題影響IPO影響美國境內算力建設.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-10_華為和寒武紀AI晶片漲價主因為韓系HBM供貨數量不夠管道之一為低階server-CPU先和HBM封成晶片總算力合規進口後拆解HBM使用但容易損壞.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -26,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

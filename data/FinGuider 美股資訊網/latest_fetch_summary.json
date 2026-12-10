@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-09T12:36:55.791663+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:04.360318+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1652943873542420",
-    "1652745670228907",
-    "1652684163568391"
+    "1654369443399863",
+    "1654122866757854",
+    "1653971360106338"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-09_SpaceX2027-年新增-10-GW-為何偏好半年租.md",
-    "data/FinGuider 美股資訊網/2026-12-09_FOMC-靜默期白宮直球施壓川普透過助理向-Fed-理事喊降息.md",
-    "data/FinGuider 美股資訊網/2026-12-09_LululemonLULU12-月-8-日公布-2026-財年第三季財報營收-23.43-億美元年減-9整體同店銷售年減-13其中美洲下滑-19公司再度下修全年.md"
+    "data/FinGuider 美股資訊網/2026-12-10_美國-11-月-CPI-全數符合預期月增率再度轉負.md",
+    "data/FinGuider 美股資訊網/2026-12-10_Adobe-新執行長首份財報優於預期但全年營收財測低於預期.md",
+    "data/FinGuider 美股資訊網/2026-12-10_快訊台積電-11-月營收公告.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

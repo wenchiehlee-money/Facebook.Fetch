@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-09T12:38:02.193399+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:52.170663+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1702766068560560"
+    "1703801025123731",
+    "1703228818514285"
   ],
   "new_markdown_files": [
-    "data/LinsanityStock/2026-12-09_大盤今天的成交量扣掉1124跳空大漲的4317億將會創下一年多以來新低大家都在等FOMC會議與輝達財報.md"
+    "data/LinsanityStock/2026-12-10_輝達盤後續漲2公司交出的財報有提到一些內部管理缺失以及新的銷售規範將可能影響部分AI雲端業務但也還算四平八穩沒有太出乎市場意料之外的地方.md",
+    "data/LinsanityStock/2026-12-09_市場最新傳出輝達已經正式提交財報目前並沒有意料之外的問題.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",

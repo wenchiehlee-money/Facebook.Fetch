@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-09T12:37:29.512192+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:29.017746+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1691338979017390",
-    "1691093215708633",
-    "1691041309047157"
+    "1692291895588765",
+    "1692124855605469",
+    "1692043125613642"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-09_Lululemon-Q3營收年減9美洲大幅衰減16淨利年減37.md",
-    "data/IEObserve 國際經濟觀察/2026-12-09_你準備好了嗎.md",
-    "data/IEObserve 國際經濟觀察/2026-12-09_阿川還是想在Fed開會前做最後一次精神喊話希望他們降息.md"
+    "data/IEObserve 國際經濟觀察/2026-12-10_博通BroadcomQ4-營收年增-97-至-354.4-億美元調整後-EPS-年增約-100-至-3.91-美元AI-半導體營收年增-245-至-223-億美.md",
+    "data/IEObserve 國際經濟觀察/2026-12-10_台積電11月營收5619億年增加速至63.5月減4.3今年以來營收5.47兆年增45.3.md",
+    "data/IEObserve 國際經濟觀察/2026-12-10_Nvidia的CFO有拿到她擋了幾天CEO的精神損失費3525萬美金.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

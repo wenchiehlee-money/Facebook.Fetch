@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-09T12:38:06.370989+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:54.882394+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1601273338701543",
-    "1601217362040474",
-    "1601106678718209"
+    "1602465135249030",
+    "1602404428588434",
+    "1602376261924584"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-09_不報明牌不砸錢買廣告竟能讓YouTube訂閱數三年多成長66倍.md",
-    "data/商業周刊商周.com/2026-12-09_2027年台灣將迎來財富加速移轉的一年.md",
-    "data/商業周刊商周.com/2026-12-09_股市一跌就急著找消息KPAI-時代最貴的不是資訊而是判斷力.md"
+    "data/商業周刊商周.com/2026-12-10_面對越來越先進的AI攻擊最原始的拔插頭竟成了重要防線.md",
+    "data/商業周刊商周.com/2026-12-10_50歲那年她不出走則已要做就轟轟烈烈.md",
+    "data/商業周刊商周.com/2026-12-10_2027-台股展望AI-熱潮下如何兼顧成長與風險-ft.-安聯投信投資長-張惟閔.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

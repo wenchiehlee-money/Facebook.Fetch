@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-09T12:37:13.008927+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:16.665316+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 3,
   "new_post_ids": [
-    "122208565214771552",
-    "122208486770771552"
+    "122208729032771552",
+    "122208703424771552",
+    "122208691946771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-09_這幾天網路上越來越多聲音說黃仁勳賣國甚至說他準備要被拉去關了.md",
-    "data/Fomo研究院/2026-12-08_熟悉-Elon-Musk-的人都知道他極少在公開場合向對手示弱.md"
+    "data/Fomo研究院/2026-12-10_博通Broadcom執行長陳福陽過去幾季開法說會談-AI-需求的時候通常是這樣的.md",
+    "data/Fomo研究院/2026-12-10_過去兩年華爾街一直期待重演-1990-年代的劇本只要-AI-拉高生產力經濟就能高速成長卻不推升通膨聯準會自然不需要繼續升息.md",
+    "data/Fomo研究院/2026-12-10_明天我會作客范巧的節目分享我對最近市場的看法以廣東話進行.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

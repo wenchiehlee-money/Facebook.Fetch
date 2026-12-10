@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-09T12:37:33.504528+00:00",
+  "fetched_at_utc": "2026-12-10T15:16:31.589198+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122241032684502956",
-    "122241031652502956",
-    "122241029192502956"
+    "122241175100502956",
+    "122241169022502956",
+    "122241166598502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-09_今晚好好睡不要醒過來怕醒來後你就睡不著惹.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-09_MRVL-執行長釋出強烈成長訊號ASIC-客製化晶片業務-2027-年翻倍2028-年再擴大.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-09_美股-ETF-不能只看-SPYQQQ9-大投資風格27-檔-ETF-一次掌握.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-10_謝謝博通今天扛下整個美股-nite.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-10_博通-AI-三大業務同步成長台美供應鏈迎新商機.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-10_美國11月CPI同比增長3.7-符合市場預期.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
