@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-10T15:16:01.625080+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:21.291811+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1465653742344933"
+    "1466858068891167"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-10_覺得-Excel-表格亂七八糟.md"
+    "data/行銷資料科學/2026-12-11_主管一句人數改了你整張.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

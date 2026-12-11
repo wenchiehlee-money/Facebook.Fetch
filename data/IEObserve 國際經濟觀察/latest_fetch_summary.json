@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-10T15:16:29.017746+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:56.051662+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1692291895588765",
-    "1692124855605469",
-    "1692043125613642"
+    "1693500715467883",
+    "1693299735487981",
+    "1693157218835566"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-10_博通BroadcomQ4-營收年增-97-至-354.4-億美元調整後-EPS-年增約-100-至-3.91-美元AI-半導體營收年增-245-至-223-億美.md",
-    "data/IEObserve 國際經濟觀察/2026-12-10_台積電11月營收5619億年增加速至63.5月減4.3今年以來營收5.47兆年增45.3.md",
-    "data/IEObserve 國際經濟觀察/2026-12-10_Nvidia的CFO有拿到她擋了幾天CEO的精神損失費3525萬美金.md"
+    "data/IEObserve 國際經濟觀察/2026-12-11_以色列納坦雅胡確定下台後油價續崩大家看到了一點和平的可能油價下壓通膨壓力才會減少.md",
+    "data/IEObserve 國際經濟觀察/2026-12-11_韓國也是看不見低點一直往下破大家一起測前低.md",
+    "data/IEObserve 國際經濟觀察/2026-12-11_黃仁勳提出了針對區域雲端服務商regional-cloud-providers的重大業務模式調整目的是加強防止先進AI晶片被轉運到中國等受限地區.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

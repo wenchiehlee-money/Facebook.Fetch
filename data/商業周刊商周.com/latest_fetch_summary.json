@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-10T15:16:54.882394+00:00",
+  "fetched_at_utc": "2026-12-11T16:18:37.547976+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1602465135249030",
-    "1602404428588434",
-    "1602376261924584"
+    "1603518705143673",
+    "1603462815149262",
+    "1603411498487727"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-10_面對越來越先進的AI攻擊最原始的拔插頭竟成了重要防線.md",
-    "data/商業周刊商周.com/2026-12-10_50歲那年她不出走則已要做就轟轟烈烈.md",
-    "data/商業周刊商周.com/2026-12-10_2027-台股展望AI-熱潮下如何兼顧成長與風險-ft.-安聯投信投資長-張惟閔.md"
+    "data/商業周刊商周.com/2026-12-11_12月台中化身夢幻童話世界從耶誕賞燈美食購物一路玩到跨年.md",
+    "data/商業周刊商周.com/2026-12-11_矽谷之外還有溪谷台大電機楊理博不當工程師走出標準答案之外的人生.md",
+    "data/商業周刊商周.com/2026-12-11_我們正竭盡所能跟上台積電的腳步.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

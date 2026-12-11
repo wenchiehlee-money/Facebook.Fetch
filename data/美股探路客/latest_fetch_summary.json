@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-10T15:16:13.780028+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:36.868615+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1603806285126636",
-    "1603721228468475",
-    "1603320668508531"
+    "1604797355027529",
+    "1604490588391539",
+    "1604448245062440"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-10_今天終於收到iPhone-Duo了最大問題在許多App還不支援顯示格式不過至少富途牛牛Thinkorswim可以並列顯示.md",
-    "data/美股探路客/2026-12-10_11月CPI月增率與預期相當都低於前值.md",
-    "data/美股探路客/2026-12-10_今天在TVBS財經直播節目下半場分享.md"
+    "data/美股探路客/2026-12-11_美銀策略師-Hartnett-分析10-月開始投資人賣出科技股但並未積極買進債券而是轉入9家大型優質公司.md",
+    "data/美股探路客/2026-12-11_半杯水的不同敘事方式影響巨大媒體是否刻意在製造恐慌打壓NVDAAI交易.md",
+    "data/美股探路客/2026-12-11_美股走勢越來越像2018年2018是鮑威爾剛上台今年則是華許上台兩個主席都在緊縮總統都是川普也都是期中選舉年華爾街以全面拋售壓迫華許轉向.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

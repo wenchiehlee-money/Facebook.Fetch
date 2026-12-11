@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-10T15:16:10.760573+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:32.993859+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1638768241622592",
-    "1638436361655780",
-    "1638387931660623"
+    "1640580991441317",
+    "1640055101493906"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-09_重點消息.md",
-    "data/股魚/2026-12-09_最近看到帳面上的數字一直縮水是不是很想把定期定額按暫停千萬不要如果你現在停扣等過幾年回頭看你一定會後悔.md",
-    "data/股魚/2026-12-09_夜盤忽然漲了800多點是不是今晚輝達會有否極泰來的好消息啊.md"
+    "data/股魚/2026-12-11_2026.12.11_個股評價與快速估算表-更新完整2026.Q3財報11月營收與2026.12-EPS預估數據.md",
+    "data/股魚/2026-12-11_近期市場回檔很多投資人崩潰痛罵ETF買了也是賠錢還不如定存我只想說不能只有在贏的時候才愛它要享受它的上漲也要能接受它的回檔市場很震盪心態要沉穩績效與波動是一體的.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

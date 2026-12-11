@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-10T15:16:26.007466+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:51.956739+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
+  "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1697579372058762",
-    "1697487762067923"
+    "1698588198624546",
+    "1698467078636658"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-10_中國租客海外算力限制跨國Neocloud融資問題影響IPO影響美國境內算力建設.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-10_華為和寒武紀AI晶片漲價主因為韓系HBM供貨數量不夠管道之一為低階server-CPU先和HBM封成晶片總算力合規進口後拆解HBM使用但容易損壞.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-11_NV計畫區域型雲端業者只租不賣自有資產可以隨時查核以杜絕各地區轉賣走私問題.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-11_1124我們提出一個可能性中國被封禁的東南亞租賃算力有可能到美國境內租CSP算力嗎因為法令從未禁止現在有答案了以前有現在有以後更多美國境內CSPNeocloud.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -26,7 +26,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

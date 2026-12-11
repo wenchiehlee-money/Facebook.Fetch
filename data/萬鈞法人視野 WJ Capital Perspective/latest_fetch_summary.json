@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61578106860333",
   "final_url": "https://www.facebook.com/profile.php?id=61578106860333",
-  "fetched_at_utc": "2026-12-10T15:16:23.389145+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:48.408481+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "122237749634936895"
-  ],
-  "new_markdown_files": [
-    "data/萬鈞法人視野 WJ Capital Perspective/2026-12-10_大家好我是沈萬鈞.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/萬鈞法人視野 WJ Capital Perspective",
   "notes": [

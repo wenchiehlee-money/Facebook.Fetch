@@ -4,22 +4,22 @@ title: "中國租客海外算力限制>跨國Neocloud>融資問題>影響IPO>影
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=100054201473657"
 final_url: "https://www.facebook.com/profile.php?id=100054201473657"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02mARaJpXJAZfLvExiMtwnqEvDpJJKuyUHUwJcJJiwTVQyFsawuFe8gVxUkCYX87Fbl&id=100054201473657"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0h8prq1KjVhkdBUwyn9HjRB4ioURSXy5ErU3wXtjXYSLT5JKMpVge6vPYxYLPVMkyl&id=100054201473657"
 creation_time_utc: "2026-12-10T13:33:10+00:00"
-fetched_at_utc: "2026-12-10T15:16:26.007466+00:00"
+fetched_at_utc: "2026-12-11T16:17:51.956739+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935044048_1697591375390895_532371165463628725_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ca3xkLNeSvAQ7kNvwGuCWme&_nc_oc=Adod6g6ZgBkxhcciSUcaXwwnbqcY0fN354P0Zvx4-DXzvCxVmFBofOpukG6aDXIFuJ8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=D7_VIazTY7cAWZ81pHYEUw&_nc_ss=7932e&oh=00_AQWZAgvH9Ube9_eYPc3RilrVEkC0B05S7JjC0bXTM5BziQ&oe=6B209242"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMm1BUmFKcFhKQVpmTHZFeGlNdHducUV2RHBKSkt1eVVIVXdKY0pKaXdUVlF5RnNhd3VGZThnVnhVa0NZWDg3RmJs"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935044048_1697591375390895_532371165463628725_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xt-Q7T7j-KQQ7kNvwFKeych&_nc_oc=Adp-oMRcKSO83uD1aa5majCQhbB4v3xGMB45Ju14LKYTQWLdQBwB1sfmv-kWd_qBkZA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=NqS0a4NBgFvdpDyQHWYbSg&_nc_ss=7932e&oh=00_AQX2luRNr0NaCvQd6S1c_TpLoA4xCbPrc5GuNK6QjjC0nQ&oe=6B21E3C2"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwaDhwcnExS2pWaGtkQlV3eW45SGpSQjRpb1VSU1h5NUVyVTN3WHRqWFlTTFQ1SktNcFZnZTZ2UFl4WUxQVk1reWw="
 page_canonical_url: ""
 ---
 
 # 中國租客海外算力限制>跨國Neocloud>融資問題>影響IPO>影響美國境內算力建設
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02mARaJpXJAZfLvExiMtwnqEvDpJJKuyUHUwJcJJiwTVQyFsawuFe8gVxUkCYX87Fbl&id=100054201473657
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0h8prq1KjVhkdBUwyn9HjRB4ioURSXy5ErU3wXtjXYSLT5JKMpVge6vPYxYLPVMkyl&id=100054201473657
 
-![中國租客海外算力限制>跨國Neocloud>融資問題>影響IPO>影響美國境內算力建設](https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935044048_1697591375390895_532371165463628725_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ca3xkLNeSvAQ7kNvwGuCWme&_nc_oc=Adod6g6ZgBkxhcciSUcaXwwnbqcY0fN354P0Zvx4-DXzvCxVmFBofOpukG6aDXIFuJ8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=D7_VIazTY7cAWZ81pHYEUw&_nc_ss=7932e&oh=00_AQWZAgvH9Ube9_eYPc3RilrVEkC0B05S7JjC0bXTM5BziQ&oe=6B209242)
+![中國租客海外算力限制>跨國Neocloud>融資問題>影響IPO>影響美國境內算力建設](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935044048_1697591375390895_532371165463628725_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Xt-Q7T7j-KQQ7kNvwFKeych&_nc_oc=Adp-oMRcKSO83uD1aa5majCQhbB4v3xGMB45Ju14LKYTQWLdQBwB1sfmv-kWd_qBkZA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=NqS0a4NBgFvdpDyQHWYbSg&_nc_ss=7932e&oh=00_AQX2luRNr0NaCvQd6S1c_TpLoA4xCbPrc5GuNK6QjjC0nQ&oe=6B21E3C2)
 中國租客海外算力限制>跨國Neocloud>融資問題>影響IPO>影響美國境內算力建設
 
 Nscale為Anthropic準備的維吉尼亞州資料中心Monarch Compute園區，因為融資問題暫停，天然氣發電自備電力，請注意，這不是因為法規核准，不是因為電力問題，也不是因為出口禁令或中國客戶法規，因為是在美國境內、給美國公司租用，而是因為融資問題

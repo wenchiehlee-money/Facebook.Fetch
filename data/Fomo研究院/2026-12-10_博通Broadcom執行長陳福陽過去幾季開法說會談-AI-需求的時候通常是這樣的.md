@@ -4,22 +4,22 @@ title: "博通(Broadcom)執行長陳福陽過去幾季開法說會，談 AI 需�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0rKLKwymiPCZUiiWUNwX2EL8b5oeYLZPvoPePm1q89qTxsEp8DJRuJLnfW64GiKkTl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02vAn38ehYEgfo4FDin29wCoDo4Ur4Gjaqo2CQmtBZ2jdYBryHq1Le2yRiDa1WB6Ygl&id=61573146584049"
 creation_time_utc: "2026-12-10T14:30:35+00:00"
-fetched_at_utc: "2026-12-10T15:16:16.665316+00:00"
+fetched_at_utc: "2026-12-11T16:17:39.981458+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938638397_122208728732771552_7796552047749268951_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0oYYUlfFyzcQ7kNvwG2aYk4&_nc_oc=AdrVOgHyX3ID-wbOMTaBI8jHt--c62i5PrEf-UfOG5xHRhO0IJBrvFhcsW33iihrGlI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=wBH0DY15w-B9D-AK8Kqm8g&_nc_ss=7932e&oh=00_AQV6viJa1_3s0zyOq9YWa5tQTGYzmUJOUIHD1e8bXBTzdQ&oe=6B209030"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwcktMS3d5bWlQQ1pVaWlXVU53WDJFTDhiNW9lWUxaUHZvUGVQbTFxODlxVHhzRXA4REpSdUpMbmZXNjRHaUtrVGw="
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938638397_122208728732771552_7796552047749268951_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0oYYUlfFyzcQ7kNvwHxFXQc&_nc_oc=AdobXCnHeehhmbJHnDgCK9p8EzVBj2yCat1K6sxnKY121DFumdzG6XLkzKpsq3Fy0fE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=2N3XCKhe-rVwYCABjGLhuA&_nc_ss=7932e&oh=00_AQW3OoIBpPjcfV6pszduDyUnC-PGbJeSyGOTy56j3_eFJA&oe=6B21E1B0"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnZBbjM4ZWhZRWdmbzRGRGluMjl3Q29EbzRVcjRHamFxbzJDUW10QloyamRZQnJ5SHExTGUyeVJpRGExV0I2WWds"
 page_canonical_url: ""
 ---
 
 # 博通(Broadcom)執行長陳福陽過去幾季開法說會，談 AI 需求的時候通常是這樣的。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0rKLKwymiPCZUiiWUNwX2EL8b5oeYLZPvoPePm1q89qTxsEp8DJRuJLnfW64GiKkTl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02vAn38ehYEgfo4FDin29wCoDo4Ur4Gjaqo2CQmtBZ2jdYBryHq1Le2yRiDa1WB6Ygl&id=61573146584049
 
-![博通(Broadcom)執行長陳福陽過去幾季開法說會，談 AI 需求的時候通常是這樣的。](https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938638397_122208728732771552_7796552047749268951_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0oYYUlfFyzcQ7kNvwG2aYk4&_nc_oc=AdrVOgHyX3ID-wbOMTaBI8jHt--c62i5PrEf-UfOG5xHRhO0IJBrvFhcsW33iihrGlI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=wBH0DY15w-B9D-AK8Kqm8g&_nc_ss=7932e&oh=00_AQV6viJa1_3s0zyOq9YWa5tQTGYzmUJOUIHD1e8bXBTzdQ&oe=6B209030)
+![博通(Broadcom)執行長陳福陽過去幾季開法說會，談 AI 需求的時候通常是這樣的。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938638397_122208728732771552_7796552047749268951_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0oYYUlfFyzcQ7kNvwHxFXQc&_nc_oc=AdobXCnHeehhmbJHnDgCK9p8EzVBj2yCat1K6sxnKY121DFumdzG6XLkzKpsq3Fy0fE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=2N3XCKhe-rVwYCABjGLhuA&_nc_ss=7932e&oh=00_AQW3OoIBpPjcfV6pszduDyUnC-PGbJeSyGOTy56j3_eFJA&oe=6B21E1B0)
 博通(Broadcom)執行長陳福陽過去幾季開法說會，談 AI 需求的時候通常是這樣的。
 ​
 他會用「電力容量」來描繪規模，動不動就是 20 GW、30 GW、50 GW。

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-10T15:16:04.360318+00:00",
+  "fetched_at_utc": "2026-12-11T16:17:24.464627+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1654369443399863",
-    "1654122866757854",
-    "1653971360106338"
+    "1655301443306663",
+    "1655041096666031",
+    "1654872826682858"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-10_美國-11-月-CPI-全數符合預期月增率再度轉負.md",
-    "data/FinGuider 美股資訊網/2026-12-10_Adobe-新執行長首份財報優於預期但全年營收財測低於預期.md",
-    "data/FinGuider 美股資訊網/2026-12-10_快訊台積電-11-月營收公告.md"
+    "data/FinGuider 美股資訊網/2026-12-11_記憶體現貨價下跌超級週期有裂痕長約能保住什麼.md",
+    "data/FinGuider 美股資訊網/2026-12-11_亞馬遜的-AI-代理下一步是把-Alexa-裝進口袋.md",
+    "data/FinGuider 美股資訊網/2026-12-10_Costco-好市多COST公布了-FY2027Q1-財報營收年增-12.6-至-757.7-億美元高於市場預期的-749-億其中會員費佔-14.1-億年增-6.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",
