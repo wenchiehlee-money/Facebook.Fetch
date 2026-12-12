@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-11T16:18:28.933450+00:00",
+  "fetched_at_utc": "2026-12-12T15:32:10.676787+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1716313956518743"
+  ],
+  "new_markdown_files": [
+    "data/andrew.semis.techs/2026-12-12_在今年831日的報告中我們曾亂猜Nvidia-未來涉足AI-數據算力中心投資及營運早已不是能不能的技術問題而是什麼狀況下會發生的問題Nvidia-如果打破市場共.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

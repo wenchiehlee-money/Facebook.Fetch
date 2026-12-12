@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-11T16:18:05.819252+00:00",
+  "fetched_at_utc": "2026-12-12T15:31:55.854293+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122213921360486922",
-    "122213915288486922",
-    "122213911934486922"
+    "122213971820486922",
+    "122213969156486922",
+    "122213950226486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-11_三個月.md",
-    "data/美股老司機 3.0/2026-12-11_投資小故事.md",
-    "data/美股老司機 3.0/2026-12-11_過去十年時代雜誌年度風雲人物.md"
+    "data/美股老司機 3.0/2026-12-12_沒用小知識.md",
+    "data/美股老司機 3.0/2026-12-12_全球流動性見頂降速與黃金回檔.md",
+    "data/美股老司機 3.0/2026-12-12_週五下午開心.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

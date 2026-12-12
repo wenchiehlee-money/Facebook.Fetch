@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-11T16:17:36.868615+00:00",
+  "fetched_at_utc": "2026-12-12T15:31:34.832066+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1604797355027529",
-    "1604490588391539",
-    "1604448245062440"
+    "1605949191579012",
+    "1605545024952762"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-11_美銀策略師-Hartnett-分析10-月開始投資人賣出科技股但並未積極買進債券而是轉入9家大型優質公司.md",
-    "data/美股探路客/2026-12-11_半杯水的不同敘事方式影響巨大媒體是否刻意在製造恐慌打壓NVDAAI交易.md",
-    "data/美股探路客/2026-12-11_美股走勢越來越像2018年2018是鮑威爾剛上台今年則是華許上台兩個主席都在緊縮總統都是川普也都是期中選舉年華爾街以全面拋售壓迫華許轉向.md"
+    "data/美股探路客/2026-12-12_OMGDario的馬在X上推文分享推動制定AI發展政策限制開源模型發展的心路歷程了.md",
+    "data/美股探路客/2026-12-12_到底看到了什麼馬是Anthropic-CEO的諮商師.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

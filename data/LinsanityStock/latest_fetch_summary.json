@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-11T16:18:33.458171+00:00",
+  "fetched_at_utc": "2026-12-12T15:32:13.756869+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "1705401201630380",
-    "1705179751652525"
-  ],
-  "new_markdown_files": [
-    "data/LinsanityStock/2026-12-11_投名狀之大哥是對的最近股市跌的有點慘大家還是不要隨便擴張信用啊.md",
-    "data/LinsanityStock/2026-12-11_因為一家AI雲計算公司Nscale暫停了西維吉尼亞州一座數據中心的建設讓市場對於AI的發展性再度轉為保守一天就把輝達重新繳出財報的漲幅給抹除連帶影醒昨日費半指數.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",
   "notes": [

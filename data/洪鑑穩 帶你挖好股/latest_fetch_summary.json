@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-11T16:18:24.218415+00:00",
+  "fetched_at_utc": "2026-12-12T15:32:07.233377+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1629652412509869"
+    "1631792972295813"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-10_台股會再次跌破36000點嗎短線不必過度悲觀但反轉仍需等待.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-12_近半數的投資大師都採用價值投資.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-11T16:17:51.956739+00:00",
+  "fetched_at_utc": "2026-12-12T15:31:47.216308+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1698588198624546",
-    "1698467078636658"
+    "1699706558512710",
+    "1699409058542460"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-11_NV計畫區域型雲端業者只租不賣自有資產可以隨時查核以杜絕各地區轉賣走私問題.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-11_1124我們提出一個可能性中國被封禁的東南亞租賃算力有可能到美國境內租CSP算力嗎因為法令從未禁止現在有答案了以前有現在有以後更多美國境內CSPNeocloud.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-12_搞來搞去終於漸漸清楚AI最能取代和擴大的最稀缺最高價值養成最困難的人力資源為.......md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-12_以下三段話來自同一篇美國媒體報導中三個不同的美國論點觀點彼此衝突有人對就有人錯或者說一定顧此失彼無法兼具同篇報導昨天引用過.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
