@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-12T15:31:37.574693+00:00",
+  "fetched_at_utc": "2026-12-13T14:20:59.215645+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
+  "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122208934814771552",
-    "122208917720771552"
+    "122209044602771552",
+    "122209009268771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-12_一家估值剛破-1-兆美元的公司CEO-說他每天晚上都在失眠.md",
-    "data/Fomo研究院/2026-12-12_幾天前西維珍尼亞州-Monarch-園區的吊車停了Nscale-的工人收到通知分階段停工.md"
+    "data/Fomo研究院/2026-12-13_在剛剛的Barclays-全球科技大會Broadcom-半導體事業群總裁在台上說了一段話.md",
+    "data/Fomo研究院/2026-12-13_賣了二十幾年晶片的-NVIDIA突然想改行當包租公了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",
@@ -26,7 +26,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

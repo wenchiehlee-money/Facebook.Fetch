@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/ForexStrategist",
   "final_url": "https://www.facebook.com/ForexStrategist",
-  "fetched_at_utc": "2026-12-12T15:31:41.858561+00:00",
+  "fetched_at_utc": "2026-12-13T14:21:03.527654+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1755062585979212",
-    "1754802629338541",
-    "1754620539356750"
+    "1756166772535460",
+    "1755974475888023",
+    "1755839455901525"
   ],
   "new_markdown_files": [
-    "data/李其展的外匯交易致勝兵法/2026-12-12_聯準會理事刪除川普要求降息信件支持繼續升息SP500尾盤下壓.md",
-    "data/李其展的外匯交易致勝兵法/2026-12-12_美元指數震盪續強收資金壓力依然影響金融市場.md",
-    "data/李其展的外匯交易致勝兵法/2026-12-12_費半展現韌性反彈上漲4.24神山ADR也漲2.07.md"
+    "data/李其展的外匯交易致勝兵法/2026-12-13_金融風險悄悄升溫美國大型銀行遭拋售金融指數跌幅超過20.md",
+    "data/李其展的外匯交易致勝兵法/2026-12-13_聯準會升息後重啟購債擴表百億美元真的在偷印鈔嗎.md",
+    "data/李其展的外匯交易致勝兵法/2026-12-13_美銀分析師看法分歧科技股還有樂觀空間.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/李其展的外匯交易致勝兵法",

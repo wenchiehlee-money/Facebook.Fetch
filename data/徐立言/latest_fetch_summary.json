@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-12T15:31:58.383529+00:00",
+  "fetched_at_utc": "2026-12-13T14:21:24.000517+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1455586286739521",
-    "1455475123417304",
-    "1455379020093581"
+    "1456611253303691",
+    "1456501346648015",
+    "1456417059989777"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-12-12_美光12月17日業績測的是整個記憶體周期.md",
-    "data/徐立言/2026-12-12_油價跌回戰爭之前市場在慶祝甚麼.md",
-    "data/徐立言/2026-12-12_兩個月蒸發2.9萬億美元英偉達的恐懼來自哪裏.md"
+    "data/徐立言/2026-12-13_一間公司把未來押在下一個模型身上收入先慢了下來.md",
+    "data/徐立言/2026-12-13_十五次跌到谷底之後時間用四個月至二十五年回答.md",
+    "data/徐立言/2026-12-13_五年合約鎖住產能記憶體的盛衰循環被寫進紙上.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",

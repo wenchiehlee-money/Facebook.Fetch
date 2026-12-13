@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-12T15:31:18.384877+00:00",
+  "fetched_at_utc": "2026-12-13T14:20:36.815035+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1240775868513764",
+    "1240772571847427",
+    "1240770745180943"
+  ],
+  "new_markdown_files": [
+    "data/游庭皓的財經皓角/2026-12-13_中國掀高爾夫球場關閉潮高爾夫球自1980年代中國改革開放後逐漸普及隨著中產階級崛起目前中國約有540萬名高爾夫球運動人口.md",
+    "data/游庭皓的財經皓角/2026-12-13_日韓關係迎來歷史性升溫日本與南韓過去長期受到殖民歷史及外交爭議影響但近年雙邊關係明顯改善.md",
+    "data/游庭皓的財經皓角/2026-12-13_Google與三星正式推出新一代人工智慧智慧眼鏡並與眼鏡品牌Warby-Parker及Gentle-Monster合作挑戰Meta在智慧眼鏡市場的領先地位.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

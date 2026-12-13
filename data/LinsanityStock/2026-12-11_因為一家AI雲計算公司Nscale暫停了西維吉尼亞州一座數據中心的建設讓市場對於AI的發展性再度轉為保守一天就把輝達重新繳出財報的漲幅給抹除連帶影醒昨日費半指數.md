@@ -4,20 +4,20 @@ title: "因為一家AI雲計算公司Nscale暫停了西維吉尼亞州一座數�
 page_title: ""
 requested_url: "https://www.facebook.com/LinsanityStock"
 final_url: "https://www.facebook.com/LinsanityStock"
-post_url: "https://www.facebook.com/LinsanityStock/posts/pfbid02wLGcaNQTeZRS39MQKJ9KgPBmyWEEXD4MhKTbkz996YZ6Mvi7KgDKn7SSvZzqjd2tl"
+post_url: "https://www.facebook.com/LinsanityStock/posts/pfbid0sndRfCn6oTb6fxigGJ3XJnwnj8m4yzrrqUmdeQ19kbwXE7REh59wCUo7wk9vgP76l"
 creation_time_utc: "2026-12-11T04:22:05+00:00"
-fetched_at_utc: "2026-12-12T15:32:13.756869+00:00"
+fetched_at_utc: "2026-12-13T14:21:44.614028+00:00"
 source: "public_graphql"
 attachment_type: ""
-attachment_url: "https://www.facebook.com/LinsanityStock/posts/pfbid02wLGcaNQTeZRS39MQKJ9KgPBmyWEEXD4MhKTbkz996YZ6Mvi7KgDKn7SSvZzqjd2tl"
+attachment_url: "https://www.facebook.com/LinsanityStock/posts/pfbid0sndRfCn6oTb6fxigGJ3XJnwnj8m4yzrrqUmdeQ19kbwXE7REh59wCUo7wk9vgP76l"
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMndMR2NhTlFUZVpSUzM5TVFLSjlLZ1BCbXlXRUVYRDRNaEtUYmt6OTk2WVo2TXZpN0tnREtuN1NTdlp6cWpkMnRs"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwc25kUmZDbjZvVGI2ZnhpZ0dKM1hKbnduajhtNHl6cnJxVW1kZVExOWtid1hFN1JFaDU5d0NVbzd3azl2Z1A3Nmw="
 page_canonical_url: ""
 ---
 
 # 因為一家AI雲計算公司Nscale暫停了西維吉尼亞州一座數據中心的建設，讓市場對於AI的發展性再度轉為保守，一天就把輝達重新繳出財報的漲幅給抹除，連帶影醒昨日費半指數重挫5%；台股難以獨善其身，加權指數目前同樣重挫近2000點，從技術面的角度來看，今日的跳空下跌再度來回測11/24跳空大漲的缺口，而成交量則大概還是只有6000億不到，目前的情況是國外對沖基金的在亞洲市場的持倉部位已經很低，即便是賣壓不大，但因為市場嚴重缺乏信心，想接手的人仍是非常謹慎，稍微有點風吹草動，反應仍會非常大。而目前大家比較擔心的是，今天這個向下跳空缺口是否是另一波大跌的開始，以目前的成交量來看，推估比較像是在35,000~40,000點的低檔震盪格局。
 
-原文連結: https://www.facebook.com/LinsanityStock/posts/pfbid02wLGcaNQTeZRS39MQKJ9KgPBmyWEEXD4MhKTbkz996YZ6Mvi7KgDKn7SSvZzqjd2tl
+原文連結: https://www.facebook.com/LinsanityStock/posts/pfbid0sndRfCn6oTb6fxigGJ3XJnwnj8m4yzrrqUmdeQ19kbwXE7REh59wCUo7wk9vgP76l
 因為一家AI雲計算公司Nscale暫停了西維吉尼亞州一座數據中心的建設，讓市場對於AI的發展性再度轉為保守，一天就把輝達重新繳出財報的漲幅給抹除，連帶影醒昨日費半指數重挫5%；台股難以獨善其身，加權指數目前同樣重挫近2000點，從技術面的角度來看，今日的跳空下跌再度來回測11/24跳空大漲的缺口，而成交量則大概還是只有6000億不到，目前的情況是國外對沖基金的在亞洲市場的持倉部位已經很低，即便是賣壓不大，但因為市場嚴重缺乏信心，想接手的人仍是非常謹慎，稍微有點風吹草動，反應仍會非常大。而目前大家比較擔心的是，今天這個向下跳空缺口是否是另一波大跌的開始，以目前的成交量來看，推估比較像是在35,000~40,000點的低檔震盪格局。
 看得出來台積電今天在2000元整數大關有大人在護盤，以今年2026的EPS100~110元，明年2027EPS130~150元來換算，目前PE大概落在15~20倍左右(目前股價落在PE的偏下緣)，雖然以歷史經驗來看，目前台積電的估值算是相對偏低的，但當下因市場信心不足仍需要時間慢慢化解。
 

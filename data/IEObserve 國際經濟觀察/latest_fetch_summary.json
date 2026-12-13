@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-12T15:31:50.175707+00:00",
+  "fetched_at_utc": "2026-12-13T14:21:13.318350+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1694754102009211",
-    "1694406542043967",
-    "1694331588718129"
+    "1695469865270968",
+    "1695273281957293"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-12_Altman亟需一場勝利不然OpenAI成長停滯會讓後面融資故事很難說下去.md",
-    "data/IEObserve 國際經濟觀察/2026-12-12_Netflix-的體育串流拼了標下2030和2034年美國的世足轉播權擊敗了Fox和Amazon等對手可能付高達35-40億.md",
-    "data/IEObserve 國際經濟觀察/2026-12-12_Anthropic-執行長-Dario-Amodei-到底說了什麼對於AI監管的立場在這個訪問也有蠻明確的揭露.md"
+    "data/IEObserve 國際經濟觀察/2026-12-13_政媒聯合圍剿科技巨頭在最近幾個月越來越明顯下一波可能就是Robotaxi尤其這個行業取代的族群非常明確.md",
+    "data/IEObserve 國際經濟觀察/2026-12-13_Gemini-4-Neon和Astra-6.3-的每任務成本都明顯低Fable-5.2和Opus-5.5很多.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

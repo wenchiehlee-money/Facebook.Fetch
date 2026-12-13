@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-12T15:31:52.850355+00:00",
+  "fetched_at_utc": "2026-12-13T14:21:16.280234+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122241401174502956",
-    "122241400550502956",
-    "122241398690502956"
+    "122241515546502956",
+    "122241513344502956",
+    "122241511880502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-12_AI安全不只是修Bug傳統科技思維可能不再適用.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-12_標普500科技業估值跌至15.1倍2019年以來首度低於大盤.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-12_2027年AI投資三大觀察基建擴張高利率與獲利考驗.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-13_2027年新興市場投資主線AI獲利成長韓國與台灣最受矚目.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-13_聯準會上修經濟與通膨預測2027年高利率恐維持更久.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-13_也給小編一個機會吧.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

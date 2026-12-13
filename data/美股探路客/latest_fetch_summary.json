@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-12T15:31:34.832066+00:00",
+  "fetched_at_utc": "2026-12-13T14:20:56.350098+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1605949191579012",
-    "1605545024952762"
+    "1607140614793203",
+    "1606841878156410"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-12_OMGDario的馬在X上推文分享推動制定AI發展政策限制開源模型發展的心路歷程了.md",
-    "data/美股探路客/2026-12-12_到底看到了什麼馬是Anthropic-CEO的諮商師.md"
+    "data/美股探路客/2026-12-13_美股財經週報-2026.12.13.md",
+    "data/美股探路客/2026-12-13_半導體電腦及週邊設備2026年的PPI飆升反應AI基建供不應求的漲價趨勢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
