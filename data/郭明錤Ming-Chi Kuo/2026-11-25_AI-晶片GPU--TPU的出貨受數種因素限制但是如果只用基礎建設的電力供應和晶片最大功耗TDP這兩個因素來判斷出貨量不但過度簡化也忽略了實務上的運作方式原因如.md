@@ -4,20 +4,20 @@ title: "AI 晶片（GPU / TPU）的出貨受數種因素限制，但是如果只
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573992511738"
 final_url: "https://www.facebook.com/profile.php?id=61573992511738"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02wzpc99U1CbdEr2uMZw7Wja4omWiiLuPJkjeXJisSBkQgVXtM2KLYpd8hsABw4Pe4l&id=61573992511738"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0tTBRDyqeMXJVffzaafZT5DjDz85UY4h9Ehkz48G16rQg89D5ag1RCEaQZoA1veUnl&id=61573992511738"
 creation_time_utc: "2026-11-25T17:57:01+00:00"
-fetched_at_utc: "2026-12-13T14:21:32.167158+00:00"
+fetched_at_utc: "2026-12-14T15:31:34.435077+00:00"
 source: "public_graphql"
 attachment_type: ""
 attachment_url: ""
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnd6cGM5OVUxQ2JkRXIydU1adzdXamE0b21XaWlMdVBKa2plWEppc1NCa1FnVlh0TTJLTFlwZDhoc0FCdzRQZTRs"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwdFRCUkR5cWVNWEpWZmZ6YWFmWlQ1RGpEejg1VVk0aDlFaGt6NDhHMTZyUWc4OUQ1YWcxUkNFYVFab0ExdmVVbmw="
 page_canonical_url: ""
 ---
 
 # AI 晶片（GPU / TPU）的出貨受數種因素限制，但是如果只用「基礎建設的電力供應」和「晶片最大功耗（TDP）」這兩個因素來判斷出貨量，不但過度簡化，也忽略了實務上的運作方式，原因如下：
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02wzpc99U1CbdEr2uMZw7Wja4omWiiLuPJkjeXJisSBkQgVXtM2KLYpd8hsABw4Pe4l&id=61573992511738
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0tTBRDyqeMXJVffzaafZT5DjDz85UY4h9Ehkz48G16rQg89D5ag1RCEaQZoA1veUnl&id=61573992511738
 AI 晶片（GPU / TPU）的出貨受數種因素限制，但是如果只用「基礎建設的電力供應」和「晶片最大功耗（TDP）」這兩個因素來判斷出貨量，不但過度簡化，也忽略了實務上的運作方式，原因如下：
 
 1. 晶片不會一直以最大功耗運轉。

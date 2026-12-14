@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-13T14:21:19.508061+00:00",
+  "fetched_at_utc": "2026-12-14T15:31:21.103953+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122214088220486922",
-    "122214033158486922",
-    "122214032420486922"
+    "122214199550486922",
+    "122214195122486922",
+    "122214187916486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-13_信念是無聲的.md",
-    "data/美股老司機 3.0/2026-12-12_週六中午開心.md",
-    "data/美股老司機 3.0/2026-12-12_如果沒人相信你那你真是令人難以置信.md"
+    "data/美股老司機 3.0/2026-12-14_週日晚開心.md",
+    "data/美股老司機 3.0/2026-12-14_大神抄底.md",
+    "data/美股老司機 3.0/2026-12-14_ONDS.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

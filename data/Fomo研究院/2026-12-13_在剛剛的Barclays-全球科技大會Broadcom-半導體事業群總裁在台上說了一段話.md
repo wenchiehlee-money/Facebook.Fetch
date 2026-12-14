@@ -4,22 +4,22 @@ title: "在剛剛的Barclays 全球科技大會，Broadcom 半導體事業群總
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid036ZWV8t11RmRwDnsDNnvtWXzG8zH6haA1q8a3ShJDwM1mt8ocqypg7sZkvw6UGDhMl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0231sJDiNeaXyxeDSoAD1g335VRBq2vXydaMTudFGYTehUDZogSvJf3Pv7h2aubR7Sl&id=61573146584049"
 creation_time_utc: "2026-12-13T11:01:28+00:00"
-fetched_at_utc: "2026-12-13T14:20:59.215645+00:00"
+fetched_at_utc: "2026-12-14T15:30:53.017384+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938902231_122209044398771552_7092798796975644484_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zhcfLFMqoLUQ7kNvwEEWawi&_nc_oc=AdqluIxcbKZOVycH3bnuoO14CXiXN-udilbzg4I8NIxv1iAZ8FMHIYWg6stWsbQ0mls&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=eJNGkHxYInaHL78RBrbj1w&_nc_ss=7932e&oh=00_AQXqb9R-7jPyuRoCihl0XzDh3OR1HCWkE_GLpjnFpxZHdA&oe=6B248F3F"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMzZaV1Y4dDExUm1Sd0Ruc0RObnZ0V1h6Rzh6SDZoYUExcThhM1NoSkR3TTFtdDhvY3F5cGc3c1prdnc2VUdEaE1s"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938902231_122209044398771552_7092798796975644484_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zhcfLFMqoLUQ7kNvwFaHZxs&_nc_oc=AdrB0V_Ld28axTgF4gDU4t1GtzrQ8jNIX-yEwdtcuEKiTRpdmH0g9zdrKuELPer03CI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=2TSnwbE4g26Zquc8yvzDcw&_nc_ss=7932e&oh=00_AQXW3ReRj0nfVnP0IqWTMfgnbBwD8RhSKaGmm9QooTu-2Q&oe=6B25E0BF"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMjMxc0pEaU5lYVh5eGVEU29BRDFnMzM1VlJCcTJ2WHlkYU1UdWRGR1lUZWhVRFpvZ1N2SmYzUHY3aDJhdWJSN1Ns"
 page_canonical_url: ""
 ---
 
 # 在剛剛的Barclays 全球科技大會，Broadcom 半導體事業群總裁在台上，說了一段話。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid036ZWV8t11RmRwDnsDNnvtWXzG8zH6haA1q8a3ShJDwM1mt8ocqypg7sZkvw6UGDhMl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0231sJDiNeaXyxeDSoAD1g335VRBq2vXydaMTudFGYTehUDZogSvJf3Pv7h2aubR7Sl&id=61573146584049
 
-![在剛剛的Barclays 全球科技大會，Broadcom 半導體事業群總裁在台上，說了一段話。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938902231_122209044398771552_7092798796975644484_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zhcfLFMqoLUQ7kNvwEEWawi&_nc_oc=AdqluIxcbKZOVycH3bnuoO14CXiXN-udilbzg4I8NIxv1iAZ8FMHIYWg6stWsbQ0mls&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=eJNGkHxYInaHL78RBrbj1w&_nc_ss=7932e&oh=00_AQXqb9R-7jPyuRoCihl0XzDh3OR1HCWkE_GLpjnFpxZHdA&oe=6B248F3F)
+![在剛剛的Barclays 全球科技大會，Broadcom 半導體事業群總裁在台上，說了一段話。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938902231_122209044398771552_7092798796975644484_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zhcfLFMqoLUQ7kNvwFaHZxs&_nc_oc=AdrB0V_Ld28axTgF4gDU4t1GtzrQ8jNIX-yEwdtcuEKiTRpdmH0g9zdrKuELPer03CI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=2TSnwbE4g26Zquc8yvzDcw&_nc_ss=7932e&oh=00_AQXW3ReRj0nfVnP0IqWTMfgnbBwD8RhSKaGmm9QooTu-2Q&oe=6B25E0BF)
 在剛剛的Barclays 全球科技大會，Broadcom 半導體事業群總裁在台上，說了一段話。
 ​
 他說，最近接到很多電話，尤其是來自 Neocloud 的。他說，這對半導體同業來說或許是一門好生意。

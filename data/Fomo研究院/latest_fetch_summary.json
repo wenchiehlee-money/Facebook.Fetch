@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-13T14:20:59.215645+00:00",
+  "fetched_at_utc": "2026-12-14T15:30:53.017384+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122209044602771552",
-    "122209009268771552"
+    "122209152620771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-13_在剛剛的Barclays-全球科技大會Broadcom-半導體事業群總裁在台上說了一段話.md",
-    "data/Fomo研究院/2026-12-13_賣了二十幾年晶片的-NVIDIA突然想改行當包租公了.md"
+    "data/Fomo研究院/2026-12-14_老實說Dario-Amodei-已經在華盛頓成功實現監管捕獲.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-13T14:21:27.256268+00:00",
+  "fetched_at_utc": "2026-12-14T15:31:30.436125+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "122140087047311439"
+  ],
+  "new_markdown_files": [
+    "data/首席經濟學家情勒中心/2026-12-14_這才是中國消費轉型的硬傷政策習慣把人民當成生產者要求大家提高效率壓低成本支持國家競爭等產品堆出來又希望同一批人立刻變成出手大方的消費者薪水要壓低消費要拉高一隻羊.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-13T14:21:48.526042+00:00",
+  "fetched_at_utc": "2026-12-14T15:31:54.732047+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1605788904916653",
-    "1605736134921930",
-    "1605685738260303"
+    "1603297741832436",
+    "1606950184800525",
+    "1606894001472810"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-13_EPS-很高就是好公司財報大師張明輝看懂-ROE-才是真賺錢.md",
-    "data/商業周刊商周.com/2026-12-13_一邊照顧失智父親一邊徒步環島精神科醫師吳佳璇利用週末及假日花了約一年半分段走完台灣一圈.md",
-    "data/商業周刊商周.com/2026-12-13_二手書店嬰童王來襲台灣再成日本南進基地.md"
+    "data/商業周刊商周.com/2026-12-14_導入AI前企業流程準備好了嗎.md",
+    "data/商業周刊商周.com/2026-12-14_手機相機越做越先進Z世代卻迷上13年前的iPhone.md",
+    "data/商業周刊商周.com/2026-12-14_還在到處求明牌KP-點破拉長來看只靠問明牌幾乎賺不到錢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

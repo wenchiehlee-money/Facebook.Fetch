@@ -4,20 +4,20 @@ title: "黃仁勳恢復 Nvidia CEO 職位的分析："
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573992511738"
 final_url: "https://www.facebook.com/profile.php?id=61573992511738"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02GQa1HrQhJasappuKMRVVfqphTHbGDyE7jH4ANTg36zpF37Bsvc4Tq9jqtNfj1uY3l&id=61573992511738"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0CrvpNgnLTGXkaVzg2MWrsEkdqRov7NGTJPHAekACiz9hhT1RkR1GVXwQkkihg2irl&id=61573992511738"
 creation_time_utc: "2026-11-24T02:04:47+00:00"
-fetched_at_utc: "2026-12-13T14:21:32.167158+00:00"
+fetched_at_utc: "2026-12-14T15:31:34.435077+00:00"
 source: "public_graphql"
 attachment_type: ""
 attachment_url: ""
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMkdRYTFIclFoSmFzYXBwdUtNUlZWZnFwaFRIYkdEeUU3akg0QU5UZzM2enBGMzdCc3ZjNFRxOWpxdE5majF1WTNs"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwQ3J2cE5nbkxUR1hrYVZ6ZzJNV3JzRWtkcVJvdjdOR1RKUEhBZWtBQ2l6OWhoVDFSa1IxR1ZYd1Fra2loZzJpcmw="
 page_canonical_url: ""
 ---
 
 # 黃仁勳恢復 Nvidia CEO 職位的分析：
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02GQa1HrQhJasappuKMRVVfqphTHbGDyE7jH4ANTg36zpF37Bsvc4Tq9jqtNfj1uY3l&id=61573992511738
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0CrvpNgnLTGXkaVzg2MWrsEkdqRov7NGTJPHAekACiz9hhT1RkR1GVXwQkkihg2irl&id=61573992511738
 黃仁勳恢復 Nvidia CEO 職位的分析：
 
 1. 被移除的不確定性：
