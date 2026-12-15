@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-14T15:30:17.153770+00:00",
+  "fetched_at_utc": "2026-12-15T20:12:09.152935+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122150346435207208"
+    "122150450421207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-14_投資10檔股票賺了8檔最後卻不一定賺錢.md"
+    "data/大會計師 張明輝/2026-12-15_輝達只租不賣救新雲保訂單台灣供應鏈的新考驗是誰來背存貨.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

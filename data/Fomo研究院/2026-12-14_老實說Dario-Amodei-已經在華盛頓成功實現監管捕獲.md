@@ -4,22 +4,22 @@ title: "「老實說，Dario Amodei 已經在華盛頓成功實現監管捕獲�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02okGCSVpxiSTZPLzviDfUZKgZ7gienPArDKa4AL29VBzohEgeAu9L2CMw4aVywSHl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid026BESpTrSzVCDiP8J1VCQanBP8L17wAGJjjkFFKg7BpN9w4uJFYJpDwR3BhX5evDxl&id=61573146584049"
 creation_time_utc: "2026-12-14T10:27:26+00:00"
-fetched_at_utc: "2026-12-14T15:30:53.017384+00:00"
+fetched_at_utc: "2026-12-15T20:12:30.543654+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939650805_122209152554771552_2200346233806863125_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Bfu8DoeTEG0Q7kNvwHdT2EE&_nc_oc=AdocPU4p4TAKPQwVseIQUmvZRH487fiDl5ZHyCK0mTD5zeHaJDw5i06Wltdd1-0_uaA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=2TSnwbE4g26Zquc8yvzDcw&_nc_ss=7932e&oh=00_AQWcMxN2vtGRzXD8tpls0YqAy5smdsG434CaZ6zBzAKWMg&oe=6B25C524"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMm9rR0NTVnB4aVNUWlBMenZpRGZVWktnWjdnaWVuUEFyREthNEFMMjlWQnpvaEVnZUF1OUwyQ013NGFWeXdTSGw="
+image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939650805_122209152554771552_2200346233806863125_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zDX1epqKfGMQ7kNvwF-Uqyu&_nc_oc=AdpTr6Rmsur7pKx8v1gOqRXnQ5a8WEmpXomUsc2wqFlpMyWLGfe-qudvC2MW-yUmW5Q&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ZzhsgbXKJkujz4CR30gFMw&_nc_ss=7932e&oh=00_AQVJdV9qCm77tnvvA3qk_YorsI18vuIqALL1hqlmwgMXaQ&oe=6B278724"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMjZCRVNwVHJTelZDRGlQOEoxVkNRYW5CUDhMMTd3QUdKamprRkZLZzdCcE45dzR1SkZZSnBEd1IzQmhYNWV2RHhs"
 page_canonical_url: ""
 ---
 
 # 「老實說，Dario Amodei 已經在華盛頓成功實現監管捕獲。」
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02okGCSVpxiSTZPLzviDfUZKgZ7gienPArDKa4AL29VBzohEgeAu9L2CMw4aVywSHl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid026BESpTrSzVCDiP8J1VCQanBP8L17wAGJjjkFFKg7BpN9w4uJFYJpDwR3BhX5evDxl&id=61573146584049
 
-![「老實說，Dario Amodei 已經在華盛頓成功實現監管捕獲。」](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939650805_122209152554771552_2200346233806863125_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Bfu8DoeTEG0Q7kNvwHdT2EE&_nc_oc=AdocPU4p4TAKPQwVseIQUmvZRH487fiDl5ZHyCK0mTD5zeHaJDw5i06Wltdd1-0_uaA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=2TSnwbE4g26Zquc8yvzDcw&_nc_ss=7932e&oh=00_AQWcMxN2vtGRzXD8tpls0YqAy5smdsG434CaZ6zBzAKWMg&oe=6B25C524)
+![「老實說，Dario Amodei 已經在華盛頓成功實現監管捕獲。」](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939650805_122209152554771552_2200346233806863125_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zDX1epqKfGMQ7kNvwF-Uqyu&_nc_oc=AdpTr6Rmsur7pKx8v1gOqRXnQ5a8WEmpXomUsc2wqFlpMyWLGfe-qudvC2MW-yUmW5Q&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ZzhsgbXKJkujz4CR30gFMw&_nc_ss=7932e&oh=00_AQVJdV9qCm77tnvvA3qk_YorsI18vuIqALL1hqlmwgMXaQ&oe=6B278724)
 「老實說，Dario Amodei 已經在華盛頓成功實現監管捕獲。」
 ​
 說這番話的，是 2025 年白宮 AI 政策負責人 David Sacks，他在最新一集《All-In Podcast》中拋出了這個重磅指控。

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-14T15:30:53.017384+00:00",
+  "fetched_at_utc": "2026-12-15T20:12:30.543654+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122209152620771552"
+    "122209315304771552",
+    "122209259498771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-14_老實說Dario-Amodei-已經在華盛頓成功實現監管捕獲.md"
+    "data/Fomo研究院/2026-12-15_過去一段時間市場看甲骨文Oracle心裡其實一直懸著兩塊大石頭.md",
+    "data/Fomo研究院/2026-12-15_這幾年看科技股和-AI我們最習慣的節奏就是快.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

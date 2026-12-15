@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-14T15:31:16.848661+00:00",
+  "fetched_at_utc": "2026-12-15T20:12:46.312793+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122241634562502956",
-    "122241633560502956",
-    "122241633182502956"
+    "122241746306502956",
+    "122241743828502956",
+    "122241742856502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-14_摩根大通執行長AI可能快速取代工作社會必須提前做好準備.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-14_Dario-AmodeiAI有望加速疾病治療基因編輯與修復迎來新突破.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-14_你知道為什麼放空-Palantir-的空頭總是被修理得很慘嗎.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-15_每年12月至隔年3月為流感流行高峰-小編關心你的健康.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-15_Oracle-財報亮眼AI-雲端年增-146但自由現金流暴跌.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-15_美國消費者報告針對30個品牌的車輛在可靠性車主滿意度安全性及路試分數等方面給予年度評分.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

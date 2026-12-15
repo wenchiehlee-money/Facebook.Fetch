@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-14T15:30:32.345937+00:00",
+  "fetched_at_utc": "2026-12-15T20:12:17.545179+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1659255942911213",
-    "1658999846270156",
-    "1658771206293020"
+    "1660406429462831",
+    "1660179539485520",
+    "1660103409493133"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-14_Anthropic-獲券商看多週二最多-3.03-億股解禁.md",
-    "data/FinGuider 美股資訊網/2026-12-14_1214-1218-美股投資看什麼.md",
-    "data/FinGuider 美股資訊網/2026-12-14_甲骨文財報前瞻選擇權估股價波動約-15關注點整理.md"
+    "data/FinGuider 美股資訊網/2026-12-15_特斯拉輔助駕駛獲歐盟成員國表決支持等正式公告後擴大推送.md",
+    "data/FinGuider 美股資訊網/2026-12-15_美股-ETF-趨勢週報.md",
+    "data/FinGuider 美股資訊網/2026-12-15_傳輝達暫停向中國出貨多款原本符合美國規定的-AI-晶片.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

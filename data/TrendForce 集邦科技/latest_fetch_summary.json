@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-14T15:32:01.262915+00:00",
+  "fetched_at_utc": "2026-12-15T20:13:14.267716+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1588389766644776"
+  ],
+  "new_markdown_files": [
+    "data/TrendForce 集邦科技/2026-12-15_記憶體價格漲不停英特爾預估2027-年-PC-市場恐下滑10.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [

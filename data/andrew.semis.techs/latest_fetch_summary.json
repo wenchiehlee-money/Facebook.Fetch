@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-14T15:31:44.759452+00:00",
+  "fetched_at_utc": "2026-12-15T20:13:04.529091+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1718304679653004"
-  ],
-  "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-13_電腦及手機在過去的科技消費品時代扮演了人類工作及生活上的必要工具並創造了龐大的便利因價格相對低廉也很難量化其創收能力全球電腦及手機銷售模式多是賣斷很少租賃但到了.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

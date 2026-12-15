@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-14T15:31:39.315097+00:00",
+  "fetched_at_utc": "2026-12-15T20:13:00.332389+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1633929862082124"
+    "1634817901993320",
+    "1634201348721642"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-14_記憶體2027年要再反轉很難.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-15_台股反彈行情正在醞釀四大黑天鵝哪一隻會率先現身.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-14_台股反彈行情正在醞釀四大黑天鵝哪一隻會率先現身.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

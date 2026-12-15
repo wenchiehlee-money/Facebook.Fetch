@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-14T15:31:13.150488+00:00",
+  "fetched_at_utc": "2026-12-15T20:12:44.051645+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1696673978483890",
-    "1696580561826565",
-    "1696508745167080"
+    "1697795921705029",
+    "1697733038377984",
+    "1697661848385103"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-14_Apple-CEO-和我用的是同個Siri嗎非常懷疑真的有人會每天用很多次Siri還受得了.md",
-    "data/IEObserve 國際經濟觀察/2026-12-14_其實我在X上看到了超過一百次好萊塢要被顛覆遊戲業玩完動畫完蛋因為現在普通人都有能力可以製作高品質的內容.md",
-    "data/IEObserve 國際經濟觀察/2026-12-14_今天微軟和Meta兩大巨頭都出現了大面積故障.md"
+    "data/IEObserve 國際經濟觀察/2026-12-15_老巴的遺囑很妙不只給家人還有一個信託基金的錢是可以給長年專訪他的CNBC主持人Becky-Quick用的你每次在波克夏股東會都可以看到他巴菲特看起來是沒跟人家講.md",
+    "data/IEObserve 國際經濟觀察/2026-12-15_Google最猛的就是同一個東西可以不同團隊做五次然後再把4-5個都送進產品墳墓是冗余太多還是怕消費者不夠混亂.md",
+    "data/IEObserve 國際經濟觀察/2026-12-15_台股最近比較帶賽韓股跌到下午1330就跌不下去反彈了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

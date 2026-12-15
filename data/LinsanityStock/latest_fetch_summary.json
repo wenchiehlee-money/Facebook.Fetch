@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-14T15:31:50.280196+00:00",
+  "fetched_at_utc": "2026-12-15T20:13:08.522597+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1709937501176750"
+  ],
+  "new_markdown_files": [
+    "data/LinsanityStock/2026-12-15_台股這兩天還是比較辛苦台積電今天再度來測2000整數大關了以Fwd-PE前瞻本益比來看目前大概是15倍左右盤後剛公布的甲骨文財報數字也還算讓市場滿意盤後小漲1..md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",
   "notes": [
