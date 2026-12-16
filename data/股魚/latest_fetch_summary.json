@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-15T20:12:24.969151+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:22.338779+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1645161317649951",
-    "1644844717681611",
-    "1644690561030360"
+    "1646256197540463",
+    "1645943530905063",
+    "1645849360914480"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-15_不只00406A-這些ETF也有採用-covered-call選擇權收益策略.md",
-    "data/股魚/2026-12-15_現在對股市的看法就像是薛定諤的貓只要不觀測帳戶狀況它就處於可能是虧損可能是獲利的疊加態只有打開的瞬間才知道真正狀態.md",
-    "data/股魚/2026-12-15_自從國安基金進場與禁空令出動後觀察12月開始的融資維持率不含ETF數據發現期間雖然股市有起有落但整體的融資維持率不含ETF又降到快低於130的水準.md"
+    "data/股魚/2026-12-16_00918-現金股利年增-108-給你啦比它敢給又比它會賺的還真沒幾檔.md",
+    "data/股魚/2026-12-16_玄學投資我就問還有誰.md",
+    "data/股魚/2026-12-16_股市一跌就砍在阿呆谷這檔股債雙刀流ETF居然能在景氣最爛時自動幫你撿便宜.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

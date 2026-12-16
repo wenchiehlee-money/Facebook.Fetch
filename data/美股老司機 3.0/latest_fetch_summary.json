@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-15T20:12:48.765506+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:47.539147+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122214346334486922",
-    "122214345836486922",
-    "122214344366486922"
+    "122214397196486922",
+    "122214391220486922",
+    "122214390902486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-15_週二早開心.md",
-    "data/美股老司機 3.0/2026-12-15_NVDA.md",
-    "data/美股老司機 3.0/2026-12-15_PPI數據.md"
+    "data/美股老司機 3.0/2026-12-16_週二晚打鬧.md",
+    "data/美股老司機 3.0/2026-12-16_分享--Part-II.md",
+    "data/美股老司機 3.0/2026-12-16_分享.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

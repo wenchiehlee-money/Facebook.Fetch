@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-15T20:12:11.997502+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:08.689003+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1243074054950612",
-    "1242908694967148",
-    "1242906761634008"
+    "1476358787890849"
   ],
   "new_markdown_files": [
-    "data/游庭皓的財經皓角/2026-12-15_警察局也會遭小偷資安大廠趨勢科技也遭駭客攻擊客戶帳號及密碼外洩逾5萬項資訊資產緊急防護.md",
-    "data/游庭皓的財經皓角/2026-12-15_全球AI算力租賃市場出現嚴重的價格倒掛短期算力租賃價格高達每MW每年4000萬至5000萬美元但1至3年期合約僅約2000萬至2300萬美元4至5年期長約更降至.md",
-    "data/游庭皓的財經皓角/2026-12-15_過去兩個月投資人並未大規模撤出股市而是轉向好市多沃爾瑪禮來波克夏蘋果寶僑百健Visa及萬事達卡等九檔大型優質股.md"
+    "data/游庭皓的財經皓角/2026-12-16_20261216三輝達破底危機緩跌要人命外資大撤退-內資沒信心-央行如何接招早晨財經速解讀.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",

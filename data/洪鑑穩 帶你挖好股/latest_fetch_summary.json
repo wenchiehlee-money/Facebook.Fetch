@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-15T20:13:00.332389+00:00",
+  "fetched_at_utc": "2026-12-16T12:15:00.181066+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1634817901993320",
-    "1634201348721642"
+    "1635992655209178",
+    "1635324035276040"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-15_台股反彈行情正在醞釀四大黑天鵝哪一隻會率先現身.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-14_台股反彈行情正在醞釀四大黑天鵝哪一隻會率先現身.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-16_AI資本支出愈來愈高為什麼我對2027年的台股反而愈來愈謹慎.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-15_AI究竟是不是泡沫霍華馬克斯最擔心的三件事.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

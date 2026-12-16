@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-15T20:12:27.974341+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:25.045749+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,13 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1609500054557259",
-    "1609381207902477"
+    "1610090454498219"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-15_開發治療掉髮藥的Absci盤前發布效果優秀的結果大漲近90結果數據僅依據7個患者開盤跳水超過三成.md",
-    "data/美股探路客/2026-12-15_OpenAI的甜甜圈硬體裝置結合剛推出的語音控制電腦功能Skydive一切都合理了.md"
+    "data/美股探路客/2026-12-16_非常令人擔憂的警訊美股融資餘額相對M2的比值已經自與2000年網路泡沫相當的水平滑落.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
@@ -26,7 +24,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

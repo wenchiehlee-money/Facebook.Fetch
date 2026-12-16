@@ -4,22 +4,22 @@ title: "美國當地股票交易所，包括NYSE Arca、Nasdaq、Cobe EDGX從202
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0wCX2AudvgchdkDhQxyhCzzdPvLyE7yoFVKQZjGD7LFk6834qBVZNyHove2QNyg26l"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0313xjMaZkY6XMgr68qXjgSFgg6WmMNMEkpWyyXRDebeS2jH4CAz7FL7EKjWeLrbuml"
 creation_time_utc: "2026-12-14T23:45:02+00:00"
-fetched_at_utc: "2026-12-15T20:12:20.891042+00:00"
+fetched_at_utc: "2026-12-16T12:14:18.808768+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932671831_1593708032562591_9072912056290799117_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bbEUEo68nbIQ7kNvwFBTxBy&_nc_oc=AdoBZPsoqhrtuzrSryHAAdfyxAUIVcCE5Q92rR7xtbWOyd6Pveidke9G6B9B7HRKBkw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=MAV5qSy-wKV8kJVK1FtTZg&_nc_ss=7932e&oh=00_AQX2TAog_K_O_Tp9w9HiPnYknvITRQquGtf4PDhh19Tq-Q&oe=6B276188"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwd0NYMkF1ZHZnY2hka0RoUXh5aEN6emRQdkx5RTd5b0ZWS1FaakdEN0xGazY4MzRxQlZaTnlIb3ZlMlFOeWcyNmw="
+image_url: "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932671831_1593708032562591_9072912056290799117_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bbEUEo68nbIQ7kNvwHg17aM&_nc_oc=AdoYCqhBFlSPL-5peo72H3abZqWFI4yMwXNIoAZomdWKT0VMfUCNrKmHfRIfkHNEyGs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=ikMn6pOqUyOU2Xc3jAc_NQ&_nc_ss=7932e&oh=00_AQWvh0ZjT4x4MRNblps6wCQmaLMbAujIS8ncKnFsFZSz0A&oe=6B284288"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMzEzeGpNYVprWTZYTWdyNjhxWGpnU0ZnZzZXbU1OTUVrcFd5eVhSRGViZVMyakg0Q0F6N0ZMN0VLaldlTHJidW1s"
 page_canonical_url: ""
 ---
 
 # 美國當地股票交易所，包括NYSE Arca、Nasdaq、Cobe EDGX從2026年十二月6日開始，採用新的交易時間。新制簡稱為23/5。意即是一天23小時，一週五天。
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0wCX2AudvgchdkDhQxyhCzzdPvLyE7yoFVKQZjGD7LFk6834qBVZNyHove2QNyg26l
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0313xjMaZkY6XMgr68qXjgSFgg6WmMNMEkpWyyXRDebeS2jH4CAz7FL7EKjWeLrbuml
 
-![美國當地股票交易所，包括NYSE Arca、Nasdaq、Cobe EDGX從2026年十二月6日開始，採用新的交易時間。新制簡稱為23/5。意即是一天23小時，一週五天。](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932671831_1593708032562591_9072912056290799117_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bbEUEo68nbIQ7kNvwFBTxBy&_nc_oc=AdoBZPsoqhrtuzrSryHAAdfyxAUIVcCE5Q92rR7xtbWOyd6Pveidke9G6B9B7HRKBkw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=MAV5qSy-wKV8kJVK1FtTZg&_nc_ss=7932e&oh=00_AQX2TAog_K_O_Tp9w9HiPnYknvITRQquGtf4PDhh19Tq-Q&oe=6B276188)
+![美國當地股票交易所，包括NYSE Arca、Nasdaq、Cobe EDGX從2026年十二月6日開始，採用新的交易時間。新制簡稱為23/5。意即是一天23小時，一週五天。](https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932671831_1593708032562591_9072912056290799117_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bbEUEo68nbIQ7kNvwHg17aM&_nc_oc=AdoYCqhBFlSPL-5peo72H3abZqWFI4yMwXNIoAZomdWKT0VMfUCNrKmHfRIfkHNEyGs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=ikMn6pOqUyOU2Xc3jAc_NQ&_nc_ss=7932e&oh=00_AQWvh0ZjT4x4MRNblps6wCQmaLMbAujIS8ncKnFsFZSz0A&oe=6B284288)
 美國當地股票交易所，包括NYSE Arca、Nasdaq、Cobe EDGX從2026年十二月6日開始，採用新的交易時間。新制簡稱為23/5。意即是一天23小時，一週五天。
 
 原本美國的股票交易所(Exchange)，在一個交易日有三個交易時段，分別是:

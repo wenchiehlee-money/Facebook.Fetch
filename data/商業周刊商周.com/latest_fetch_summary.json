@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-15T20:13:11.070397+00:00",
+  "fetched_at_utc": "2026-12-16T12:15:11.601647+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1608121538016723",
-    "1608068968021980",
-    "1608023251359885"
+    "1609245421237668",
+    "1609178477911029",
+    "1609132871248923"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-15_進入AI時代這個全球最快樂的國度還能繼續快樂嗎.md",
-    "data/商業周刊商周.com/2026-12-15_營收大增38股價卻漲不動甲骨文借錢蓋AI機房最大房客OpenAI能付完租金嗎.md",
-    "data/商業周刊商周.com/2026-12-15_今年是記憶體族群賺翻的一年但這波熱浪明年恐難延續.md"
+    "data/商業周刊商周.com/2026-12-16_王品積極布局的火鍋燒肉饗賓卻決定不做.md",
+    "data/商業周刊商周.com/2026-12-16_過去客戶搶著買輝達晶片如今卻傳出輝達願意讓亞馬遜近一年後再付錢.md",
+    "data/商業周刊商周.com/2026-12-16_繼亞利桑那州之後台積電的美國版圖再擴大.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

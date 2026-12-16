@@ -6,7 +6,7 @@ source_page: "HKEPC"
 requested_url: "https://www.facebook.com/saved/?list_id=10222174769398438&referrer=SAVE_DASHBOARD_NAVIGATION_PANEL"
 post_url: "https://www.facebook.com/hkepc/posts/pfbid02MCqayxPkJs5pDaWV8Ggqpw7LtatpWZawbbiz4C8BFcCggjXMhcU6VpdHFa4kDz5nl"
 creation_time_utc: ""
-fetched_at_utc: "2026-12-15T20:12:07.041838+00:00"
+fetched_at_utc: "2026-12-16T12:14:01.805107+00:00"
 source: "saved_list"
 ---
 

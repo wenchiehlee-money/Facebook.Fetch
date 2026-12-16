@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-15T20:12:14.718186+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:11.799558+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1471125461797761"
+    "1472099538367020"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-15_AI-週報GTA6-遭-AI-加速移植人類神經元竟能控制機器人.md"
+    "data/行銷資料科學/2026-12-16_Excel--AI-免費直播課善用-AI又不暴露個資.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

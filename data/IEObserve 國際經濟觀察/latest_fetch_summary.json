@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-15T20:12:44.051645+00:00",
+  "fetched_at_utc": "2026-12-16T12:14:41.421900+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1697795921705029",
-    "1697733038377984",
-    "1697661848385103"
+    "1698672954950659",
+    "1698609821623639"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-15_老巴的遺囑很妙不只給家人還有一個信託基金的錢是可以給長年專訪他的CNBC主持人Becky-Quick用的你每次在波克夏股東會都可以看到他巴菲特看起來是沒跟人家講.md",
-    "data/IEObserve 國際經濟觀察/2026-12-15_Google最猛的就是同一個東西可以不同團隊做五次然後再把4-5個都送進產品墳墓是冗余太多還是怕消費者不夠混亂.md",
-    "data/IEObserve 國際經濟觀察/2026-12-15_台股最近比較帶賽韓股跌到下午1330就跌不下去反彈了.md"
+    "data/IEObserve 國際經濟觀察/2026-12-16_今天台股大奇蹟日一堆從跌停拉到漲停的公司單日來回振幅20.md",
+    "data/IEObserve 國際經濟觀察/2026-12-16_德州州長-Abbott-正式宣布台積電已選定-Brazos-County-作為美國第二個先進製程製造園區投資金額-226-億美元.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }
