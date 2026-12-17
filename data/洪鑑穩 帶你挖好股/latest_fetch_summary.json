@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-16T12:15:00.181066+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:42.801507+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1635992655209178",
-    "1635324035276040"
+    "1637051715103272",
+    "1636557601819350"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-16_AI資本支出愈來愈高為什麼我對2027年的台股反而愈來愈謹慎.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-15_AI究竟是不是泡沫霍華馬克斯最擔心的三件事.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-17_美國會不會成為下一個大英帝國.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-16_美股有一項衡量市場槓桿風險的指標那就是美國投資人融資餘額占M2貨幣供給量的比率今年一度超越2000年網路泡沫以及2007年金融海嘯前夕我們該為此感到緊張嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

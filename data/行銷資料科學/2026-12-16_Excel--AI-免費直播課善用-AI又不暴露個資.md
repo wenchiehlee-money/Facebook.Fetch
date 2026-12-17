@@ -4,21 +4,23 @@ title: "【Excel × AI 免費直播課】善用 AI，又不暴露個資！🚀"
 page_title: ""
 requested_url: "https://www.facebook.com/MarketingDataScienceTMR"
 final_url: "https://www.facebook.com/MarketingDataScienceTMR"
-post_url: "https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid02oR9o1J4L9DJDR3gBAndqKYNqCUxTDAZWKyiyMZASE4itE6Q7mbeRHGmwztZGbCWZl"
+post_url: "https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid0jsWc68RyHp4HHySGqKvzG1PnhJiag7UCm9WxY2ZHUpC8g27LDGAhAwYFE8x3ueZ7l"
 creation_time_utc: "2026-12-16T09:30:38+00:00"
-fetched_at_utc: "2026-12-16T12:14:11.799558+00:00"
+fetched_at_utc: "2026-12-17T07:05:41.859013+00:00"
 source: "public_graphql"
 attachment_type: ""
-attachment_url: "https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid02oR9o1J4L9DJDR3gBAndqKYNqCUxTDAZWKyiyMZASE4itE6Q7mbeRHGmwztZGbCWZl"
+attachment_url: "https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid0jsWc68RyHp4HHySGqKvzG1PnhJiag7UCm9WxY2ZHUpC8g27LDGAhAwYFE8x3ueZ7l"
 image_url: ""
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMm9SOW8xSjRMOURKRFIzZ0JBbmRxS1lOcUNVeFREQVpXS3lpeU1aQVNFNGl0RTZRN21iZVJIR213enRaR2JDV1ps"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwanNXYzY4UnlIcDRISHlTR3FLdnpHMVBuaEppYWc3VUNtOVd4WTJaSFVwQzhnMjdMREdBaEF3WUZFOHgzdWVaN2w="
 page_canonical_url: ""
 ---
 
 # 【Excel × AI 免費直播課】善用 AI，又不暴露個資！🚀
 
-原文連結: https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid02oR9o1J4L9DJDR3gBAndqKYNqCUxTDAZWKyiyMZASE4itE6Q7mbeRHGmwztZGbCWZl
+原文連結: https://www.facebook.com/MarketingDataScienceTMR/posts/pfbid0jsWc68RyHp4HHySGqKvzG1PnhJiag7UCm9WxY2ZHUpC8g27LDGAhAwYFE8x3ueZ7l
 【Excel × AI 免費直播課】善用 AI，又不暴露個資！🚀
+報名頁連結:
+https://tmrmds.co/ai-livestream/excel-ai/
 
 想用 AI 提升 Excel 工作效率，卻擔心上傳報名名單、客戶資料時，會有個資外洩的風險？
 
@@ -42,6 +44,8 @@ page_canonical_url: ""
 🎥 平台：YouTube 免費直播
 👨‍🏫 講師：鍾皓軒老師
 
-🔥 留言【EXCEL】，立即索取免費報名連結！
+報名頁連結:
+https://tmrmds.co/ai-livestream/excel-ai/
+🔥 或留言【EXCEL】傳送免費報名連結！
 
 #Excel #AI工具 #Codex #免費直播 #資料安全 #職場效率

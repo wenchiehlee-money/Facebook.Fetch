@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-16T12:14:14.710373+00:00",
+  "fetched_at_utc": "2026-12-17T07:05:45.858564+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1661276839375790",
-    "1661096969393777",
-    "1660996912737116"
+    "1662196549283819",
+    "1662014565968684"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-16_意法半導體STM宣布與亞馬遜AMZN旗下-AWS-達成今年第二份多年期數十億美元規模的商業協議將擴大開發及供應磷化銦連續波雷射InP-CW-Laser以滿足-A.md",
-    "data/FinGuider 美股資訊網/2026-12-16_輝達向甲骨文提供-157-億融資額度AI-產業循環融資疑慮再起.md",
-    "data/FinGuider 美股資訊網/2026-12-16_台積電TSM已選定在德州東南部的布拉索斯郡Brazos-County興建大型半導體製造園區投資規模達-226-億美元這是台積電在亞利桑那州之外正式在美國新開闢一.md"
+    "data/FinGuider 美股資訊網/2026-12-17_蘋果與美光敲定約-85-億美元採購承諾.md",
+    "data/FinGuider 美股資訊網/2026-12-16_SpaceXSPCX正與博通AVGO合作開發客製化-AI-晶片最快將於-2028-年中開始生產但也可能要等到-2029-年不過馬斯克於數小時後已在-X-表示此說.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-16T12:14:44.592319+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:23.193249+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122241851174502956",
-    "122241848990502956",
-    "122241821600502956"
+    "122241939416502956",
+    "122241923750502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-16_FSD歐洲市場可能迎來重要突破.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-16_恭喜今天口袋有AMD的同學.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-16_20年投資成績單你以為在挑基金其實只有5能真正打敗大盤.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-17_ANT-股價創下-134-美元的歷史新高市值達到-1.76-兆美元.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-16_科技股估值大分流高成長就值得高本益比嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

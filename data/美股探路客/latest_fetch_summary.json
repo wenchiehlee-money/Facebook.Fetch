@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-16T12:14:25.045749+00:00",
+  "fetched_at_utc": "2026-12-17T07:05:59.995669+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1610090454498219"
+    "1611237811050150",
+    "1611091524398112",
+    "1611071717733426"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-16_非常令人擔憂的警訊美股融資餘額相對M2的比值已經自與2000年網路泡沫相當的水平滑落.md"
+    "data/美股探路客/2026-12-17_繼12月初後再次謠傳美國政府即將入股Nvidia輝達9.9.md",
+    "data/美股探路客/2026-12-17_期權分佈預告SP-500年底目標可能在7250.md",
+    "data/美股探路客/2026-12-17_昨天Nvidia輝達利空已不再下跌且漲幅比QQQXLK都高大賣空反手做多認為已是價值投資看來至少短線見底了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

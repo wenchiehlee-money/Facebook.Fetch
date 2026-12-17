@@ -4,22 +4,22 @@ title: "過去兩個月，市場一直在問同一個問題：CoreWeave 是不�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0JWn6RZmy6m5efVafq1zGmAUUfJqGSodoyehqAEUvQCnP6RXkz9EbJaFp5T2T9Fqrl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02NNDocEhnx6spQ5JkbUYZLayYpbwcuQsQA4a6Rc7uwMywEuktTCFtAhXBMUtwmrzel&id=61573146584049"
 creation_time_utc: "2026-12-16T02:13:05+00:00"
-fetched_at_utc: "2026-12-16T12:14:27.459410+00:00"
+fetched_at_utc: "2026-12-17T07:06:03.363818+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/961468083_122209378748771552_2095838298922766365_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P-qjH1npdZ4Q7kNvwFHy3Ea&_nc_oc=AdrcwbdriDOwqtAn19Pq5vjGB9B3mua8gvP7zNydPjBRKrNk07VIjwvAs6UnNr99BCA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9GmjpE8R_0vP1x24dAEk5g&_nc_ss=7932e&oh=00_AQUIeuWB5WXVrwHCm1dij7xj9csTP3bvVC_alujfEHfJFw&oe=6B2853D9"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwSlduNlJabXk2bTVlZlZhZnExekdtQVVVZkpxR1NvZG95ZWhxQUVVdlFDblA2UlhrejlFYkphRnA1VDJUOUZxcmw="
+image_url: "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/961468083_122209378748771552_2095838298922766365_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P-qjH1npdZ4Q7kNvwHzHkQU&_nc_oc=Adq2iPYTC-QJ6n-RB8cp0oLd-fvxx7-xw_PwqBXi6TITtYeZVjbkp8eLgVFQWgE6tUw&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=vNDx8wVmyDiVbnbfxLveaQ&_nc_ss=7932e&oh=00_AQWqqX93QwMGCztJJG6XYDDL_GRkF5lgrjmLvS5xk1WMmA&oe=6B296D19"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMk5ORG9jRWhueDZzcFE1SmtiVVlaTGF5WXBid2N1UXNRQTRhNlJjN3V3TXl3RXVrdFRDRnRBaFhCTVV0d21yemVs"
 page_canonical_url: ""
 ---
 
 # 過去兩個月，市場一直在問同一個問題：CoreWeave 是不是借不到錢了？
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0JWn6RZmy6m5efVafq1zGmAUUfJqGSodoyehqAEUvQCnP6RXkz9EbJaFp5T2T9Fqrl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02NNDocEhnx6spQ5JkbUYZLayYpbwcuQsQA4a6Rc7uwMywEuktTCFtAhXBMUtwmrzel&id=61573146584049
 
-![過去兩個月，市場一直在問同一個問題：CoreWeave 是不是借不到錢了？](https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/961468083_122209378748771552_2095838298922766365_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P-qjH1npdZ4Q7kNvwFHy3Ea&_nc_oc=AdrcwbdriDOwqtAn19Pq5vjGB9B3mua8gvP7zNydPjBRKrNk07VIjwvAs6UnNr99BCA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9GmjpE8R_0vP1x24dAEk5g&_nc_ss=7932e&oh=00_AQUIeuWB5WXVrwHCm1dij7xj9csTP3bvVC_alujfEHfJFw&oe=6B2853D9)
+![過去兩個月，市場一直在問同一個問題：CoreWeave 是不是借不到錢了？](https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/961468083_122209378748771552_2095838298922766365_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P-qjH1npdZ4Q7kNvwHzHkQU&_nc_oc=Adq2iPYTC-QJ6n-RB8cp0oLd-fvxx7-xw_PwqBXi6TITtYeZVjbkp8eLgVFQWgE6tUw&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=vNDx8wVmyDiVbnbfxLveaQ&_nc_ss=7932e&oh=00_AQWqqX93QwMGCztJJG6XYDDL_GRkF5lgrjmLvS5xk1WMmA&oe=6B296D19)
 過去兩個月，市場一直在問同一個問題：CoreWeave 是不是借不到錢了？
 ​
 當時它總部的無擔保債殖利率升到 16% 至 18%，CFO乾脆表明這麼貴的債不發了，外界都在算它還能撐多久。

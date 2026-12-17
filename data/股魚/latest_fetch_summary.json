@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-16T12:14:22.338779+00:00",
+  "fetched_at_utc": "2026-12-17T07:05:55.917486+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1646256197540463",
-    "1645943530905063",
-    "1645849360914480"
-  ],
-  "new_markdown_files": [
-    "data/股魚/2026-12-16_00918-現金股利年增-108-給你啦比它敢給又比它會賺的還真沒幾檔.md",
-    "data/股魚/2026-12-16_玄學投資我就問還有誰.md",
-    "data/股魚/2026-12-16_股市一跌就砍在阿呆谷這檔股債雙刀流ETF居然能在景氣最爛時自動幫你撿便宜.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",
   "notes": [

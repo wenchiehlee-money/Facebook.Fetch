@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-16T12:15:11.601647+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:56.191932+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1609245421237668",
-    "1609178477911029",
-    "1609132871248923"
+    "1610071877821689",
+    "1610030017825875",
+    "1609984694497074"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-16_王品積極布局的火鍋燒肉饗賓卻決定不做.md",
-    "data/商業周刊商周.com/2026-12-16_過去客戶搶著買輝達晶片如今卻傳出輝達願意讓亞馬遜近一年後再付錢.md",
-    "data/商業周刊商周.com/2026-12-16_繼亞利桑那州之後台積電的美國版圖再擴大.md"
+    "data/商業周刊商周.com/2026-12-17_為了重新打開美國市場台灣自行車龍頭巨大光是退還移工的招聘費用就花了約1億元.md",
+    "data/商業周刊商周.com/2026-12-17_世芯毛利率只有聯發科一半財報大師張明輝教你看懂獲利真相.md",
+    "data/商業周刊商周.com/2026-12-17_年初川普的對等關稅遭美國最高法院判決違法各國當初為了降稅許下的承諾還要不要兌現.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

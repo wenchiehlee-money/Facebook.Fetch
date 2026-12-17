@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-16T12:14:41.421900+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:19.907922+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1698672954950659",
-    "1698609821623639"
+    "1699663978184890",
+    "1699580001526621",
+    "1699420318209256"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-16_今天台股大奇蹟日一堆從跌停拉到漲停的公司單日來回振幅20.md",
-    "data/IEObserve 國際經濟觀察/2026-12-16_德州州長-Abbott-正式宣布台積電已選定-Brazos-County-作為美國第二個先進製程製造園區投資金額-226-億美元.md"
+    "data/IEObserve 國際經濟觀察/2026-12-17_最近機器人概念股相對非常強勢.md",
+    "data/IEObserve 國際經濟觀察/2026-12-17_Bill-Ackman的視角可以看他為什麼覺得市場現在很便宜但大型機構可能會避開Nvidia.md",
+    "data/IEObserve 國際經濟觀察/2026-12-16_就算是最支持Nvidia的大客戶也必然會做自己的ASIC晶片基本上最先進晶片的產能都還是必須要和台積電要.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

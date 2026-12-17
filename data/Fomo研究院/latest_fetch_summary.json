@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-16T12:14:27.459410+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:03.363818+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122209423370771552",
-    "122209378880771552"
+    "122209485572771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-16_11-月甲骨文向市場借了-100-億美元因為沒有拿資產作保投資人開出的利息高達-7-到-8.65但財報隔天提交的-10-Q-報告裡卻出現另一筆-157-億美元的.md",
-    "data/Fomo研究院/2026-12-16_過去兩個月市場一直在問同一個問題CoreWeave-是不是借不到錢了.md"
+    "data/Fomo研究院/2026-12-17_G20-峰會閉幕記者會上記者問了Donald-Trump一個關於黃仁勳的問題.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

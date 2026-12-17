@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-16T12:14:50.292612+00:00",
+  "fetched_at_utc": "2026-12-17T07:06:30.851632+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1459908206307329",
-    "1459808739650609",
-    "1459727969658686"
+    "1460134432951373",
+    "1460016216296528"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-12-16_新簽-420-億美元為何訂單簿反而縮小.md",
-    "data/徐立言/2026-12-16_一整年累積下來的指數升幅竟然在十二月中旬短短兩個交易日的高開低走中歸零昨晚美股收市後道指與納指雙雙跌穿-2026-年初起點標普-500-指數距離全年歸零亦只剩下.md",
-    "data/徐立言/2026-12-16_一塊不黏烤爐表面為何令市值蒸發數十億美元.md"
+    "data/徐立言/2026-12-16_從輕資產神話到兆元重工業科技巨頭正換上另一副骨頭.md",
+    "data/徐立言/2026-12-16_你是否覺得需求強勁便足以支撐擴張.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",
