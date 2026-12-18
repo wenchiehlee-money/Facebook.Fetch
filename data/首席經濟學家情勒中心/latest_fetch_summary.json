@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-17T07:06:34.813680+00:00",
+  "fetched_at_utc": "2026-12-18T06:27:52.647351+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "122140493769311439",
+    "122140473915311439"
+  ],
+  "new_markdown_files": [
+    "data/首席經濟學家情勒中心/2026-12-17_升息評論.md",
+    "data/首席經濟學家情勒中心/2026-12-17_如果理事全數一致同意升息連反對票都沒有那恐怕問題在於升太晚了.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-17T07:06:30.851632+00:00",
+  "fetched_at_utc": "2026-12-18T06:27:50.067454+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "1460134432951373",
-    "1460016216296528"
-  ],
-  "new_markdown_files": [
-    "data/徐立言/2026-12-16_從輕資產神話到兆元重工業科技巨頭正換上另一副骨頭.md",
-    "data/徐立言/2026-12-16_你是否覺得需求強勁便足以支撐擴張.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",
   "notes": [

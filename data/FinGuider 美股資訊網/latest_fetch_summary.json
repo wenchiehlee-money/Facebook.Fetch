@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-17T07:05:45.858564+00:00",
+  "fetched_at_utc": "2026-12-18T06:27:19.755200+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1662196549283819",
-    "1662014565968684"
+    "1663453919158082",
+    "1663229642513843",
+    "1663130915857049"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-17_蘋果與美光敲定約-85-億美元採購承諾.md",
-    "data/FinGuider 美股資訊網/2026-12-16_SpaceXSPCX正與博通AVGO合作開發客製化-AI-晶片最快將於-2028-年中開始生產但也可能要等到-2029-年不過馬斯克於數小時後已在-X-表示此說.md"
+    "data/FinGuider 美股資訊網/2026-12-18_NikeNKEFY2027Q2-營收年減-11轉型還需更長時間.md",
+    "data/FinGuider 美股資訊網/2026-12-18_輝達傳提議保留-Rubin-伺服器每-GPU-小時先分約-5-美元.md",
+    "data/FinGuider 美股資訊網/2026-12-17_美光MU盤後發布-FY2027Q1-財報營收年增-366-至-636.1-億美元超越市場預期的-621.2-億調整後-EPS-報-39.93-美元優於預期的-3.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

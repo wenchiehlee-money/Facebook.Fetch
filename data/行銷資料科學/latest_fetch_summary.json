@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-17T07:05:41.859013+00:00",
+  "fetched_at_utc": "2026-12-18T06:27:16.819376+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1472264235017217"
+    "1473166944926946",
+    "1473072581603049"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-16_這個-25-人團隊竟讓科技巨頭輸了.md"
+    "data/行銷資料科學/2026-12-17_Excel--AI-免費直播課報名.md",
+    "data/行銷資料科學/2026-12-17_沒有-AI-就無法發揮價值的才是-AI-原生人才.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

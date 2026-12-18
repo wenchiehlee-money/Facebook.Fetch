@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-17T07:06:52.624911+00:00",
+  "fetched_at_utc": "2026-12-18T06:28:04.482499+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1712481674255666"
-  ],
-  "new_markdown_files": [
-    "data/LinsanityStock/2026-12-17_台積電的2000元大關從11月以來至少回測了有5次左右每次都是隔天或是2天內馬上出現反彈.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",
   "notes": [
