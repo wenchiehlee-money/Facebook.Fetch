@@ -1,5 +1,11 @@
 # Facebook.Fetch
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [貼文擷取](fetch_facebook_posts.py) · [欄位定義](raw_column_definition.md)
+
+## 專案說明
+
 用這個專案抓取指定的 Facebook 頁面連結，並把新貼文存到 `data/` 目錄。
 
 <!-- AUTO-GENERATED:POSTS START -->
