@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-18T06:27:31.264684+00:00",
+  "fetched_at_utc": "2026-12-19T06:04:45.095136+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122209520786771552",
-    "122209517984771552"
+    "122209691846771552",
+    "122209625612771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-17_今天美國商務部長-Howard-Lutnick-要走進參議院銀行委員會宣誓作證交代-Nvidia-的高階晶片究竟是怎麼流進中國的.md",
-    "data/Fomo研究院/2026-12-17_有趣的是幾個月前蘋果和美光還在互噴.md"
+    "data/Fomo研究院/2026-12-19_一家公司剛簽下蘋果-85-億美元大單宣布砸-250-億美元在紐約蓋先進封裝廠財報全面超標每天還在市場上買進-27-億美元的自家股票.md",
+    "data/Fomo研究院/2026-12-18_前一天才剛傳出蘋果跟美光簽了-85-億美元的記憶體大單隔天美光開法說會結果全場加起來只提了兩次不到兩分鐘.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

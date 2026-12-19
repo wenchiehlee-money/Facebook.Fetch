@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-18T06:27:19.755200+00:00",
+  "fetched_at_utc": "2026-12-19T06:04:31.629248+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1663453919158082",
-    "1663229642513843",
-    "1663130915857049"
+    "1664612915708849",
+    "1663913929112081"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-18_NikeNKEFY2027Q2-營收年減-11轉型還需更長時間.md",
-    "data/FinGuider 美股資訊網/2026-12-18_輝達傳提議保留-Rubin-伺服器每-GPU-小時先分約-5-美元.md",
-    "data/FinGuider 美股資訊網/2026-12-17_美光MU盤後發布-FY2027Q1-財報營收年增-366-至-636.1-億美元超越市場預期的-621.2-億調整後-EPS-報-39.93-美元優於預期的-3.md"
+    "data/FinGuider 美股資訊網/2026-12-19_甲骨文新墨西哥州-AI-資料中心配套天然氣管線再度延期.md",
+    "data/FinGuider 美股資訊網/2026-12-18_美東-12-月-18-日美股迎來今年最後一次季度衍生品集中到期彭博引述花旗估算當天到期的指數ETF-與個股選擇權名目價值約-7.6-兆美元創歷史新高.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

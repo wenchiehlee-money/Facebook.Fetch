@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-18T06:27:26.128196+00:00",
+  "fetched_at_utc": "2026-12-19T06:04:38.935547+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1647665877399495",
-    "1647562247409858",
-    "1647525817413501"
-  ],
-  "new_markdown_files": [
-    "data/股魚/2026-12-17_美股輝達跟費半大漲期貨夜盤也跟著衝出去上攻1000多點收復40000點指日可待.md",
-    "data/股魚/2026-12-17_國安加碼央行升息不確定因素正在減少利多消息逐一浮現CPO行情在明年噴發.md",
-    "data/股魚/2026-12-17_目前有-1140-位同學訂閱了股魚偷偷挖跟我一起研究潛力股.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",
   "notes": [

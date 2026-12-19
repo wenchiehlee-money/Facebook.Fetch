@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-18T06:27:47.196574+00:00",
+  "fetched_at_utc": "2026-12-19T06:05:02.864964+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122214622928486922",
-    "122214585644486922",
-    "122214584774486922"
+    "122214714206486922",
+    "122214673022486922",
+    "122214668906486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-18_美國銀行星期一發了這份美國半導體-2027-年展望報告的態度其實很直白-2027-年還是有技術拐點可以抓但別太急第一季可能還要再蹲一下找底部而且-2028-年的.md",
-    "data/美股老司機 3.0/2026-12-17_AMZN.md",
-    "data/美股老司機 3.0/2026-12-17_週四中午開心.md"
+    "data/美股老司機 3.0/2026-12-19_投資小故事.md",
+    "data/美股老司機 3.0/2026-12-18_煎熬.md",
+    "data/美股老司機 3.0/2026-12-18_Bill-Ackman-在-1216-日-收盤前直接加碼喊出.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

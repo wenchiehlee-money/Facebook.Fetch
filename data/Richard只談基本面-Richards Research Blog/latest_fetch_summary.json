@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-18T06:27:39.296800+00:00",
+  "fetched_at_utc": "2026-12-19T06:04:54.933421+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1705152944634738",
-    "1704951621321537",
-    "1704914711325228"
+    "1706845254465507",
+    "1706290861187613"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-17_上次TrendForce估計二手記憶體進入品牌手機市場比例從2026年34預期增加到2027年78Counterpoint則估計二手記憶體手機將從2026-20.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-17_20266月半年前說到DRAMNAND只能預測36個月或者說要持續更新最近調研機構預測1Q272Q27-NAND將轉為下行循環供過於求價格下跌因為已經落於36個.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-17_上次11月底TrendForce發表預測DRAM是1H27漲幅趨緩base-case-2H27持平2028年供過於求bear-case是4Q27開始供過於求跌價.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-19_不過就在今年稍早LTASCA的樂觀者倡議這種多年期長約將形塑新的產業生態如今都不用多年就在同一年的今年不是數年而是是數月之後就面臨約束力失效的壓力重點在於不論是.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-18_Mistral還是MoE當年的開源領先者當年應該也就是2023年而已後來MoE成為標準開放權重模型在Amazon加入之前非開源和Mistral重回領先群之下更加.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

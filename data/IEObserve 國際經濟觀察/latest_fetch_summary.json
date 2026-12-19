@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-18T06:27:42.422918+00:00",
+  "fetched_at_utc": "2026-12-19T06:04:57.981300+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1700572461427375",
-    "1700481441436477",
-    "1700000408151247"
+    "1701697751314846",
+    "1701597871324834",
+    "1701043354713619"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-18_吵架王商務部長-Lutnick-整場的答辯主要就在講Nvidia-的內部禁售名單跟政府實體清單效果相同所以商務部沒有拖延實體清單沒有及時更新責任在-Bessen.md",
-    "data/IEObserve 國際經濟觀察/2026-12-17_美光-Micron-最新一季財報營收年增366至636億美元毛利率維持87營業利潤率高達83.6單季自由現金流365億美元.md",
-    "data/IEObserve 國際經濟觀察/2026-12-17_Moderna又有癌症疫苗消息與-Merck-合作開發的個人化癌症疫苗搭配-Keytruda-使用在中期試驗中達成了預防高風險膀胱癌復發的初步目標股價爆噴25.md"
+    "data/IEObserve 國際經濟觀察/2026-12-19_因為沙丘服裝設計師說創作靈感來自達賴喇嘛中國開始撤檔沙丘3點映直接退票.md",
+    "data/IEObserve 國際經濟觀察/2026-12-19_川普說了習最想聽的話也透露了在他心裡認定台灣代表什麼不過這很明顯只會引來更大的砲火而且不只從民主黨.md",
+    "data/IEObserve 國際經濟觀察/2026-12-18_Sergey-Brin-最近在-Google-的創辦人模式越來越明顯大老闆現在是AI影武者繞過CEO劈柴在調配算力資源.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-18T06:28:09.778819+00:00",
+  "fetched_at_utc": "2026-12-19T06:05:27.828718+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1591680119649074"
+    "1591920096291743",
+    "1591876189629467"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-18_美光營收年增-366記憶體需求續強.md"
+    "data/TrendForce 集邦科技/2026-12-18_2026-年全球-AR眼鏡-出貨數據出爐受惠中國品牌出貨動能大增預估全球出貨將達-131-萬台其中中國品牌出貨量將達-102-萬台年增-85取得全球-78-出貨.md",
+    "data/TrendForce 集邦科技/2026-12-18_2026-年第三季全球前十大-IC設計-業者營收出爐受惠於-AI-需求增長總計營收年增-81-達-1685.7-億美元但美國擴大管制遠端存取算力第四季出貨速度恐.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

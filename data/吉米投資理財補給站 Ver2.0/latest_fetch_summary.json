@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-18T06:27:44.730624+00:00",
+  "fetched_at_utc": "2026-12-19T06:05:00.211174+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122242073684502956",
-    "122242072832502956",
-    "122242072316502956"
+    "122242183616502956",
+    "122242098734502956",
+    "122242097870502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-18_傳說中der.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-18_盧特尼克強硬反擊美國不能再依賴別人半導體自主就是國家安全.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-18_美光MU2027-財年第一季財報重點.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-19_GPT-6.3-Astra-可能讓傳統測謊技術面臨挑戰.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-18_人工智慧股票成為頗具吸引力的買入標的.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-18_三星預估AI-推論-KV-Cache-需求到-2030-年將暴增-39-倍.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

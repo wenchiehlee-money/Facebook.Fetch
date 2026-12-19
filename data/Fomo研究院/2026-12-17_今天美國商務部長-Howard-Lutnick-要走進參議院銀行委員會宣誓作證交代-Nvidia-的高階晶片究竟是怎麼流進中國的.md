@@ -4,22 +4,22 @@ title: "今天，美國商務部長 Howard Lutnick 要走進參議院銀行委�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02NhSfrNpL2RFri6bFXmd23WBm6jpoJLUMwBhgJf7TVHi9JJJVFj2yKhcitpT8CrEAl&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0K9oUwDByBDNKDuHmFYNNTWcJXySeKLpgBXqUBD1q8F6GmTnXsdzEyFL2Yubmp2Wsl&id=61573146584049"
 creation_time_utc: "2026-12-17T10:32:05+00:00"
-fetched_at_utc: "2026-12-18T06:27:31.264684+00:00"
+fetched_at_utc: "2026-12-19T06:04:45.095136+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/942314321_122209520384771552_7561296980534481879_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dhsQHkcWmCkQ7kNvwHmsXqk&_nc_oc=AdoYeQ96qf2L19-F5b6TB7NWCWfVxSU2JnR0IbofVmEb9tD3eH4CdnIaQnANkbo3-6U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=BgelOORLH6hPVZ3d5f-Twg&_nc_ss=7932e&oh=00_AQWXggeLCM8xYrJeC3XX0AaYDtFD1LjK5ePvRlOLf2_bKg&oe=6B2A8FBD"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMk5oU2ZyTnBMMlJGcmk2YkZYbWQyM1dCbTZqcG9KTFVNd0JoZ0pmN1RWSGk5SkpKVkZqMnlLaGNpdHBUOENyRUFs"
+image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/942314321_122209520384771552_7561296980534481879_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dhsQHkcWmCkQ7kNvwGCL5R7&_nc_oc=AdpJ0zznl3a4UIVLo-P4OttNI4rESrQ5tNAjiMiFwlo2ovKJGOPmb-NSaGwF1z4TdjU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=UEBg8yWGa5ZrUnbG1QlvTQ&_nc_ss=7932e&oh=00_AQXhoyEPLmnSJ97wMDiPuMWiaM-jimt438h4ZWM757JI_g&oe=6B2BE13D"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwSzlvVXdEQnlCRE5LRHVIbUZZTk5UV2NKWHlTZUtMcGdCWHFVQkQxcThGNkdtVG5Yc2R6RXlGTDJZdWJtcDJXc2w="
 page_canonical_url: ""
 ---
 
 # 今天，美國商務部長 Howard Lutnick 要走進參議院銀行委員會宣誓作證，交代 Nvidia 的高階晶片究竟是怎麼流進中國的。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02NhSfrNpL2RFri6bFXmd23WBm6jpoJLUMwBhgJf7TVHi9JJJVFj2yKhcitpT8CrEAl&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0K9oUwDByBDNKDuHmFYNNTWcJXySeKLpgBXqUBD1q8F6GmTnXsdzEyFL2Yubmp2Wsl&id=61573146584049
 
-![今天，美國商務部長 Howard Lutnick 要走進參議院銀行委員會宣誓作證，交代 Nvidia 的高階晶片究竟是怎麼流進中國的。](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/942314321_122209520384771552_7561296980534481879_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dhsQHkcWmCkQ7kNvwHmsXqk&_nc_oc=AdoYeQ96qf2L19-F5b6TB7NWCWfVxSU2JnR0IbofVmEb9tD3eH4CdnIaQnANkbo3-6U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=BgelOORLH6hPVZ3d5f-Twg&_nc_ss=7932e&oh=00_AQWXggeLCM8xYrJeC3XX0AaYDtFD1LjK5ePvRlOLf2_bKg&oe=6B2A8FBD)
+![今天，美國商務部長 Howard Lutnick 要走進參議院銀行委員會宣誓作證，交代 Nvidia 的高階晶片究竟是怎麼流進中國的。](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/942314321_122209520384771552_7561296980534481879_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dhsQHkcWmCkQ7kNvwGCL5R7&_nc_oc=AdpJ0zznl3a4UIVLo-P4OttNI4rESrQ5tNAjiMiFwlo2ovKJGOPmb-NSaGwF1z4TdjU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=UEBg8yWGa5ZrUnbG1QlvTQ&_nc_ss=7932e&oh=00_AQXhoyEPLmnSJ97wMDiPuMWiaM-jimt438h4ZWM757JI_g&oe=6B2BE13D)
 今天，美國商務部長 Howard Lutnick 要走進參議院銀行委員會宣誓作證，交代 Nvidia 的高階晶片究竟是怎麼流進中國的。
 ​
 一般官員遇到兩黨聯手質詢，考前通常會轉趨低調。Lutnick 的做法剛好相反。
