@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-19T06:04:42.109081+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:16.696815+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1613456814161583",
-    "1613446514162613",
-    "1613372607503337"
+    "1613830827457515",
+    "1613421660831765",
+    "1613400377500560"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-19_剛剛問我的Muse-agent他的回答讓我全身起了一陣雞皮疙瘩.md",
-    "data/美股探路客/2026-12-19_當科幻電影情節不再虛幻不再只是娛樂.md",
-    "data/美股探路客/2026-12-19_昨天VIX走勢像程式交易一樣持續下跌連續2天都大跌超過14.md"
+    "data/美股探路客/2026-12-19_MU-美光週五雖然大跌但看漲期權成交量高達-160-萬筆合約創下-2-年來最高紀錄.md",
+    "data/美股探路客/2026-12-19_今年投資人向美股ETF投入了約2兆美元高於2025的1.5兆但SP-500指數預期將創下4年來最低漲幅.md",
+    "data/美股探路客/2026-12-19_投資大型科技股2027還是需要習慣大波動.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

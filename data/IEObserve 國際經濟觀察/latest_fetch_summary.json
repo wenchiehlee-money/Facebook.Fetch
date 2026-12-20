@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-19T06:04:57.981300+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:34.282796+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1701697751314846",
-    "1701597871324834",
-    "1701043354713619"
+    "1702598051224816",
+    "1702055871279034",
+    "1701986531285968"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-19_因為沙丘服裝設計師說創作靈感來自達賴喇嘛中國開始撤檔沙丘3點映直接退票.md",
-    "data/IEObserve 國際經濟觀察/2026-12-19_川普說了習最想聽的話也透露了在他心裡認定台灣代表什麼不過這很明顯只會引來更大的砲火而且不只從民主黨.md",
-    "data/IEObserve 國際經濟觀察/2026-12-18_Sergey-Brin-最近在-Google-的創辦人模式越來越明顯大老闆現在是AI影武者繞過CEO劈柴在調配算力資源.md"
+    "data/IEObserve 國際經濟觀察/2026-12-20_xQc真的蠻有梗用skydive語音控制電腦時直播中有人donate講話叫AI把電腦關掉重開結果就斷播了.md",
+    "data/IEObserve 國際經濟觀察/2026-12-19_夢的智邦已經受了傷.md",
+    "data/IEObserve 國際經濟觀察/2026-12-19_我們認為-AWS-在未來-10-到-20-年內將成為年營收超過-1-兆美元的業務商業史上從未出現過年營收破兆美元的單一業務而我們認為-Amazon-有機會同時擁.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

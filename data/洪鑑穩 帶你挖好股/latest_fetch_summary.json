@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-19T06:05:13.683715+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:55.103105+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1639320304876413",
-    "1638596414948802",
-    "1638318031643307"
+    "1639374604870983"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-19_邪惡的C波即將來臨.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-18_全球基金經理人仍樂觀現金水位仍維持低檔3.5.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-18_台股強勢反彈42000點只是第一站45000點才是真正的考驗.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-19_金融股破底危機撿便宜的大好機會.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

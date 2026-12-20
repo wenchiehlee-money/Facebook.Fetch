@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-19T06:05:00.211174+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:37.228422+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122242183616502956",
-    "122242098734502956",
-    "122242097870502956"
+    "122242289906502956",
+    "122242287578502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-19_GPT-6.3-Astra-可能讓傳統測謊技術面臨挑戰.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-18_人工智慧股票成為頗具吸引力的買入標的.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-18_三星預估AI-推論-KV-Cache-需求到-2030-年將暴增-39-倍.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-20_AI資料中心搶電電力公司成了科技巨頭的新戰場.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-20_截至目前2026-年標普-500-指數中跌幅最大的-50-股.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

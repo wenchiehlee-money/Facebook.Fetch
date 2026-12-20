@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-19T06:05:08.211498+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:47.210049+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "122140868403311439"
-  ],
-  "new_markdown_files": [
-    "data/首席經濟學家情勒中心/2026-12-19_你不管他不管帝國自己管47家然後我們占了10家而且是運去要立志要消滅你的國家.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [

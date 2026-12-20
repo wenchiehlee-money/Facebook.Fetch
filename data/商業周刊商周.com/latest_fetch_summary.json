@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-19T06:05:25.070307+00:00",
+  "fetched_at_utc": "2026-12-20T06:07:08.014964+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1612348607594016",
-    "1608980231264187",
-    "1611585101003700"
+    "1613440197484857",
+    "1613398710822339",
+    "1612661874229356"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-19_楊双子的臺灣漫遊錄今年有多紅博客來誠品金石堂momo讀墨Kobo6家通路的年度暢銷冠軍都是它.md",
-    "data/商業周刊商周.com/2026-12-19_一堂失敗個案課啟發52年企業重新調整績效制度.md",
-    "data/商業周刊商周.com/2026-12-18_AI-時代大者恆大錯不行動小心被瞬間消滅.md"
+    "data/商業周刊商周.com/2026-12-20_AI股回檔最恐慌時刻大立光們正準備大逆襲.md",
+    "data/商業周刊商周.com/2026-12-20_央行升息第二戶房貸卻鬆綁了12月17日的理監事會這兩項決議一起通過.md",
+    "data/商業周刊商周.com/2026-12-19_退休後住進養生村還能回大學念碩士如果能再當一次大學生你會想學什麼.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

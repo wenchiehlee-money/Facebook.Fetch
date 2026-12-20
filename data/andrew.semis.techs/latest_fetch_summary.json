@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-19T06:05:16.905549+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:59.812989+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "1723593945790744",
-    "1723592949124177"
-  ],
-  "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-19_據The-Information與南韓韓國經濟新聞KED-Global12-月-18-日最新完整揭露中國三大數據算力中心買家阿里巴巴Alibaba字節跳動Byt.md",
-    "data/andrew.semis.techs/2026-12-19_繼黃仁勳-1210-在眾院情報委員會宣布將對海外區域雲端商保留系統所有權後彭博社121718與-LambdaVP1219最新揭露該提案的具體初步定價拆帳結構Pr.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

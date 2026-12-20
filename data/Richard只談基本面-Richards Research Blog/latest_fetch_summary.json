@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-19T06:04:54.933421+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:30.462332+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 2,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1706845254465507",
-    "1706290861187613"
+    "1707181944431838"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-19_不過就在今年稍早LTASCA的樂觀者倡議這種多年期長約將形塑新的產業生態如今都不用多年就在同一年的今年不是數年而是是數月之後就面臨約束力失效的壓力重點在於不論是.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-18_Mistral還是MoE當年的開源領先者當年應該也就是2023年而已後來MoE成為標準開放權重模型在Amazon加入之前非開源和Mistral重回領先群之下更加.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-19_NV充分利用現金流量.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",

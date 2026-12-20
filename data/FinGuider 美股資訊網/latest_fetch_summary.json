@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-19T06:04:31.629248+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:04.218443+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1664612915708849",
-    "1663913929112081"
+    "1665140832322724"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-19_甲骨文新墨西哥州-AI-資料中心配套天然氣管線再度延期.md",
-    "data/FinGuider 美股資訊網/2026-12-18_美東-12-月-18-日美股迎來今年最後一次季度衍生品集中到期彭博引述花旗估算當天到期的指數ETF-與個股選擇權名目價值約-7.6-兆美元創歷史新高.md"
+    "data/FinGuider 美股資訊網/2026-12-19_微軟把產品加密升級提前兩年摩根大通拚明年-7-月前換鎖.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

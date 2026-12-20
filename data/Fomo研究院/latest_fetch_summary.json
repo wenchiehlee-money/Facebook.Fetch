@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-19T06:04:45.095136+00:00",
+  "fetched_at_utc": "2026-12-20T06:06:20.025215+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122209691846771552",
-    "122209625612771552"
+    "122209787798771552",
+    "122209713722771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-19_一家公司剛簽下蘋果-85-億美元大單宣布砸-250-億美元在紐約蓋先進封裝廠財報全面超標每天還在市場上買進-27-億美元的自家股票.md",
-    "data/Fomo研究院/2026-12-18_前一天才剛傳出蘋果跟美光簽了-85-億美元的記憶體大單隔天美光開法說會結果全場加起來只提了兩次不到兩分鐘.md"
+    "data/Fomo研究院/2026-12-20_美光剛公布的財報如果只盯營收和毛利率你會錯過整場電話會議裡最重要的一句指引.md",
+    "data/Fomo研究院/2026-12-19_幾個月前市場上所有人都在問同一個問題Gemini-是不是已經掉隊了頂尖科學家一個接一個走DeepMind-換帥老牌巨頭看起來又犯了大公司病.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",
