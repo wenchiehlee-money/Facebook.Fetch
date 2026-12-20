@@ -1,0 +1,59 @@
+name: Secret-Deck real comparison
+description: Compare explicitly mapped GitHub secrets against a signed NAS bundle and record statuses only.
+inputs:
+  expected-names-json:
+    description: Sorted JSON array of GitHub Secret names in this repository scope.
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Build pinned Secret-Deck comparison helper
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+      run: |
+        set -euo pipefail
+        docker build --pull --file "$ACTION_PATH/Dockerfile" \
+          --tag "secret-deck-github-compare:${GITHUB_SHA}" \
+          "$ACTION_PATH/../../../scripts/secretdeck_compare"
+    - name: Compare and record metadata-only receipt
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        SECRET_DECK_NAMES_JSON: ${{ inputs.expected-names-json }}
+      run: |
+        set -euo pipefail
+        image="secret-deck-github-compare:${GITHUB_SHA}"
+        trap 'docker image rm "$image" >/dev/null 2>&1 || true' EXIT
+        slug="$(printf '%s' "$GITHUB_REPOSITORY" | tr '[:upper:]' '[:lower:]' | tr '/' '-')"
+        bundle="/volume1/secret-deck/runtime/bundles/nas-docker/github-comparisons/${slug}"
+        args=(--rm --log-driver=none --network=none --read-only
+          --security-opt=no-new-privileges --cap-drop=ALL --pids-limit=32 --memory=256m
+          --tmpfs /tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777
+          --mount type=bind,src=/volume1/secret-deck/runtime/devices/nas-docker,dst=/run/secret-deck/device,readonly
+          --mount "type=bind,src=${bundle},dst=/run/secret-deck/bundle,readonly"
+          --env SECRET_DECK_NAMES_JSON --env GITHUB_REPOSITORY)
+        while IFS= read -r name; do
+          [[ "$name" =~ ^[A-Z][A-Z0-9_]{0,127}$ ]] || { echo 'Invalid comparison name.' >&2; exit 2; }
+          args+=(--env "GH_${name}")
+        done < <(python3 -c 'import json,os; print("\n".join(json.loads(os.environ["SECRET_DECK_NAMES_JSON"])))')
+        set +e
+        report="$(docker run "${args[@]}" "$image")"
+        compare_status=$?
+        set -e
+        printf '%s\n' "$report"
+        printf '%s' "$report" | docker run --rm -i --log-driver=none --network=none \
+          --read-only --user 0:0 --security-opt=no-new-privileges --cap-drop=ALL \
+          --pids-limit=16 --memory=128m \
+          --tmpfs /tmp:rw,noexec,nosuid,nodev,size=8m,mode=1777 \
+          --mount type=bind,src=/volume1/secret-deck/registry/registry.json,dst=/run/secret-deck/registry.json,readonly \
+          --mount type=bind,src=/volume1/secret-deck/runtime/acceptance/nas-docker,dst=/run/secret-deck/acceptance \
+          --env "GITHUB_REPOSITORY=$GITHUB_REPOSITORY" \
+          --env "GITHUB_REF_NAME=$GITHUB_REF_NAME" \
+          --env "GITHUB_SHA=$GITHUB_SHA" \
+          --env "GITHUB_RUN_ID=$GITHUB_RUN_ID" \
+          --env "GITHUB_RUN_ATTEMPT=$GITHUB_RUN_ATTEMPT" \
+          --entrypoint python3 "$image" /opt/secretdeck-compare/record_github_comparison.py \
+            --registry /run/secret-deck/registry.json \
+            --directory /run/secret-deck/acceptance/github-comparisons
+        exit "$compare_status"
