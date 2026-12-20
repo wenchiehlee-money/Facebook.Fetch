@@ -33,9 +33,11 @@ runs:
           --mount type=bind,src=/volume1/secret-deck/runtime/devices/nas-docker,dst=/run/secret-deck/device,readonly
           --mount "type=bind,src=${bundle},dst=/run/secret-deck/bundle,readonly"
           --env SECRET_DECK_NAMES_JSON --env GITHUB_REPOSITORY)
+        index=0
         while IFS= read -r name; do
           [[ "$name" =~ ^[A-Z][A-Z0-9_]{0,127}$ ]] || { echo 'Invalid comparison name.' >&2; exit 2; }
-          args+=(--env "GH_${name}")
+          args+=(--env "SD_INPUT_${index}")
+          index=$((index + 1))
         done < <(python3 -c 'import json,os; print("\n".join(json.loads(os.environ["SECRET_DECK_NAMES_JSON"])))')
         set +e
         report="$(docker run "${args[@]}" "$image")"

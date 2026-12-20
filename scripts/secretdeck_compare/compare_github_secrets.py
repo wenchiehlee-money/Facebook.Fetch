@@ -30,10 +30,10 @@ RECIPIENT_RE = re.compile(r"age1[023456789acdefghjklmnpqrstuvwxyz]{58}")
 NAME_RE = re.compile(r"[A-Z][A-Z0-9_]{0,127}")
 ID_RE = re.compile(r"[a-z0-9][a-z0-9_.:/-]{0,127}")
 CHILD = (
-    "import hmac,os,sys; n=sys.argv[1]; a=os.getenv('GH_'+n,''); "
-    "b=os.getenv(n,''); print('MISSING' if not a or not b else "
-    "'MATCH' if hmac.compare_digest(a.encode('utf-8'),b.encode('utf-8')) "
-    "else 'MISMATCH')"
+    "import hmac,os,sys; i=sys.argv[1]; n=sys.argv[2]; "
+    "a=os.getenv('SD_INPUT_'+i,''); b=os.getenv(n,''); "
+    "sys.exit(12 if not a or not b else "
+    "(0 if hmac.compare_digest(a.encode('utf-8'),b.encode('utf-8')) else 11))"
 )
 
 
@@ -205,27 +205,31 @@ def compare(device, bundle, repository, expected_names):
             require(hashlib.sha256(Path(fnox).read_bytes()).hexdigest()
                     == "319d982aef5a3adcdc05f6baeb36a0549cb5098b7763f6a5f48b5a2e236a4326",
                     "fnox_binary_untrusted")
-            for name in expected_names:
+            for index, name in enumerate(expected_names):
                 if name not in ciphertexts:
                     results[name] = "MISSING"
                     continue
-                if not os.environ.get("GH_" + name, ""):
+                if not os.environ.get("SD_INPUT_" + str(index), ""):
                     results[name] = "MISSING"
                     continue
                 env = {"PATH": os.defpath, "HOME": "/tmp", "PYTHONUNBUFFERED": "1",
-                       "GH_" + name: os.environ["GH_" + name]}
+                       "SD_INPUT_" + str(index): os.environ["SD_INPUT_" + str(index)]}
                 command = [fnox, "--config", str(config), "--no-daemon",
                            "--non-interactive", "--if-missing", "empty", "exec",
-                           "--only", name, "--", sys.executable, "-I", "-c", CHILD, name]
+                           "--only", name, "--", sys.executable, "-I", "-c", CHILD,
+                           str(index), name]
                 try:
                     proc = subprocess.run(command, env=env, stdin=subprocess.DEVNULL,
-                                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                                           timeout=30, check=False)
                 except (OSError, subprocess.SubprocessError):
                     continue
-                output = proc.stdout.decode("ascii", errors="ignore").strip()
-                if proc.returncode == 0 and output in ("MATCH", "MISMATCH", "MISSING"):
-                    results[name] = output
+                if proc.returncode == 0:
+                    results[name] = "MATCH"
+                elif proc.returncode == 11:
+                    results[name] = "MISMATCH"
+                elif proc.returncode == 12:
+                    results[name] = "MISSING"
     except Denied as exc:
         reason = str(exc)
     except OSError:
