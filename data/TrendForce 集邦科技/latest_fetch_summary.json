@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-20T06:07:11.884914+00:00",
+  "fetched_at_utc": "2026-12-21T07:07:20.752510+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1595638225919930",
+    "1595483262602093",
+    "1594032019413884"
+  ],
+  "new_markdown_files": [
+    "data/TrendForce 集邦科技/2026-12-21_對位設備從-1500-台到-12-台被動對位為何是-CPO-2028-年放量關鍵.md",
+    "data/TrendForce 集邦科技/2026-12-21_昇騰晶片出貨量已逾百萬顆華為徐直軍今年營收有望首破-1-兆人民幣.md",
+    "data/TrendForce 集邦科技/2026-12-20_台積電投資226億美元在美德州建半導體新廠.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [

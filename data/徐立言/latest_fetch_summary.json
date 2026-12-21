@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-20T06:06:43.836035+00:00",
+  "fetched_at_utc": "2026-12-21T07:06:59.031054+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1464699039161579",
+    "1464294562535360",
+    "1464190932545723"
+  ],
+  "new_markdown_files": [
+    "data/徐立言/2026-12-21_你是否也好奇巴菲特足足96年人生為何從未直接吸納過任何一隻大陸A股.md",
+    "data/徐立言/2026-12-20_指數接近歷史高位卻有-50-隻龍頭重挫全面拆解-2026-年標普-500-跌幅最深名單與時代轉折.md",
+    "data/徐立言/2026-12-20_三隻虧損初創股與一張十五年成績表.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",
   "notes": [

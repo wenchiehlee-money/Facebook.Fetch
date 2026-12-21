@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-20T06:06:20.025215+00:00",
+  "fetched_at_utc": "2026-12-21T07:06:38.949544+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122209787798771552",
-    "122209713722771552"
+    "122209894478771552",
+    "122209824422771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-20_美光剛公布的財報如果只盯營收和毛利率你會錯過整場電話會議裡最重要的一句指引.md",
-    "data/Fomo研究院/2026-12-19_幾個月前市場上所有人都在問同一個問題Gemini-是不是已經掉隊了頂尖科學家一個接一個走DeepMind-換帥老牌巨頭看起來又犯了大公司病.md"
+    "data/Fomo研究院/2026-12-21_這幾週的美股簡直像一場大型的集體情緒實驗.md",
+    "data/Fomo研究院/2026-12-20_OpenAI-推出-GPT-6.3-Astra-後Sam-Altman-在-X-上寫了一句請原諒我們上一個模型We-are-so-back..md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

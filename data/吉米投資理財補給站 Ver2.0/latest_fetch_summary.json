@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-20T06:06:37.228422+00:00",
+  "fetched_at_utc": "2026-12-21T07:06:53.566078+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 2,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "122242289906502956",
-    "122242287578502956"
-  ],
-  "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-20_AI資料中心搶電電力公司成了科技巨頭的新戰場.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-20_截至目前2026-年標普-500-指數中跌幅最大的-50-股.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
   "notes": [

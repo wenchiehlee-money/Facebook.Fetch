@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-20T06:06:16.696815+00:00",
+  "fetched_at_utc": "2026-12-21T07:06:36.158603+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1613830827457515",
-    "1613421660831765",
-    "1613400377500560"
+    "1615624370611494",
+    "1615185690655362",
+    "1614831870690744"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-19_MU-美光週五雖然大跌但看漲期權成交量高達-160-萬筆合約創下-2-年來最高紀錄.md",
-    "data/美股探路客/2026-12-19_今年投資人向美股ETF投入了約2兆美元高於2025的1.5兆但SP-500指數預期將創下4年來最低漲幅.md",
-    "data/美股探路客/2026-12-19_投資大型科技股2027還是需要習慣大波動.md"
+    "data/美股探路客/2026-12-21_造市商Citadel引用Silicon-DataRAMP的數據B200-GPU-每小時的一年期遠期租賃合約價格較年初已上漲-84現貨租賃費率則上漲了-75代表市.md",
+    "data/美股探路客/2026-12-21_加拿大投資機構Wellington-Atlus-分析Oracle財報發佈後5年期CDS利差已經下跌72個基點至3.49依舊是6月的兩倍以上代表信貸市場擔憂尚未完.md",
+    "data/美股探路客/2026-12-20_美股財經週報-2026.12.20.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

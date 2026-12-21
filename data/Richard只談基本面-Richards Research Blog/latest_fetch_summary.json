@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-20T06:06:30.462332+00:00",
+  "fetched_at_utc": "2026-12-21T07:06:47.786332+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,13 +9,13 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
+  "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1707181944431838"
+    "1708389430977756"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-19_NV充分利用現金流量.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-20_東南亞歐洲等海外區域雲端Neocloud業者因為受到出口法規改變中國租客離開融資環境困難等影響這是逆風沒錯因此當NV親自下場針對這些區域雲端客戶提供只租不售的策.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -24,7 +24,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }
