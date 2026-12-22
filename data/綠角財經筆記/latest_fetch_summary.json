@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-21T07:06:30.077924+00:00",
+  "fetched_at_utc": "2026-12-22T07:29:02.196598+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1600135018586559"
+    "1601127811820613",
+    "1600438471889547"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-20_投資時一個人可能因為要開始投資或是要對原先的投資方式與工具進行大幅更新會面對需要完全改弦易轍的挑戰這時要如何順利完成呢.md"
+    "data/綠角財經筆記/2026-12-21_最近看到一家台灣券商的複委託廣告影片說要幫投資人破解三大迷思但是影片本身就充滿迷思以下一一解釋.md",
+    "data/綠角財經筆記/2026-12-21_The-Intelligent-Investor是Benjamin-Graham的名作與Security-Analysis證券分析併列為他最為人所知的兩本書與S.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

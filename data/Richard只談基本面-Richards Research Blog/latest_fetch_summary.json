@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-21T07:06:47.786332+00:00",
+  "fetched_at_utc": "2026-12-22T07:29:23.414969+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1708389430977756"
+    "1710264314123601",
+    "1710146707468695",
+    "1710130914136941"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-20_東南亞歐洲等海外區域雲端Neocloud業者因為受到出口法規改變中國租客離開融資環境困難等影響這是逆風沒錯因此當NV親自下場針對這些區域雲端客戶提供只租不售的策.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-22_前幾天議員質疑NV-GPU的AI可能被用來發展核武AI什麼都可做不意外但這些議員知不知道傳統到現在到未來科研武研核武模擬向來使用的超級電腦中國已經用歐美進口的D.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-22_以美國優先的政策立場經過兩三年終於從最差解往最優解移動方向上.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-22_吵了兩三年連台灣人都一起吵到今天終於開始知道關鍵在DUV而非酖單單GPU了今天報導美國擬立法禁止浸潤式DUV輸入.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",

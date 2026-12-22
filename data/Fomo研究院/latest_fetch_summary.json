@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-21T07:06:38.949544+00:00",
+  "fetched_at_utc": "2026-12-22T07:29:12.658023+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122209894478771552",
-    "122209824422771552"
+    "122209993340771552",
+    "122209933550771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-21_這幾週的美股簡直像一場大型的集體情緒實驗.md",
-    "data/Fomo研究院/2026-12-20_OpenAI-推出-GPT-6.3-Astra-後Sam-Altman-在-X-上寫了一句請原諒我們上一個模型We-are-so-back..md"
+    "data/Fomo研究院/2026-12-22_突然發現我好像從來沒有認真宣傳過自己的-Telegram-頻道.md",
+    "data/Fomo研究院/2026-12-21_Google-創辦人親自下場把算力集中去追更快的-AI.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

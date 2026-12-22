@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-21T07:06:51.179419+00:00",
+  "fetched_at_utc": "2026-12-22T07:29:27.181407+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1703819244436030",
-    "1703629934454961"
+    "1704854784332476",
+    "1704781781006443",
+    "1704679834349971"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-21_羅技當天馬上就大跌因為手動輸入的設備可能重要性越來越低現在有點類似SaaSpocalypse-大家都先推到極限的未來場景然後壓縮估值.md",
-    "data/IEObserve 國際經濟觀察/2026-12-21_JPM喊-Anthropic-到一年1兆美元的營收了不是市值是營收.md"
+    "data/IEObserve 國際經濟觀察/2026-12-22_A社內部評估明年就要RSI自我進化加上國會現在也傾向支持加大監管以及出口封禁對已經佔據領先地位的前沿實驗室還有已經有龐大算力的CSP可能都是好消息.md",
+    "data/IEObserve 國際經濟觀察/2026-12-22_早盤利空還沒跌很兇結果真的在等巴逆進場喔.md",
+    "data/IEObserve 國際經濟觀察/2026-12-22_老馬的SpaceX再度成功筷子夾火箭將星艦Super-Heavy推進器回收.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

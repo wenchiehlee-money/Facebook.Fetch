@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-21T07:07:15.085098+00:00",
+  "fetched_at_utc": "2026-12-22T07:29:58.236719+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,13 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 1,
+  "new_post_ids": [
+    "1718008453702988"
+  ],
+  "new_markdown_files": [
+    "data/LinsanityStock/2026-12-21_最近某知名公關行銷公司的高層在大馬路上獵巫甚至在未經查證前就直接公布當事人的影片結果事後證實這個包緊緊在努力工作的人確實是台電的外包人員該當事人的公司眼看事件愈.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-21T07:06:18.176885+00:00",
+  "fetched_at_utc": "2026-12-22T07:28:47.307946+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122151015045207208"
+    "122151117387207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-21_EPS高不代表賺錢效率高看懂獲利能力還要看-ROE.md"
+    "data/大會計師 張明輝/2026-12-22_美國愈限制AI算力四大CSP地位可能愈穩輝達的客戶卻先受壓.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

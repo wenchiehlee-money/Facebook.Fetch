@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-21T07:07:20.752510+00:00",
+  "fetched_at_utc": "2026-12-22T07:30:04.697930+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1595638225919930",
-    "1595483262602093",
-    "1594032019413884"
+    "1596691885814564"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-21_對位設備從-1500-台到-12-台被動對位為何是-CPO-2028-年放量關鍵.md",
-    "data/TrendForce 集邦科技/2026-12-21_昇騰晶片出貨量已逾百萬顆華為徐直軍今年營收有望首破-1-兆人民幣.md",
-    "data/TrendForce 集邦科技/2026-12-20_台積電投資226億美元在美德州建半導體新廠.md"
+    "data/TrendForce 集邦科技/2026-12-22_晶片面積越大良率挑戰越高網通-ASIC-將逐步走向-Chiplet-化單晶粒須整合交換邏輯高速-SerDes-及-IO-電路也推高供電散熱難度TrendForc.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

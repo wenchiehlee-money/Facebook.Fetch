@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-21T07:06:26.908113+00:00",
+  "fetched_at_utc": "2026-12-22T07:28:58.777337+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1667084278795046",
-    "1666971448806329",
-    "1666319995538141"
+    "1668312492005558",
+    "1668228865347254",
+    "1668133178690156"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-21_AI-代理自行策劃婚禮訓練女兒OpenAI-暫停實驗模型.md",
-    "data/FinGuider 美股資訊網/2026-12-21_OpenAI-晶片融資傳縮短至-3-年博通信用支持仍未定案.md",
-    "data/FinGuider 美股資訊網/2026-12-20_波克夏BRK.B於美東時間-12-月-18-日公布最新持股申報顯示自第三季末以來已增持達美航空DAL超過-500-萬股總持股增至約-6960-萬股占達美航空流通.md"
+    "data/FinGuider 美股資訊網/2026-12-22_Meta亞馬遜-AI-代理人戰線出招.md",
+    "data/FinGuider 美股資訊網/2026-12-22_美國擬封堵中國租用雲端算力商務部與國會雙管齊下.md",
+    "data/FinGuider 美股資訊網/2026-12-22_SpaceX-星艦第-16-次試飛回收助推器首批帳戶獲贈股票.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",
