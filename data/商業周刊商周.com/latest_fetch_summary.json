@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-22T07:30:01.404512+00:00",
+  "fetched_at_utc": "2026-12-23T07:05:58.089545+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1615702817258595",
-    "1615625137266363",
-    "1615538677275009"
+    "1616805803814963",
+    "1616715867157290",
+    "1616624317166445"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-22_改變一座小鎮的未來或許就從讓孩子愛上自己的家鄉開始.md",
-    "data/商業周刊商周.com/2026-12-22_曾是全球最大玻璃鏡片供應商2000年初期動輒每年賺進半個甚至一個股本後來卻11年只有2年賺錢.md",
-    "data/商業周刊商周.com/2026-12-22_台積電到美國德州蓋2奈米廠員工平均年薪約新台幣440萬元.md"
+    "data/商業周刊商周.com/2026-12-23_AI還在成長為什麼2027年更要看企業獲利.md",
+    "data/商業周刊商周.com/2026-12-23_今年9月足球巨星姆巴佩結束與Nike長達20年的合作轉投瑞士運動品牌On.md",
+    "data/商業周刊商周.com/2026-12-23_我對妻子不忠我為自己的婚外情感到羞愧.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

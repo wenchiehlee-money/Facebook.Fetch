@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-22T07:28:47.307946+00:00",
+  "fetched_at_utc": "2026-12-23T07:04:27.687200+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122151117387207208"
+    "122151224193207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-22_美國愈限制AI算力四大CSP地位可能愈穩輝達的客戶卻先受壓.md"
+    "data/大會計師 張明輝/2026-12-23_GPU增加2倍交換機-需求可能不是2倍而是3到4倍.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

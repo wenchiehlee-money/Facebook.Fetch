@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-22T07:29:30.458240+00:00",
+  "fetched_at_utc": "2026-12-23T07:05:18.938755+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 2,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "122242541702502956",
-    "122242473728502956"
-  ],
-  "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-22_美國眾議院以-331-比-0-全票通過2026-年出口管制現代化法案Export-Controls-Modernization-Act-of-2026進一步限制.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-21_OpenAI-推出-GPT-AdaAI-開始進軍晶片設計.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
   "notes": [

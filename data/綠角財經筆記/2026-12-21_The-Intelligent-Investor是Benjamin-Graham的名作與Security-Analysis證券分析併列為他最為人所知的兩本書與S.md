@@ -4,22 +4,22 @@ title: "The Intelligent Investor是Benjamin Graham的名作，與Security Analys
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid02p3JcCFzY9ccqeExK4A9mxC7W1qTXQTyAEVRRf3wmfUpYxaGqfz8ptYnL4oKgexbFl"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0k1htiSnyUXQsukeL7TuE7mESiGr2UdvujSFVCzVbi8LDK29F8nBBxwRGaULC2VEdl"
 creation_time_utc: "2026-12-21T07:53:23+00:00"
-fetched_at_utc: "2026-12-22T07:29:02.196598+00:00"
+fetched_at_utc: "2026-12-23T07:04:45.329568+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938280249_1600438041889590_6601926801193012400_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rjXeBPPf11oQ7kNvwGGvHsf&_nc_oc=AdrwgPcrMHKsRfg_I6nV4jwwAnIeV8w_36XoLVEAwiMyDAGx43tWVNCIzjorpOvQ9Qc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=kkzbSHRpSPTcT6Sr3-bcvQ&_nc_ss=7932e&oh=00_AQUe_jetz2siFanX0WzMJr-qiAq_D40NwALp6gZ8prJhfg&oe=6B300805"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnAzSmNDRnpZOWNjcWVFeEs0QTlteEM3VzFxVFhRVHlBRVZSUmYzd21mVXBZeGFHcWZ6OHB0WW5MNG9LZ2V4YkZs"
+image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938280249_1600438041889590_6601926801193012400_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rjXeBPPf11oQ7kNvwHwhO1B&_nc_oc=AdpnR5iLzDOcbKDqwKMnhGmkenx1ICteRVCsR8bxgil0E5yYOvYIFrG9YfwfJGpcy8Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=C7kibOOYb0c8ENAd701g1g&_nc_ss=7932e&oh=00_AQXHC2SYpq29WK2XT_2G_vdMcJJ0IB2ncHmHde1uNqo94A&oe=6B315985"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwazFodGlTbnlVWFFzdWtlTDdUdUU3bUVTaUdyMlVkdnVqU0ZWQ3pWYmk4TERLMjlGOG5CQnh3UkdhVUxDMlZFZGw="
 page_canonical_url: ""
 ---
 
 # The Intelligent Investor是Benjamin Graham的名作，與Security Analysis(證券分析)併列為他最為人所知的兩本書。與Security Analysis著重於公司的分析有所不同，The Intelligent Investor重點放在一般通用投資概念。此書寫成於1971到72年間。可說是有幸，也可說是不幸，書中許多的論述與觀察，到今天，仍是切中要點。
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid02p3JcCFzY9ccqeExK4A9mxC7W1qTXQTyAEVRRf3wmfUpYxaGqfz8ptYnL4oKgexbFl
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0k1htiSnyUXQsukeL7TuE7mESiGr2UdvujSFVCzVbi8LDK29F8nBBxwRGaULC2VEdl
 
-![The Intelligent Investor是Benjamin Graham的名作，與Security Analysis(證券分析)併列為他最為人所知的兩本書。與Security Analysis著重於公司的分析有所不同，The Intelligent Investor重點放在一般通用投資概念。此書寫成於1971到72年間。可說是有幸，也可說是不幸，書中許多的論述與觀察，到今天，仍是切中要點。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938280249_1600438041889590_6601926801193012400_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rjXeBPPf11oQ7kNvwGGvHsf&_nc_oc=AdrwgPcrMHKsRfg_I6nV4jwwAnIeV8w_36XoLVEAwiMyDAGx43tWVNCIzjorpOvQ9Qc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=kkzbSHRpSPTcT6Sr3-bcvQ&_nc_ss=7932e&oh=00_AQUe_jetz2siFanX0WzMJr-qiAq_D40NwALp6gZ8prJhfg&oe=6B300805)
+![The Intelligent Investor是Benjamin Graham的名作，與Security Analysis(證券分析)併列為他最為人所知的兩本書。與Security Analysis著重於公司的分析有所不同，The Intelligent Investor重點放在一般通用投資概念。此書寫成於1971到72年間。可說是有幸，也可說是不幸，書中許多的論述與觀察，到今天，仍是切中要點。](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938280249_1600438041889590_6601926801193012400_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rjXeBPPf11oQ7kNvwHwhO1B&_nc_oc=AdpnR5iLzDOcbKDqwKMnhGmkenx1ICteRVCsR8bxgil0E5yYOvYIFrG9YfwfJGpcy8Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=C7kibOOYb0c8ENAd701g1g&_nc_ss=7932e&oh=00_AQXHC2SYpq29WK2XT_2G_vdMcJJ0IB2ncHmHde1uNqo94A&oe=6B315985)
 The Intelligent Investor是Benjamin Graham的名作，與Security Analysis(證券分析)併列為他最為人所知的兩本書。與Security Analysis著重於公司的分析有所不同，The Intelligent Investor重點放在一般通用投資概念。此書寫成於1971到72年間。可說是有幸，也可說是不幸，書中許多的論述與觀察，到今天，仍是切中要點。
 
 這本書有幾點特殊的地方。它的外觀，很像英文小說，厚厚一本(核心內容近600頁)，白色略帶灰黃的書頁，圖表不多，常常一翻開就是滿滿對開兩頁Graham滔滔不絕的道理，是本重量鉅作。

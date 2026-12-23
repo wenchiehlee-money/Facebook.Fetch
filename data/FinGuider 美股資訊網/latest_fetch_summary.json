@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-22T07:28:58.777337+00:00",
+  "fetched_at_utc": "2026-12-23T07:04:40.858602+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1668312492005558",
-    "1668228865347254",
-    "1668133178690156"
+    "1669530841883723",
+    "1669359838567490",
+    "1669201791916628"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-22_Meta亞馬遜-AI-代理人戰線出招.md",
-    "data/FinGuider 美股資訊網/2026-12-22_美國擬封堵中國租用雲端算力商務部與國會雙管齊下.md",
-    "data/FinGuider 美股資訊網/2026-12-22_SpaceX-星艦第-16-次試飛回收助推器首批帳戶獲贈股票.md"
+    "data/FinGuider 美股資訊網/2026-12-23_標普-500-今年漲幅王不是-AI-股狂飆-745-在漲什麼.md",
+    "data/FinGuider 美股資訊網/2026-12-23_晶片出口法案待川普表態輝達長期信評遭降至-AA.md",
+    "data/FinGuider 美股資訊網/2026-12-22_SpaceXSPCX在星艦Starship第-16-次試飛中相隔約-22-小時利用同一座發射塔成功回收超重型助推器Super-Heavy與星艦飛船這是航太史上首.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

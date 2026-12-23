@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-22T07:29:33.433589+00:00",
+  "fetched_at_utc": "2026-12-23T07:05:22.828608+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122215010738486922",
-    "122215008020486922",
-    "122215003688486922"
+    "122215108268486922",
+    "122215101740486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-22_分享.md",
-    "data/美股老司機 3.0/2026-12-22_歷年引發恐慌的世界末日議題.md",
-    "data/美股老司機 3.0/2026-12-22_全球總體數據更新2026-年-10-月.md"
+    "data/美股老司機 3.0/2026-12-23_週二晚開心.md",
+    "data/美股老司機 3.0/2026-12-23_今天我們失去了另一位傳奇人物.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

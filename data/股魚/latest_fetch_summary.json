@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-22T07:29:06.429765+00:00",
+  "fetched_at_utc": "2026-12-23T07:04:49.722873+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "1654037730095643",
+    "1653983700101046"
+  ],
+  "new_markdown_files": [
+    "data/股魚/2026-12-23_好消息國安基金初審通過規模有機會擴大到1兆元.md",
+    "data/股魚/2026-12-23_PC品牌廠的存貨周轉天數飆升至近期新高這不是好的訊號.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",
   "notes": [

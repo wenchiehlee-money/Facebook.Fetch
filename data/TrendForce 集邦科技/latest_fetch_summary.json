@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-22T07:30:04.697930+00:00",
+  "fetched_at_utc": "2026-12-23T07:06:02.105688+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1596691885814564"
+    "1597774609039625",
+    "1597752945708458"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-22_晶片面積越大良率挑戰越高網通-ASIC-將逐步走向-Chiplet-化單晶粒須整合交換邏輯高速-SerDes-及-IO-電路也推高供電散熱難度TrendForc.md"
+    "data/TrendForce 集邦科技/2026-12-23_512Gb-TLC晶圓現貨價自22美元跌至約9美元NAND-Flash跌勢現落底跡象.md",
+    "data/TrendForce 集邦科技/2026-12-23_DRAM現貨價下行壓力升溫DDR5-2Gx8顆粒12月初迄今下跌16.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
