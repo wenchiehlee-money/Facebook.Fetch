@@ -1,10 +1,16 @@
 {
   "requested_url": "https://www.facebook.com/saved/?list_id=10222174769398438&referrer=SAVE_DASHBOARD_NAVIGATION_PANEL",
-  "fetched_at_utc": "2026-12-23T07:04:24.609674+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:06.628914+00:00",
   "list_title": "股票",
   "total_items": 8,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "10228712310272874",
+    "10228712084627233"
+  ],
+  "new_markdown_files": [
+    "data/我的珍藏-股票/2026-12-24_華碩已經成為台灣最具代表性的國際品牌台經院公布2026年台灣最佳國際品牌價值排行榜前25大品牌總價值達170.29億美元年增12.4連續7年突破百億美元再創歷史.md",
+    "data/我的珍藏-股票/2026-12-24_PC品牌廠的存貨周轉天數飆升至近期新高這不是好的訊號.md"
+  ],
   "posts_directory": "data/我的珍藏-股票"
 }

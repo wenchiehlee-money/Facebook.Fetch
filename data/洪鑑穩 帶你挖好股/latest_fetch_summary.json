@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-23T07:05:37.620899+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:50.213387+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1644911820983928",
+    "1644854967656280",
+    "1644238844384559"
+  ],
+  "new_markdown_files": [
+    "data/洪鑑穩 帶你挖好股/2026-12-24_美國通膨真的再度惡化了嗎AI-股面臨更大的考驗.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-24_摩根大通下修輝達CoWoS需求11台灣AI供應鏈誰最危險.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-23_2028-Meta-的現金為什麼還是不夠花.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",
   "notes": [

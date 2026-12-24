@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-23T07:06:02.105688+00:00",
+  "fetched_at_utc": "2026-12-24T07:19:00.633071+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1597774609039625",
-    "1597752945708458"
+    "1597898019027284"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-23_512Gb-TLC晶圓現貨價自22美元跌至約9美元NAND-Flash跌勢現落底跡象.md",
-    "data/TrendForce 集邦科技/2026-12-23_DRAM現貨價下行壓力升溫DDR5-2Gx8顆粒12月初迄今下跌16.md"
+    "data/TrendForce 集邦科技/2026-12-23_美國出口管制加強2027年AI-server出貨年增幅下調至28-29算力租賃漏洞被補上neocloud訂單能見度將如何變化TrendForce-解析美國管制對.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

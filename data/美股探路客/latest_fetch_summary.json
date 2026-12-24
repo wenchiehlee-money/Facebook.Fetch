@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-23T07:04:54.064437+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:24.820329+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1617978290376102",
-    "1616737093833555"
+    "1618967720277159",
+    "1619042900269641",
+    "1618959833611281"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-23_昨天SP-500有9個板塊上漲只有科技及工業2個板塊下跌指數上漲家數309下跌家數191廣度很好指數純粹是被科技板塊拖累.md",
-    "data/美股探路客/2026-12-22_來了Muse之間開始聯繫了資料外洩的機率再上一層樓.md"
+    "data/美股探路客/2026-12-24_媒體總是只報導華爾街分析師單一的明年目標價實際給出的是三種情境基本樂觀及悲觀Morgan-Stanley分別是870010000及6000無論如何應該都會落在這.md",
+    "data/美股探路客/2026-12-24_XLP消費必需品板塊相對SPY的走勢-2027上半年會不會讓當前過度悲觀的投資人意外呢.md",
+    "data/美股探路客/2026-12-24_之前說Muse大概率會自己成立社群沒想到人類先幫他們成立了不過還是認為他們自己會私下成立現在的AI透過RSI自我訓練後越來越不受控人類根本不清楚他們是如何進化的.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

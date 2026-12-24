@@ -4,22 +4,22 @@ title: "美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573992511738"
 final_url: "https://www.facebook.com/profile.php?id=61573992511738"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0STRv1Y1FX3rHMQgF6o4XzjaQoLuQFXpessjfaj8DTteo9Ra5v3x3kjJkfJKakkjnl&id=61573992511738"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02Vpv6dZMsYgmtX3ZURhLkcK8oRAueM4M9N37zLzgAfC8CRTN7UsFSHM7qWWtMScs9l&id=61573992511738"
 creation_time_utc: "2026-12-21T07:46:52+00:00"
-fetched_at_utc: "2026-12-23T07:05:33.424826+00:00"
+fetched_at_utc: "2026-12-24T07:18:47.483158+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933195616_122204815946799750_6987625101258314907_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BiWNPIVqu8IQ7kNvwE0z_PK&_nc_oc=Ado8uX4T4FbYcbxXocOlyYsS-panHI-3dpGrUBer-wnxsj3Zw93XHOkGTQaQs4jmSzw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=wEVH0-8hl5s52ZgaqEFgwQ&_nc_ss=7932e&oh=00_AQVCUJ3k78cG1IYBW5AOrLyUcuQpRNyyBQho7VD7DwX0Og&oe=6B315357"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwU1RSdjFZMUZYM3JITVFnRjZvNFh6amFRb0x1UUZYcGVzc2pmYWo4RFR0ZW85UmE1djN4M2tqSmtmSktha2tqbmw="
+image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933195616_122204815946799750_6987625101258314907_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BiWNPIVqu8IQ7kNvwHA-Wpx&_nc_oc=AdpZBwwL8u6zvJsPpq9FbPxx7lbMPU7L9-nNSsrJVGGJEk1ZWZEcVJPPyydUEdYCXuM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=gVL1uHnvgQwsg5H1OsUhjg&_nc_ss=7932e&oh=00_AQWsE1o3RVtVy_lDT2tTa6Ha9Ga6loWEH2oQo0a8GWSzgw&oe=6B32A4D7"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMlZwdjZkWk1zWWdtdFgzWlVSaExrY0s4b1JBdWVNNE05TjM3ekx6Z0FmQzhDUlRON1VzRlNITTdxV1d0TVNjczls"
 page_canonical_url: ""
 ---
 
 # 美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，試圖將 AI 晶片走私引發的國安問題，從黃仁勳與 Nvidia 是否守法、政府是否盡責的究責焦點，轉而歸因於晶片製造地（台灣）？
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0STRv1Y1FX3rHMQgF6o4XzjaQoLuQFXpessjfaj8DTteo9Ra5v3x3kjJkfJKakkjnl&id=61573992511738
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid02Vpv6dZMsYgmtX3ZURhLkcK8oRAueM4M9N37zLzgAfC8CRTN7UsFSHM7qWWtMScs9l&id=61573992511738
 
-![美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，試圖將 AI 晶片走私引發的國安問題，從黃仁勳與 Nvidia 是否守法、政府是否盡責的究責焦點，轉而歸因於晶片製造地（台灣）？](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933195616_122204815946799750_6987625101258314907_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BiWNPIVqu8IQ7kNvwE0z_PK&_nc_oc=Ado8uX4T4FbYcbxXocOlyYsS-panHI-3dpGrUBer-wnxsj3Zw93XHOkGTQaQs4jmSzw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=wEVH0-8hl5s52ZgaqEFgwQ&_nc_ss=7932e&oh=00_AQVCUJ3k78cG1IYBW5AOrLyUcuQpRNyyBQho7VD7DwX0Og&oe=6B315357)
+![美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，試圖將 AI 晶片走私引發的國安問題，從黃仁勳與 Nvidia 是否守法、政府是否盡責的究責焦點，轉而歸因於晶片製造地（台灣）？](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933195616_122204815946799750_6987625101258314907_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BiWNPIVqu8IQ7kNvwHA-Wpx&_nc_oc=AdpZBwwL8u6zvJsPpq9FbPxx7lbMPU7L9-nNSsrJVGGJEk1ZWZEcVJPPyydUEdYCXuM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=gVL1uHnvgQwsg5H1OsUhjg&_nc_ss=7932e&oh=00_AQWsE1o3RVtVy_lDT2tTa6Ha9Ga6loWEH2oQo0a8GWSzgw&oe=6B32A4D7)
 美國商務部長 Lutnick 與總統 Trump 為何上週接連兩天，試圖將 AI 晶片走私引發的國安問題，從黃仁勳與 Nvidia 是否守法、政府是否盡責的究責焦點，轉而歸因於晶片製造地（台灣）？
 
 Lutnick 在 12/17 的參議院聽證會上，約 7 次提及晶片在台灣製造。隔天，Trump 在海湖莊園的同一段談話中，5 次提及晶片在中國製造、2 次提及在台灣製造，甚至主動表示 Lutnick 可能還沒有充分強調這一點。

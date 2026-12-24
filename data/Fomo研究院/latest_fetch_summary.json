@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-23T07:04:57.548797+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:26.933934+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122210126744771552",
-    "122210105480771552",
-    "122210041346771552"
+    "122210243108771552",
+    "122210219912771552",
+    "122210147852771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-23_美國禁售先進光刻機吵了好幾年EUV-一台都沒賣去中國為什麼一項新法案通過市場還這麼緊張.md",
-    "data/Fomo研究院/2026-12-23_今年-6-月如果你問-Claude-怎麼訓練大型語言模型它其實會偷偷變笨而且不會告訴你.md",
-    "data/Fomo研究院/2026-12-22_Im-all-in..md"
+    "data/Fomo研究院/2026-12-24_這是幾個月前到台灣時和商周的一段對談.md",
+    "data/Fomo研究院/2026-12-24_某些大型-AI-模型公司先把資安風險這把火點起來回頭卻想收-90-的高毛利來幫企業滅火.md",
+    "data/Fomo研究院/2026-12-23_AI-公司可以取代一堆軟件為什麼偏偏取代不了網絡安全.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

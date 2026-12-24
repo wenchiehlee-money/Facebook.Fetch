@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-23T07:04:36.858241+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:14.248720+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1478160827760891"
+    "1480312477545726",
+    "1479509060959401"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-22_為什麼你的-AI-報表看起來總是很廉價.md"
+    "data/行銷資料科學/2026-12-24_Excel--AI-免費直播圓滿成功超過百位朋友一起線上學習.md",
+    "data/行銷資料科學/2026-12-23_課前提醒今晚-2000-Excel--AI-免費直播課.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

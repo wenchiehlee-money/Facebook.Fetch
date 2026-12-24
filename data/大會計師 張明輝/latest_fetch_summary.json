@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-23T07:04:27.687200+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:08.749826+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122151224193207208"
+    "122151338319207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-23_GPU增加2倍交換機-需求可能不是2倍而是3到4倍.md"
+    "data/大會計師 張明輝/2026-12-24_同樣組裝AI伺服器二線組裝廠-的真正考驗現在才要開始.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

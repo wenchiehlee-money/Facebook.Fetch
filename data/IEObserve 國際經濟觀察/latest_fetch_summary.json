@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-23T07:05:14.835420+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:36.582399+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1705972350887386",
-    "1705818890902732",
-    "1705618897589398"
+    "1706930097458278",
+    "1706910314126923",
+    "1706762427475045"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-23_NYT惡意的地方是報導中Nvidia的晶片是網路上就買得到的Orin和Thor其實伊朗無人機裡面還有德儀NXPOnsemi的微控制器ADI的感測器和導航模組In.md",
-    "data/IEObserve 國際經濟觀察/2026-12-23_美國人Pew民調這兩年AI對各種議題造成的影響呈現了全面轉向負面其中認為對環境還有小孩教育以及藝術娛樂都是變超過一半人覺得AI只會讓事情變得更糟連經濟大家都更多.md",
-    "data/IEObserve 國際經濟觀察/2026-12-22_SpaceX完成人類史上首次完整回收軌道運載火箭筷子塔夾住了火箭本體和助推器將開啟可重複使用超大型火箭的時代.md"
+    "data/IEObserve 國際經濟觀察/2026-12-24_因為這個網紅投資者TOGI入股Gopro持續加碼到1還說自己有翻轉Gopro的大計想加入董事會結果GPRO昨天單日大漲了56.md",
+    "data/IEObserve 國際經濟觀察/2026-12-24_看5年持有總成本其實還蠻便宜而且Musk自己也說現在訂閱費太貴會往下降目前蠻多功能都還沒開.md",
+    "data/IEObserve 國際經濟觀察/2026-12-24_Cybercab賣給普通人這種賣法基本上就是假設用戶要拿來商用不然每個月都要付299長期下來也是一大筆支出.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

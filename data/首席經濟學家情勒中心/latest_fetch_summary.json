@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-23T07:05:30.226911+00:00",
+  "fetched_at_utc": "2026-12-24T07:18:45.368710+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "122141860599311439",
+    "122141794209311439"
+  ],
+  "new_markdown_files": [
+    "data/首席經濟學家情勒中心/2026-12-24_最近的新聞.md",
+    "data/首席經濟學家情勒中心/2026-12-23_如果第一季帝國還要升1-2碼現在費沙的利率絕對是不夠的費沙鑄幣局尚書大人每次半碼半碼升我其實不是那麼認同當然我可以理解整個費沙財經官僚體系基本上都被低利率既得利.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",
   "notes": [
