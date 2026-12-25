@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-24T07:18:57.947859+00:00",
+  "fetched_at_utc": "2026-12-25T07:36:34.367500+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1617962443699299",
-    "1617880343707509",
-    "1617826013712942"
+    "1619181713577372",
+    "1619137906915086",
+    "1619044880257722"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-24_如果有一天自己沒辦法自理生活處理財務誰會知道你希望怎麼安排.md",
-    "data/商業周刊商周.com/2026-12-24_7-11竟然開賣499元的A5和牛鍋還有專人現煮上桌.md",
-    "data/商業周刊商周.com/2026-12-24_美中貿易戰再休兵6個月.md"
+    "data/商業周刊商周.com/2026-12-25_最近-Threads-上台東紅烏龍茶粉被大家拿來手刷自製拿鐵臺東縣農會的茶粉直接賣到售完補貨中.md",
+    "data/商業周刊商周.com/2026-12-25_一份鞋盒能為弱勢孩童帶來什麼改變.md",
+    "data/商業周刊商周.com/2026-12-25_有時候最孤獨的時刻不是身邊沒有人而是心裡有話卻不知道能跟誰說.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

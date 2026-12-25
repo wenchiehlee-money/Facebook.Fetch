@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-24T07:18:36.582399+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:56.224814+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1706930097458278",
-    "1706910314126923",
-    "1706762427475045"
+    "1708098354008119",
+    "1707879020696719",
+    "1707185314099423"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-24_因為這個網紅投資者TOGI入股Gopro持續加碼到1還說自己有翻轉Gopro的大計想加入董事會結果GPRO昨天單日大漲了56.md",
-    "data/IEObserve 國際經濟觀察/2026-12-24_看5年持有總成本其實還蠻便宜而且Musk自己也說現在訂閱費太貴會往下降目前蠻多功能都還沒開.md",
-    "data/IEObserve 國際經濟觀察/2026-12-24_Cybercab賣給普通人這種賣法基本上就是假設用戶要拿來商用不然每個月都要付299長期下來也是一大筆支出.md"
+    "data/IEObserve 國際經濟觀察/2026-12-25_看得出來大家認為台灣的機車海是個不錯的訓練環境不過中國其實也有蠻多城市有外送大軍也是不太講武德.md",
+    "data/IEObserve 國際經濟觀察/2026-12-25_川普改變態度說自己會簽署擴大晶片出口限制的法案不過其實半導體股的反應不大.md",
+    "data/IEObserve 國際經濟觀察/2026-12-24_民主黨人反川和反馬斯克到了什麼程度呢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-24T07:18:19.255600+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:25.267665+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1603439944922733",
-    "1602873228312738"
+    "1604553924811335",
+    "1603879628212098"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-23_美國第一支ETF在1993發行以來各大資產管理業者在指數化投資累積了大量的經驗與技術可以用低廉的成本持續為投資人帶來貼近市場的成果.md",
-    "data/綠角財經筆記/2026-12-23_收入增長之後有三個該花錢不該省錢的地方.md"
+    "data/綠角財經筆記/2026-12-25_因為指數化投資具有以下優點.md",
+    "data/綠角財經筆記/2026-12-24_大多人知道螞蟻與蚱蜢的故事.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

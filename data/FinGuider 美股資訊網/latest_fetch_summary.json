@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-24T07:18:16.735494+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:19.928283+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1670695138433960",
-    "1670519241784883",
-    "1670009018502572"
+    "1671544048349069",
+    "1671016605068480",
+    "1670805301756277"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-24_SK-海力士再砸-100-億美元今年-AI-投資承諾衝-200-億.md",
-    "data/FinGuider 美股資訊網/2026-12-24_OpenAI-明年算力帳單飆升Michael-Burry-看壞甲骨文押注博通.md",
-    "data/FinGuider 美股資訊網/2026-12-23_Jim-Cramer-點名美股五大禁飛區並推薦五檔可持有的股票.md"
+    "data/FinGuider 美股資訊網/2026-12-24_川普改口要簽晶片出口管制法案.md",
+    "data/FinGuider 美股資訊網/2026-12-24_特斯拉單日新增-416-輛-Cybercab德州無人車登記數領先-Waymo-77.md",
+    "data/FinGuider 美股資訊網/2026-12-24_標普-500-連-6-日逾-300-檔上漲追平-1998-年-10-月以來最長紀錄.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

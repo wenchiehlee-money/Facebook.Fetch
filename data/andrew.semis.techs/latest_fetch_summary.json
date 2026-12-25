@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-24T07:18:52.817595+00:00",
+  "fetched_at_utc": "2026-12-25T07:36:25.625372+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1728885605261578"
-  ],
-  "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-24_中國透過多卡機櫃算力-Supernode-來進行國產AI算力替代很難想像ABF載板OAMUBB加速器模組高速PCB高階-CCL玻纖布銅光互連先進測試中長期的缺貨.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",
   "notes": [

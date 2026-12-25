@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-24T07:18:14.248720+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:16.345969+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1480312477545726",
-    "1479509060959401"
+    "1480497840860523"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-24_Excel--AI-免費直播圓滿成功超過百位朋友一起線上學習.md",
-    "data/行銷資料科學/2026-12-23_課前提醒今晚-2000-Excel--AI-免費直播課.md"
+    "data/行銷資料科學/2026-12-24_不到-12-小時540-萬次瀏覽我把這篇爆文拆成一張AI-交辦單填-5-格就能用.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-24T07:18:11.252276+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:12.430833+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1252697167321634",
-    "1252694967321854",
-    "1252693800655304"
-  ],
-  "new_markdown_files": [
-    "data/游庭皓的財經皓角/2026-12-24_南韓央行南遷南韓總統李在明政府宣布將174個公共機構遷出首爾預計影響約3.5萬名員工以改善區域發展失衡問題.md",
-    "data/游庭皓的財經皓角/2026-12-24_隨著民主黨即將於明年1月接掌美國國會參眾兩院川普大規模改造司法體系的進程可能告一段落但其影響力遠未結束.md",
-    "data/游庭皓的財經皓角/2026-12-24_台灣進入大普發時代普發現金的頻率愈來愈高從2009年金融海嘯發放3600元消費券到2020年推出三倍券中間相隔11年但2021年再發五倍券2023年普發6000.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-24T07:18:22.215587+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:30.140943+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1654967953335954"
+    "1655266309972785"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-24_透過AI來做投資可不可行-這是我前幾天參加節目的時候被問到的問題現在AI的使用越來越普及後很多人都想用AI來幫自己投資甚至透過自動化交易下單AI自己賺錢給我花這.md"
+    "data/股魚/2026-12-24_2026.12.24-ETF查詢比較與領息規劃系統-V4.6.1版-新增高階測算模組.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

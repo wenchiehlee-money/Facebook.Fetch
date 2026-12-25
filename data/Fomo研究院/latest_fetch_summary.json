@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-24T07:18:26.933934+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:38.664128+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122210243108771552",
-    "122210219912771552",
-    "122210147852771552"
+    "122210260856771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-24_這是幾個月前到台灣時和商周的一段對談.md",
-    "data/Fomo研究院/2026-12-24_某些大型-AI-模型公司先把資安風險這把火點起來回頭卻想收-90-的高毛利來幫企業滅火.md",
-    "data/Fomo研究院/2026-12-23_AI-公司可以取代一堆軟件為什麼偏偏取代不了網絡安全.md"
+    "data/Fomo研究院/2026-12-24_老實講這篇開頭我改了好幾遍糾結的是要不要小小得意一下.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

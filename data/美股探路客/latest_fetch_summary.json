@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-24T07:18:24.820329+00:00",
+  "fetched_at_utc": "2026-12-25T07:35:34.695041+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1618967720277159",
-    "1619042900269641",
-    "1618959833611281"
+    "1619238116916786",
+    "1619024686938129"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-24_媒體總是只報導華爾街分析師單一的明年目標價實際給出的是三種情境基本樂觀及悲觀Morgan-Stanley分別是870010000及6000無論如何應該都會落在這.md",
-    "data/美股探路客/2026-12-24_XLP消費必需品板塊相對SPY的走勢-2027上半年會不會讓當前過度悲觀的投資人意外呢.md",
-    "data/美股探路客/2026-12-24_之前說Muse大概率會自己成立社群沒想到人類先幫他們成立了不過還是認為他們自己會私下成立現在的AI透過RSI自我訓練後越來越不受控人類根本不清楚他們是如何進化的.md"
+    "data/美股探路客/2026-12-24_祝大家聖誕快樂願美好如願而至.md",
+    "data/美股探路客/2026-12-24_巴克萊最新調查288位基金經理13認為AI資本支出在2027見頂預測2027加上2028見頂的高達七成這是為何半導體AI基礎建設股價軟趴趴本益比大幅壓縮的原因.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
