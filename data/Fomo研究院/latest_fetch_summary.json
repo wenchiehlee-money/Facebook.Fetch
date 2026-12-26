@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-25T07:35:38.664128+00:00",
+  "fetched_at_utc": "2026-12-26T07:09:52.958934+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122210260856771552"
+    "122210547908771552",
+    "122210477738771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-24_老實講這篇開頭我改了好幾遍糾結的是要不要小小得意一下.md"
+    "data/Fomo研究院/2026-12-26_每次美國收緊光刻機出口管制市場上總會出現一個說法.md",
+    "data/Fomo研究院/2026-12-25_這篇蠻有意思的.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

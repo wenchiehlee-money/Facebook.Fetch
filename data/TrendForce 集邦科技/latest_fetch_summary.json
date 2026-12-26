@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-25T07:36:39.153856+00:00",
+  "fetched_at_utc": "2026-12-26T07:10:46.244707+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1598948032255616"
+    "1601130112037408"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-24_三大原廠持續擴張-HBM-產能Samsung-有望在-2027-年重回市占第一與-NVIDIA-的長期合作如何反成-SK-hynix-的漲價限制TrendFor.md"
+    "data/TrendForce 集邦科技/2026-12-26_美國國會正式通過史上最嚴晶片出口管制法案-劍指中國.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

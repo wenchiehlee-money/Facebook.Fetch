@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-25T07:36:04.970857+00:00",
+  "fetched_at_utc": "2026-12-26T07:10:15.097669+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122215319708486922",
-    "122215317410486922",
-    "122215309430486922"
+    "122215398452486922",
+    "122215369736486922",
+    "122215367120486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-25_美國華裔佔比最高市鎮.md",
-    "data/美股老司機 3.0/2026-12-25_好公司不等於好股票.md",
-    "data/美股老司機 3.0/2026-12-25_分享.md"
+    "data/美股老司機 3.0/2026-12-26_分享.md",
+    "data/美股老司機 3.0/2026-12-25_分享_122215369736486922.md",
+    "data/美股老司機 3.0/2026-12-25_Citrini-Research-於-2026-年-12-月發布了超過-130-頁的年度報告27-Trades-for-2027將-2027-年定調為辨別之年T.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

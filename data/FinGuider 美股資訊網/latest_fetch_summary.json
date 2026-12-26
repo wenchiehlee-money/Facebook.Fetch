@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-25T07:35:19.928283+00:00",
+  "fetched_at_utc": "2026-12-26T07:09:37.832507+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1671544048349069",
-    "1671016605068480",
-    "1670805301756277"
+    "1673010078202466"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-24_川普改口要簽晶片出口管制法案.md",
-    "data/FinGuider 美股資訊網/2026-12-24_特斯拉單日新增-416-輛-Cybercab德州無人車登記數領先-Waymo-77.md",
-    "data/FinGuider 美股資訊網/2026-12-24_標普-500-連-6-日逾-300-檔上漲追平-1998-年-10-月以來最長紀錄.md"
+    "data/FinGuider 美股資訊網/2026-12-26_美國擁有最多年獲利超過-10-億美元的科技公司但若聚焦-AI-基礎建設供應鏈在-MSCI-市場指數中的權重台灣的集中度遠高於美國.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

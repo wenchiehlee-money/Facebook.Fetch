@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-25T07:35:34.695041+00:00",
+  "fetched_at_utc": "2026-12-26T07:09:49.247887+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "1619238116916786",
-    "1619024686938129"
-  ],
-  "new_markdown_files": [
-    "data/美股探路客/2026-12-24_祝大家聖誕快樂願美好如願而至.md",
-    "data/美股探路客/2026-12-24_巴克萊最新調查288位基金經理13認為AI資本支出在2027見頂預測2027加上2028見頂的高達七成這是為何半導體AI基礎建設股價軟趴趴本益比大幅壓縮的原因.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
   "notes": [

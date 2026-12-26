@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-25T07:35:16.345969+00:00",
+  "fetched_at_utc": "2026-12-26T07:09:34.729194+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1480497840860523"
+    "1481717820738525"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-24_不到-12-小時540-萬次瀏覽我把這篇爆文拆成一張AI-交辦單填-5-格就能用.md"
+    "data/行銷資料科學/2026-12-25_Grok-Bot-入門教學簡單4步驟就擁有一支AI團隊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

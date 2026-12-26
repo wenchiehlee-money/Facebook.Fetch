@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-25T07:35:25.267665+00:00",
+  "fetched_at_utc": "2026-12-26T07:09:41.463298+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1604553924811335",
-    "1603879628212098"
+    "1605620488038012",
+    "1605021704764557"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-25_因為指數化投資具有以下優點.md",
-    "data/綠角財經筆記/2026-12-24_大多人知道螞蟻與蚱蜢的故事.md"
+    "data/綠角財經筆記/2026-12-26_閱讀投資相關資料固然有趣.md",
+    "data/綠角財經筆記/2026-12-25_對指數化投資常有許多似是而非表面聽起來很有道理其實完全站不住腳的誤解與批評.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",
