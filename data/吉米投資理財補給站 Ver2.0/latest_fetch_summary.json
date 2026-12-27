@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-26T07:10:11.420238+00:00",
+  "fetched_at_utc": "2026-12-27T07:02:04.018907+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122243038916502956",
-    "122243037686502956",
-    "122243036900502956"
+    "122243072642502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-26_下一波-AI-浪潮物理-AI-正在崛起.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-26_150-天期限逼近美國晶片管制盟友能不能跟上.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-26_ADATA-威剛董事長陳立白預計-DRAM-短缺將持續到-2030-年理由是晶片製造商簽訂了長期合約12-月-25-日在台北他表示人工智慧低地球軌道衛星和機器人.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-26_AI-推理需求升溫3D-堆疊-DRAM-會成為記憶體新焦點.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-26T07:09:31.533903+00:00",
+  "fetched_at_utc": "2026-12-27T07:01:16.694210+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1255221130402571",
+    "1255219000402784",
+    "1255218157069535"
+  ],
+  "new_markdown_files": [
+    "data/游庭皓的財經皓角/2026-12-26_美好證券網路服務疑似遭駭客攻擊公司偵測異常後已立即啟動防禦措施進行資安鑑識並通報主管機關目前評估對財務及業務未造成重大影響.md",
+    "data/游庭皓的財經皓角/2026-12-26_駭客主動去開戶瑞興銀行發佈重訊數位開戶平台疑似遭駭客利用異常程序開立數位帳戶調查過程中又發現網路銀行程式異常因此緊急關閉數位開戶平台網路銀行及行動銀行APP等服.md",
+    "data/游庭皓的財經皓角/2026-12-26_雄獅中標公司偵測到部分系統出現異常存取情形已完成系統控管及防護機制更新並依法通報主管機關目前各項旅遊行程及服務均正常運作但尚未公布受影響的資料範圍及會員人數.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

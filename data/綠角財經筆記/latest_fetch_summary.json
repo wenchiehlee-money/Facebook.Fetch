@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-26T07:09:41.463298+00:00",
+  "fetched_at_utc": "2026-12-27T07:01:29.390902+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1605620488038012",
-    "1605021704764557"
+    "1606674074599320",
+    "1605896554677072"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-26_閱讀投資相關資料固然有趣.md",
-    "data/綠角財經筆記/2026-12-25_對指數化投資常有許多似是而非表面聽起來很有道理其實完全站不住腳的誤解與批評.md"
+    "data/綠角財經筆記/2026-12-27_兩天前發表對指數化投資的常見誤解後這篇是最後兩個誤解與對應的正確想法.md",
+    "data/綠角財經筆記/2026-12-26_作者老黑在45歲退休你準備好了書中提到他每次聽到有人說我的職志就是投資理財.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

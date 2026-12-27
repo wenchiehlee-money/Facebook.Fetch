@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-26T07:10:46.244707+00:00",
+  "fetched_at_utc": "2026-12-27T07:02:41.810211+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1601130112037408"
-  ],
-  "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-26_美國國會正式通過史上最嚴晶片出口管制法案-劍指中國.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-26T07:10:07.968614+00:00",
+  "fetched_at_utc": "2026-12-27T07:02:00.522089+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1709160917235196",
-    "1709063833911571",
-    "1708922473925707"
+    "1710131950471426",
+    "1709978023820152",
+    "1709364227214865"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-26_矽谷101這集談美國反資料中心浪潮其實可以看到了更多不同的面向包含為什麼要一堆數據中心直接建在居民區一條馬路之隔的地方當地住戶不想要噪音還有更高的居住成本自然鄰.md",
-    "data/IEObserve 國際經濟觀察/2026-12-26_其實每個地方都會有外國月亮比較圓的錯覺就像最近還有韓國人在稱讚台灣交通部對FSD測試效率很高一樣因為對自己國家比較熟知道各種爛事就覺得別人國家怎麼這麼好多恨鐵不.md",
-    "data/IEObserve 國際經濟觀察/2026-12-26_最近YouTube-在大規模清退開收益的YT帳號而且明顯是自動化的在清自動化AI生成的內容所以也誤殺不少帳號.md"
+    "data/IEObserve 國際經濟觀察/2026-12-27_有趣的是企業到底對大模型有沒有慣性還是隨手一切就可以換了因為長線來看基本上算力和人才是保持服務競爭力的最核心.md",
+    "data/IEObserve 國際經濟觀察/2026-12-27_單就廣告來看Meta增量顯著比主要的對手高讓他有更多底氣燒錢提供免費的Muse來轉動資料飛輪越多人用越能優化無論是agent或是廣告的準度.md",
+    "data/IEObserve 國際經濟觀察/2026-12-26_大規模算力的護城河與機會成本.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

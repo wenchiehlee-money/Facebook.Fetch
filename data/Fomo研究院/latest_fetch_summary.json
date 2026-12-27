@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-26T07:09:52.958934+00:00",
+  "fetched_at_utc": "2026-12-27T07:01:42.178980+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122210547908771552",
-    "122210477738771552"
+    "122210672816771552",
+    "122210586758771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-26_每次美國收緊光刻機出口管制市場上總會出現一個說法.md",
-    "data/Fomo研究院/2026-12-25_這篇蠻有意思的.md"
+    "data/Fomo研究院/2026-12-27_331-比-0.md",
+    "data/Fomo研究院/2026-12-26_外界總以為黃仁勳什麼決定都要自己做這也難怪畢竟他底下有近-60-個直接匯報的高管這在任何公司看起來都像是一個極度微觀管理的控制狂.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

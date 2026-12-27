@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-26T07:09:49.247887+00:00",
+  "fetched_at_utc": "2026-12-27T07:01:37.908125+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1622286676611930",
+    "1622240036616594",
+    "1621527190021212"
+  ],
+  "new_markdown_files": [
+    "data/美股探路客/2026-12-27_2027美股投資展望-2027-是高度不確定的一年美國通膨處於高位聯準會上半年仍處於升息週期加上-1-月民主黨州長上任主導國會對-AI-發展有多大的限制尚難預料.md",
+    "data/美股探路客/2026-12-27_UBS-2027-選股名單依據-PE-ratio排列.md",
+    "data/美股探路客/2026-12-26_華爾街四家投資銀行2027推薦股名單.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
   "notes": [

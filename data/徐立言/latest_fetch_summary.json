@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-26T07:10:18.501821+00:00",
+  "fetched_at_utc": "2026-12-27T07:02:11.197852+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1470261608605322",
-    "1470225688608914",
-    "1469708195327330"
+    "1471317315166418",
+    "1471235421841274",
+    "1471164678515015"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-12-26_守住最頂級晶片其餘照賣真的守得住嗎.md",
-    "data/徐立言/2026-12-26_黃金真的避險為何今年跌得如此深.md",
-    "data/徐立言/2026-12-25_2026-年標普-500-冰火榜單全解構五十隻極端股背後的真實答案.md"
+    "data/徐立言/2026-12-27_美股升幅在夜裡完成白天卻在慢慢漏氣.md",
+    "data/徐立言/2026-12-27_我們平日看記憶體很容易只看見人工智能伺服器把貨源抽緊於是以為需求只會一直向前NEWS-在-12-月-25-日貼出兩張圖一張比較-SamsungSK-hynix.md",
+    "data/徐立言/2026-12-27_當你打開帳戶看見價格比早前低而新聞又說企業盈利預期仍在高位你會相信眼前的價格還是相信那條仍在上升的預期線.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",
