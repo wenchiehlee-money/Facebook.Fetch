@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-27T07:01:25.030905+00:00",
+  "fetched_at_utc": "2026-12-28T07:57:33.086302+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1674083884761752",
-    "1673174994852641"
+    "1675310304639110",
+    "1675101554659985",
+    "1675097787993695"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-27_馬斯克稱-3.6-兆參數模型約-20-天完成訓練大摩估星艦明年發射-42-次.md",
-    "data/FinGuider 美股資訊網/2026-12-26_Coinbase-耶誕節失竊逾-8000-萬客戶資產未受影響.md"
+    "data/FinGuider 美股資訊網/2026-12-28_五大雲端商前-9-月回購減-75AI-供應鏈回購達-1405-億美元.md",
+    "data/FinGuider 美股資訊網/2026-12-28_馬斯克宣布SpaceXSPCX將盡快向首波股票發放後才開通川普帳戶的美國兒童各轉入-2-股-SpaceX-股票繼續向下扎根-SpaceX-股東基礎.md",
+    "data/FinGuider 美股資訊網/2026-12-28_川普再度改口拒簽晶片出口管制法案私下警告中國攻台將無可避免.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

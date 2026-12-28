@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-27T07:01:29.390902+00:00",
+  "fetched_at_utc": "2026-12-28T07:57:37.469699+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1606674074599320",
-    "1605896554677072"
+    "1607540381179356"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-27_兩天前發表對指數化投資的常見誤解後這篇是最後兩個誤解與對應的正確想法.md",
-    "data/綠角財經筆記/2026-12-26_作者老黑在45歲退休你準備好了書中提到他每次聽到有人說我的職志就是投資理財.md"
+    "data/綠角財經筆記/2026-12-27_2006年十二月27日綠角第一次下單買進指數型基金於十二月28日成交當時投資的是代表整體美國股市的Vanguard-Total-Stock-Market-Ind.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-27T07:02:23.345752+00:00",
+  "fetched_at_utc": "2026-12-28T07:58:18.613171+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1647355694072874",
-    "1647330937408683"
+    "1648396007302176"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-26_大賣空貝瑞平倉是否代表由空翻多.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-26_費半反彈逾兩成熊市結束了嗎信貸利率告訴你真相.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-27_霍華馬克斯的市場溫度計台股從近5萬點跌到3萬8千點現在還過熱嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

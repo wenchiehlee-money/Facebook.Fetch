@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-27T07:02:04.018907+00:00",
+  "fetched_at_utc": "2026-12-28T07:58:03.520247+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "122243072642502956"
+    "122243234828502956",
+    "122243186786502956",
+    "122243185106502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-26_AI-推理需求升溫3D-堆疊-DRAM-會成為記憶體新焦點.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-27_川普突然變卦芯片出口管制法案不簽也不否決警告恐引發第三次世界大戰話說不簽時間到也會通過R.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-27_MLCC-股價大幅修正AI-帶來的長期需求才剛開始.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-27_AI-算力越貴反而越賺錢Oracle-揭露-AI-基礎建設的新遊戲規則.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
