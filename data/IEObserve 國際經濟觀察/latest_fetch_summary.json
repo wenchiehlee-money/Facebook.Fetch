@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-28T07:58:00.949514+00:00",
+  "fetched_at_utc": "2026-12-29T08:07:58.890574+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1711212560363365",
-    "1711026190382002",
-    "1710934410391180"
+    "1712141216937166",
+    "1711980583619896",
+    "1711588253659129"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-28_川普真的攻擊古巴哈瓦那了.md",
-    "data/IEObserve 國際經濟觀察/2026-12-28_這回台股比韓股先拉回平盤了.md",
-    "data/IEObserve 國際經濟觀察/2026-12-28_雙子座阿川又變了說不簽.md"
+    "data/IEObserve 國際經濟觀察/2026-12-29_美國資料中心算力在明後年會成長三倍以上什麼時候會充裕不匱乏呢.md",
+    "data/IEObserve 國際經濟觀察/2026-12-29_蘋果的審核人力還有商業模式可能在面臨挑戰因為長期來看人越有能力自製app就越少理由在app-store花錢尤其是小工具.md",
+    "data/IEObserve 國際經濟觀察/2026-12-28_古巴宣布對美斷交川普威脅如果古巴報復就會遭到前所未見毀滅壓倒性的武力攻擊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

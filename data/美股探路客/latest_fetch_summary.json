@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-28T07:57:45.760461+00:00",
+  "fetched_at_utc": "2026-12-29T08:07:43.418291+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,17 +9,15 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 3,
-  "new_post_count": 3,
+  "checked_post_count": 2,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1623442689829662",
-    "1623420733165191",
-    "1622612553246009"
+    "1624278876412710",
+    "1623430703164194"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-28_統計過去30年歷史數據年底前Nasdaq-100上漲機率明顯偏低沒有美股正式定義的Santa-Rally效應年底有投資人的税損賣壓.md",
-    "data/美股探路客/2026-12-28_美國剛剛打擊了古巴無人機飛彈設施.md",
-    "data/美股探路客/2026-12-27_美股財經週報-2026.12.27.md"
+    "data/美股探路客/2026-12-28_Anthropic承認未經用戶許可在部分-Claude-Desktop-用戶的電腦上蒐集資料Crowdstrike-CEO轉貼媒體報導表示Anthropic大量.md",
+    "data/美股探路客/2026-12-28_高盛如果看盈餘殖利率前瞻本益比倒數1PE-ratio紅線Nasdaq-100為主的科技股便宜但如果看自由現金流殖利率黑線卻很貴很難下手抄底.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
@@ -28,6 +26,7 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
+    "已依中文至少 10 字規則排除 1 篇貼文。"
   ]
 }

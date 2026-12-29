@@ -4,22 +4,22 @@ title: "從今年夏天一路對 AI 抱持謹慎的 Citadel Securities，在歷�
 page_title: ""
 requested_url: "https://www.facebook.com/profile.php?id=61573146584049"
 final_url: "https://www.facebook.com/profile.php?id=61573146584049"
-post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0wkJgxt947bPXYiYupv39aq8MbWCPQMr5gPn5AjngcEHaKHBAtFc5e4QufdpTgsM6l&id=61573146584049"
+post_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid031bkQ9Z4sxsqWbgEioSwT8faDs6aKGp6aPFCTMnqxcWDrVMZNdhPN1NHE9wu35MT2l&id=61573146584049"
 creation_time_utc: "2026-12-27T13:39:00+00:00"
-fetched_at_utc: "2026-12-28T07:57:48.830523+00:00"
+fetched_at_utc: "2026-12-29T08:07:46.814782+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938709497_122210715032771552_3035983560133541842_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=acwmcYp6VR4Q7kNvwHkHftI&_nc_oc=Adp_SYlJS7yFEDfv_Lj-eW41Jg8g9jKSoAduhZ2ujNBhWjUdoxLpVp_Lo2CqcarNFV8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=PEtkXHGS_tNQ2C8X75aVlw&_nc_ss=7932e&oh=00_AQZRlqjXCdkIPKTE7RDX4_tGDffqY-CTei6SBGWcL6im3A&oe=6B37F76D"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwd2tKZ3h0OTQ3YlBYWWlZdXB2MzlhcThNYldDUFFNcjVnUG41QWpuZ2NFSGFLSEJBdEZjNWU0UXVmZHBUZ3NNNmw="
+image_url: "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938709497_122210715032771552_3035983560133541842_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=X0CqVkiF1O8Q7kNvwETBTz4&_nc_oc=AdosABVE4844l2_xwuc9u_x02RlrZZgQg28e--Fg_jw2XbUdrJNZRToDTxEIeH49LCU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=OwWGNyGV6J3_yi4nd2x_QA&_nc_ss=7932e&oh=00_AQbG_Fsk9ddp7BpDTomHBEui69dpDfSIOpW_oLZu6iFBrQ&oe=6B3948ED"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMzFia1E5WjRzeHNxV2JnRWlvU3dUOGZhRHM2YUtHcDZhUEZDVE1ucXhjV0RyVk1aTmRoUE4xTkhFOXd1MzVNVDJs"
 page_canonical_url: ""
 ---
 
 # 從今年夏天一路對 AI 抱持謹慎的 Citadel Securities，在歷經這波回檔之後，首度轉向看多了。
 
-原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid0wkJgxt947bPXYiYupv39aq8MbWCPQMr5gPn5AjngcEHaKHBAtFc5e4QufdpTgsM6l&id=61573146584049
+原文連結: https://www.facebook.com/permalink.php?story_fbid=pfbid031bkQ9Z4sxsqWbgEioSwT8faDs6aKGp6aPFCTMnqxcWDrVMZNdhPN1NHE9wu35MT2l&id=61573146584049
 
-![從今年夏天一路對 AI 抱持謹慎的 Citadel Securities，在歷經這波回檔之後，首度轉向看多了。](https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938709497_122210715032771552_3035983560133541842_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=acwmcYp6VR4Q7kNvwHkHftI&_nc_oc=Adp_SYlJS7yFEDfv_Lj-eW41Jg8g9jKSoAduhZ2ujNBhWjUdoxLpVp_Lo2CqcarNFV8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=PEtkXHGS_tNQ2C8X75aVlw&_nc_ss=7932e&oh=00_AQZRlqjXCdkIPKTE7RDX4_tGDffqY-CTei6SBGWcL6im3A&oe=6B37F76D)
+![從今年夏天一路對 AI 抱持謹慎的 Citadel Securities，在歷經這波回檔之後，首度轉向看多了。](https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938709497_122210715032771552_3035983560133541842_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=X0CqVkiF1O8Q7kNvwETBTz4&_nc_oc=AdosABVE4844l2_xwuc9u_x02RlrZZgQg28e--Fg_jw2XbUdrJNZRToDTxEIeH49LCU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=OwWGNyGV6J3_yi4nd2x_QA&_nc_ss=7932e&oh=00_AQbG_Fsk9ddp7BpDTomHBEui69dpDfSIOpW_oLZu6iFBrQ&oe=6B3948ED)
 從今年夏天一路對 AI 抱持謹慎的 Citadel Securities，在歷經這波回檔之後，首度轉向看多了。
 ​
 這份流出的機構報告，標題取了個雙關語，叫《Leaning Bull-ai-sh》。

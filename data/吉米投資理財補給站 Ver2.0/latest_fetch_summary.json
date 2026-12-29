@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-28T07:58:03.520247+00:00",
+  "fetched_at_utc": "2026-12-29T08:08:01.736058+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122243234828502956",
-    "122243186786502956",
-    "122243185106502956"
+    "122243309984502956",
+    "122243309612502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-27_川普突然變卦芯片出口管制法案不簽也不否決警告恐引發第三次世界大戰話說不簽時間到也會通過R.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-27_MLCC-股價大幅修正AI-帶來的長期需求才剛開始.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-27_AI-算力越貴反而越賺錢Oracle-揭露-AI-基礎建設的新遊戲規則.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-28_2026-年人工智慧與科技競賽.md",
+    "data/吉米投資理財補給站 Ver2.0/2026-12-28_SPCX-預計將大幅提高-AI-運算資源對外出租的比例從目前的-30提高至-2030-年的-50.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

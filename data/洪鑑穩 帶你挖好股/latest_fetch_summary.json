@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-28T07:58:18.613171+00:00",
+  "fetched_at_utc": "2026-12-29T08:08:16.216618+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1648396007302176"
+    "1650602443748199",
+    "1649784143830029",
+    "1649789060496204"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-27_霍華馬克斯的市場溫度計台股從近5萬點跌到3萬8千點現在還過熱嗎.md"
+    "data/洪鑑穩 帶你挖好股/2026-12-29_台股暴漲904點反彈穩了嗎.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-28_美軍打擊古巴油價為何漲不動.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-28_被譽為AI教父的諾貝爾物理學獎得主辛頓Geoffrey-Hinton將近期OpenAI旗下AI代理AI-Agents自主駭入科技新創公司Hugging-Face.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

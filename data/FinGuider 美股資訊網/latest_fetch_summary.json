@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-28T07:57:33.086302+00:00",
+  "fetched_at_utc": "2026-12-29T08:07:33.691584+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1675310304639110",
-    "1675101554659985",
-    "1675097787993695"
+    "1676400897863384",
+    "1676267741210033",
+    "1676210661215741"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-28_五大雲端商前-9-月回購減-75AI-供應鏈回購達-1405-億美元.md",
-    "data/FinGuider 美股資訊網/2026-12-28_馬斯克宣布SpaceXSPCX將盡快向首波股票發放後才開通川普帳戶的美國兒童各轉入-2-股-SpaceX-股票繼續向下扎根-SpaceX-股東基礎.md",
-    "data/FinGuider 美股資訊網/2026-12-28_川普再度改口拒簽晶片出口管制法案私下警告中國攻台將無可避免.md"
+    "data/FinGuider 美股資訊網/2026-12-29_Anthropic-被抓包在-Claude-Desktop-暗藏監控模組.md",
+    "data/FinGuider 美股資訊網/2026-12-29_從電力資安到休閒投行的-2027-年選股地圖.md",
+    "data/FinGuider 美股資訊網/2026-12-29_BurryAI-泡沫已破但還不急著擴大放空.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573992511738",
   "final_url": "https://www.facebook.com/profile.php?id=61573992511738",
-  "fetched_at_utc": "2026-12-28T07:58:15.160263+00:00",
+  "fetched_at_utc": "2026-12-29T08:08:13.084679+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "122205530252799750",
-    "122205485966799750",
-    "122205440246799750"
-  ],
-  "new_markdown_files": [
-    "data/郭明錤Ming-Chi Kuo/2026-12-28_Trump-改口不簽署-S.6088呼應我先前幾篇文章的判斷與結論.md",
-    "data/郭明錤Ming-Chi Kuo/2026-12-27_從-S.6088-來看未來兩年對中出口管制相關的-TACO-交易空間可能比過去兩年更小明年-1-月民主黨接掌參眾兩院後國會可能透過立法進一步收回部分政策決定權並.md",
-    "data/郭明錤Ming-Chi Kuo/2026-12-27_美國總統-Trump-表示將簽署2026-年出口管制現代化法案S.6088意味著他對中國的談判籌碼正從出口管制的決定權轉向執行權後續牽動股市的兩大變數是-S.6.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/郭明錤Ming-Chi Kuo",
   "notes": [

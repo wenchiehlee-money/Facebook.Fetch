@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-28T07:57:42.675772+00:00",
+  "fetched_at_utc": "2026-12-29T08:07:40.261639+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1659508532881896",
-    "1659339286232154",
-    "1659309549568461"
+    "1660450476121035",
+    "1659695082863241"
   ],
   "new_markdown_files": [
-    "data/股魚/2026-12-28_月薪-5-萬300-萬-ETF竟能信貸出-242-萬.md",
-    "data/股魚/2026-12-28_小資族靠股票灌水月收爽借信貸這招正式失效資金水龍頭再關緊.md",
-    "data/股魚/2026-12-28_根據美國憲法的10天自動生效機制且川普已表態不簽也不否決預計美國時間11台灣時間12起新晶片法案2026年出口管制現代化法案將自動生效望週知.md"
+    "data/股魚/2026-12-29_景氣燈號數據公布依舊是顆紅燈但下降趨勢也正在浮現.md",
+    "data/股魚/2026-12-28_小額存款銀行要跟你收錢的時代要來了嗎一方面抱怨存款不夠多沒錢放貸一方面嫌你存太少錢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",

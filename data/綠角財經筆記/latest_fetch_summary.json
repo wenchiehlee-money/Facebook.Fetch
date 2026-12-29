@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-28T07:57:37.469699+00:00",
+  "fetched_at_utc": "2026-12-29T08:07:36.949631+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1607540381179356"
+    "1608852251048169",
+    "1608544201078974",
+    "1607876024479125"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-27_2006年十二月27日綠角第一次下單買進指數型基金於十二月28日成交當時投資的是代表整體美國股市的Vanguard-Total-Stock-Market-Ind.md"
+    "data/綠角財經筆記/2026-12-29_跟上半年相比三種人變少了.md",
+    "data/綠角財經筆記/2026-12-28_最近看到矽谷投資者Adma-Nash在史丹佛大學教授個人財務的心得.md",
+    "data/綠角財經筆記/2026-12-28_ETF可以替市場帶來額外一層的流動性.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",
