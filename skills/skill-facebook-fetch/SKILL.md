@@ -31,6 +31,10 @@ description: 管理 Facebook.Fetch 專案的每日粉專/珍藏清單貼文抓�
   操作完成後記得切回原本預設帳號（`gh auth switch --user <原帳號>`），避免影響其他 repo 的操作。
 - Chrome DevTools MCP（`mcp__chrome-devtools__*`）用於從已登入的瀏覽器分頁擷取新 cookie。
 
+## CDP 端點範圍
+
+`update_fb_cookie.py` 會讀取 Facebook 登入 Cookie，因此只連本機 `http://localhost:9222`。此工具不讀取 `CHROMIUM_CDP_URL`，也不得連線 NAS、Docker 共用 Chromium、LAN 或 Tailscale 端點。
+
 ## 命令說明
 
 | 情境 | 指令 |

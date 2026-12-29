@@ -299,7 +299,21 @@ def write_saved_post_files(
 
 # ── .env loader ──────────────────────────────────────────────────────────────
 
+def load_central_secrets() -> None:
+    """有 Secret-Deck 的機器上，把中央資料包的值載入環境變數（不覆蓋既有值）。"""
+    tool = Path("/app/projects/Secret-Deck/scripts")
+    if not (tool / "secret_loader.py").is_file():
+        return
+    sys.path.insert(0, str(tool))
+    from secret_loader import load_from_secret
+    load_from_secret()
+
+
 def load_env_cookie() -> str:
+    import os
+    load_central_secrets()
+    if os.environ.get("FB_COOKIE"):
+        return os.environ["FB_COOKIE"]
     env_path = Path(__file__).parent / ".env"
     if not env_path.exists():
         return ""
