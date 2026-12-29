@@ -35,6 +35,7 @@ Usage:
 
 from __future__ import annotations
 
+import os
 import argparse
 import io
 import json
@@ -289,6 +290,22 @@ def update_github_secret(name: str, value: str) -> bool:
     return False
 
 
+def queue_for_central(value: str) -> None:
+    """同一個新值加密排入 Secret-Deck，下次 `sudo sh go` 時寫入中央密鑰庫。"""
+    tool = "/app/projects/Secret-Deck/scripts/pending_update.py"
+    if not os.path.isfile(tool):
+        print("  此機器沒有 Secret-Deck，未備份到中央密鑰庫")
+        return
+    result = subprocess.run(
+        [sys.executable, tool, "wenchiehlee-money/Facebook.Fetch", "FB_COOKIE"],
+        input=value, text=True, capture_output=True,
+    )
+    if result.returncode == 0:
+        print("  FB_COOKIE 已排入中央密鑰庫，下次在 NAS 執行 sudo sh go 時寫入")
+    else:
+        print("  警告：未能備份到中央密鑰庫（GitHub secret 已更新）")
+
+
 def trigger_workflow() -> None:
     result = subprocess.run(
         ["gh", "workflow", "run", "daily_fetch.yml"],
@@ -305,7 +322,6 @@ def _apply(cookie: str, fb_dtsg: str | None) -> int:
     has_c_user = "c_user" in keys
     has_xs = "xs" in keys
     print(f"Cookie 欄位數: {len(keys)}，c_user={'✓' if has_c_user else '✗'}，xs={'✓' if has_xs else '✗'}")
-    print(f"Cookie 預覽: {cookie[:80]}...")
 
     # 1. 偵測目前的 active 帳號
     current_user = ""
@@ -343,8 +359,9 @@ def _apply(cookie: str, fb_dtsg: str | None) -> int:
     success = True
     if not update_github_secret("FB_COOKIE", cookie):
         success = False
+    else:
+        queue_for_central(cookie)
     if success and fb_dtsg:
-        print(f"  fb_dtsg 預覽: {fb_dtsg[:40]}...")
         if not update_github_secret("FB_DTSG", fb_dtsg):
             success = False
 
