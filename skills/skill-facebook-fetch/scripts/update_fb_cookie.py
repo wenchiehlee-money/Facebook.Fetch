@@ -292,7 +292,8 @@ def update_github_secret(name: str, value: str) -> bool:
 
 def queue_for_central(value: str) -> None:
     """同一個新值加密排入 Secret-Deck，下次 `sudo sh go` 時寫入中央密鑰庫。"""
-    tool = "/app/projects/Secret-Deck/scripts/pending_update.py"
+    tool = os.path.join(next((str(p / "Secret-Deck" / "scripts") for p in [*Path(__file__).resolve().parents, Path("/app/projects")]
+                 if (p / "Secret-Deck" / "scripts").is_dir()), ""), "pending_update.py")
     if not os.path.isfile(tool):
         print("  此機器沒有 Secret-Deck，未備份到中央密鑰庫")
         return
