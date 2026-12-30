@@ -301,7 +301,8 @@ def write_saved_post_files(
 
 def load_central_secrets() -> None:
     """有 Secret-Deck 的機器上，把中央資料包的值載入環境變數（不覆蓋既有值）。"""
-    tool = Path("/app/projects/Secret-Deck/scripts")
+    tool = next((p / "Secret-Deck" / "scripts" for p in [*Path(__file__).resolve().parents, Path("/app/projects")]
+                 if (p / "Secret-Deck" / "scripts").is_dir()), Path("/app/projects/Secret-Deck/scripts"))
     if not (tool / "secret_loader.py").is_file():
         return
     sys.path.insert(0, str(tool))
