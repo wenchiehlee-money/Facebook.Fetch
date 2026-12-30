@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-29T08:08:04.349714+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:35.890662+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122215758824486922",
-    "122215754864486922",
-    "122215712726486922"
+    "122215862534486922",
+    "122215839416486922",
+    "122215806596486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-29_Cantor-Fitzgerald-一個半星期前發布的半導體與半導體設備產業研究報告摘要.md",
-    "data/美股老司機 3.0/2026-12-29_投資小故事.md",
-    "data/美股老司機 3.0/2026-12-28_1228.md"
+    "data/美股老司機 3.0/2026-12-30_Salesforce-董事長兼-CEO-Marc-Benioff-和美軍印太司令部司令-Samuel-J.-Paparo-上將在-2026-年-12-月-24.md",
+    "data/美股老司機 3.0/2026-12-30_超級比一比.md",
+    "data/美股老司機 3.0/2026-12-29_超級比一比.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

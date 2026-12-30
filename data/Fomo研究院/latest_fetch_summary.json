@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-29T08:07:46.814782+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:10.423440+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122210912006771552",
-    "122210819792771552"
+    "122211032246771552",
+    "122210952200771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-29_美國國防部把中國最大的-DRAM-廠長鑫存儲從軍方黑名單上移除了.md",
-    "data/Fomo研究院/2026-12-28_平安夜那天Trump-還對記者輕鬆表示國會送來的晶片法案他會簽畢竟執行細節還是總統說了算.md"
+    "data/Fomo研究院/2026-12-30_快跨年了逼自己做了件一直想偷懶逃避的事.md",
+    "data/Fomo研究院/2026-12-29_美國炸了古巴你的持股會受影響嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

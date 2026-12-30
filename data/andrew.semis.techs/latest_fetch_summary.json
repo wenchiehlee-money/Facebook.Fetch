@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-29T08:08:19.708022+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:57.982181+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1733850438098428"
+    "1734987594651379"
   ],
   "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-28_投資人還在擔心HBM是否持續短缺韓國DRAM龍頭已經在爭奪下世代3D-stacked-DRAM的話語權我們從封裝測試設備材料技術的演變找出贏家及輸家但我們真正要.md"
+    "data/andrew.semis.techs/2026-12-30_Google-自研-TPU-可從內部資產擴展為可外租資產多租戶編譯互連記憶體與先進封裝有潛在受惠但需核實平台世代與具名供應訂單目前雖然-Cruxs-0.5GW.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",

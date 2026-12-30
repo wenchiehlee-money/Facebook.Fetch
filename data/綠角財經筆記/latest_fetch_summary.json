@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-29T08:07:36.949631+00:00",
+  "fetched_at_utc": "2026-12-30T07:48:56.381808+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1608852251048169",
-    "1608544201078974",
-    "1607876024479125"
+    "1609557314310996"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-29_跟上半年相比三種人變少了.md",
-    "data/綠角財經筆記/2026-12-28_最近看到矽谷投資者Adma-Nash在史丹佛大學教授個人財務的心得.md",
-    "data/綠角財經筆記/2026-12-28_ETF可以替市場帶來額外一層的流動性.md"
+    "data/綠角財經筆記/2026-12-29_最近看到中文媒體轉載-美國財經節目Mad-Money主持者Jim-Cramer著作How-to-Make-Money-in-Any-Market的部分內容其中充.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

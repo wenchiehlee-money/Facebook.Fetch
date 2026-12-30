@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-29T08:07:30.116325+00:00",
+  "fetched_at_utc": "2026-12-30T07:48:48.043260+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1484606563782984"
+    "1485614483682192"
   ],
   "new_markdown_files": [
-    "data/行銷資料科學/2026-12-28_營收增加毛利率反而下降3-步驟用-ExcelAI-看懂數據.md"
+    "data/行銷資料科學/2026-12-29_用-AI-做-Excel-資料去識別化工具.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",

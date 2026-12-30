@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61589343187385",
   "final_url": "https://www.facebook.com/profile.php?id=61589343187385",
-  "fetched_at_utc": "2026-12-29T08:08:10.265858+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:43.941192+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 2,
   "new_post_count": 2,
   "new_post_ids": [
-    "122142823341311439",
-    "122142755919311439"
+    "122142907365311439",
+    "122142893961311439"
   ],
   "new_markdown_files": [
-    "data/首席經濟學家情勒中心/2026-12-29_美國攻打古巴-李鎭宇升級與否留意六個訊號.md",
-    "data/首席經濟學家情勒中心/2026-12-28_鈔錢部署.md"
+    "data/首席經濟學家情勒中心/2026-12-30_最近雖然費沙股市鳥鳥的但是如果看一下鳥很久的歐羅巴靠著石油和能源股的上漲荷蘭-AEX-指數收盤創歷史新高泛歐-STOXX-600-連漲八天距-11-月紀錄只差約.md",
+    "data/首席經濟學家情勒中心/2026-12-30_年底上很多節目大家就多擔待.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/首席經濟學家情勒中心",

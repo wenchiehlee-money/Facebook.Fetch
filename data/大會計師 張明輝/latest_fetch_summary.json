@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-29T08:07:23.445789+00:00",
+  "fetched_at_utc": "2026-12-30T07:48:37.370298+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122151878583207208"
+    "122151969015207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-29_聯發科-拿到Google千億大單毛利率反而可能下降卻有機會更賺錢.md"
+    "data/大會計師 張明輝/2026-12-30_AI用的印刷電路板竟然有半張-電腦桌-那麼大.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

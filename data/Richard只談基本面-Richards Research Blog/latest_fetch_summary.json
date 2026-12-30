@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-29T08:07:55.789067+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:23.817658+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,13 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 1,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1717848353365197",
-    "1717252846758081"
+    "1718940419922657"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-29_這些伺服器跑的是代理式攻擊框架也就是讓-AI-代理自己規劃步驟呼叫工具再依結果調整做法的軟體微軟點名-CyberStrikeAIARTEX-與-DeepSeek.md",
-    "data/Richard只談基本面-Richards Research Blog/2026-12-28_新聞是說Acer-Asus-MSI三家共6000多億庫存庫存最多的一定是AI-Server所以Asus一家就4800億如果加上新聞沒算進去的Gigabyte也有.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-30_DC-Gap現象.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -27,6 +25,6 @@
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
     "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "已依中文至少 10 字規則排除 2 篇貼文。"
   ]
 }

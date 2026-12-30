@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-29T08:07:33.691584+00:00",
+  "fetched_at_utc": "2026-12-30T07:48:52.004555+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1676400897863384",
-    "1676267741210033",
-    "1676210661215741"
+    "1677575527745921",
+    "1677401501096657",
+    "1677329934437147"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-29_Anthropic-被抓包在-Claude-Desktop-暗藏監控模組.md",
-    "data/FinGuider 美股資訊網/2026-12-29_從電力資安到休閒投行的-2027-年選股地圖.md",
-    "data/FinGuider 美股資訊網/2026-12-29_BurryAI-泡沫已破但還不急著擴大放空.md"
+    "data/FinGuider 美股資訊網/2026-12-30_三星電子本季跌約-34韓股恐創-26-年最差一季.md",
+    "data/FinGuider 美股資訊網/2026-12-30_Google-擴大-TPU-對外供應AWS-B200-預約價再漲-10.md",
+    "data/FinGuider 美股資訊網/2026-12-30_SpaceXSPCX申請部署-605-顆-Lunarlink-衛星將通訊服務拓展至月球.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

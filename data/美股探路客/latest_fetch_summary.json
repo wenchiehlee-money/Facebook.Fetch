@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-29T08:07:43.418291+00:00",
+  "fetched_at_utc": "2026-12-30T07:49:07.342496+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1624278876412710",
-    "1623430703164194"
+    "1625919449581986",
+    "1625904466250151",
+    "1625403426300255"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-28_Anthropic承認未經用戶許可在部分-Claude-Desktop-用戶的電腦上蒐集資料Crowdstrike-CEO轉貼媒體報導表示Anthropic大量.md",
-    "data/美股探路客/2026-12-28_高盛如果看盈餘殖利率前瞻本益比倒數1PE-ratio紅線Nasdaq-100為主的科技股便宜但如果看自由現金流殖利率黑線卻很貴很難下手抄底.md"
+    "data/美股探路客/2026-12-30_很不錯的選股文章供大家參考.md",
+    "data/美股探路客/2026-12-30_兩檔雲端資安ETF-HACKCIBR資金持續流入華爾街開始警示AI癱瘓數週網路建議留存紙本文件個人多領一些現金應對萬一電子支付網路沒辦法運作的風險.md",
+    "data/美股探路客/2026-12-29_Anthropic推文蒐集用戶電腦資訊的人員出來道歉結果道歉文是AI寫的為何不是CEO-Dario出來道歉呢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }
