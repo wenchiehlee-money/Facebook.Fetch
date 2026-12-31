@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2026-12-30T07:49:39.774843+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:25.678858+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1473805771584239",
-    "1473696391595177",
-    "1473593438272139"
+    "1475368261427990",
+    "1475250948106388",
+    "1474801021484714"
   ],
   "new_markdown_files": [
-    "data/徐立言/2026-12-29_交貨期停在十四周為何反而更值得留意.md",
-    "data/徐立言/2026-12-29_一紙程序裁決為何能鬆開中國記憶體的大門.md",
-    "data/徐立言/2026-12-29_為甚麼瑞銀-2027-年-14-隻美股名單從-11-倍到-82-倍背後竟暗藏同-1-條資金命脈.md"
+    "data/徐立言/2026-12-31_油價跌穿77美元戰爭溢價正在退潮.md",
+    "data/徐立言/2026-12-31_誰切斷誰Anthropic-與馬斯克的存取爭議暴露人工智能時代的資料主權難題.md",
+    "data/徐立言/2026-12-30_名單上少了一個名字記憶體價格就鬆一口氣嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-30T07:50:11.625306+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:48.203178+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1605522361598183",
-    "1604543561696063"
+    "1605587354925017",
+    "1605542744929478"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-30_來自-TrendForce-的-DRAM-每週現貨均價比較圖.md",
-    "data/TrendForce 集邦科技/2026-12-29_美國管制壓抑亞洲server採購加上終端需求走弱2027年首季DRAM合約價漲幅收斂至3-8DRAM與NAND-Flash價格將如何分化TrendForce-解.md"
+    "data/TrendForce 集邦科技/2026-12-30_2027年第一季MLCC合約價從持平到季增逾30供應商定價出現分歧A-I規格仍有供給缺口兩大龍頭如何對ODM客戶以控量取代漲價TrendForce-解析2027.md",
+    "data/TrendForce 集邦科技/2026-12-30_來自-TrendForce-的-NAND_Flash-每週現貨均價比較圖.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

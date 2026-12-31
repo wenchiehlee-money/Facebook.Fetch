@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/dextermchang",
   "final_url": "https://www.facebook.com/dextermchang",
-  "fetched_at_utc": "2026-12-30T07:48:37.370298+00:00",
+  "fetched_at_utc": "2026-12-31T07:52:44.369569+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "122151969015207208"
+    "122152056147207208"
   ],
   "new_markdown_files": [
-    "data/大會計師 張明輝/2026-12-30_AI用的印刷電路板竟然有半張-電腦桌-那麼大.md"
+    "data/大會計師 張明輝/2026-12-31_台積電-明年法說會再好我還是要等另外五家公司的法說會AI供應鏈在2027年初才會比較明朗.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/大會計師 張明輝",

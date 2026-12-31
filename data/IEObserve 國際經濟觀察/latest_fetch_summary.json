@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2026-12-30T07:49:28.356248+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:16.823216+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1713236896827598",
-    "1713133300171291",
-    "1713000993517855"
+    "1714239643393990",
+    "1714035046747783",
+    "1713528856798402"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2026-12-30_NYT-確實無所不用其極做斷章取義的報導這次瞄準的是Meta-很高調的-Alexandr-Wang.md",
-    "data/IEObserve 國際經濟觀察/2026-12-30_字節跳動的美國版紅果短劇Pinedrama已經在App榜排進前十.md",
-    "data/IEObserve 國際經濟觀察/2026-12-30_我目前看到很多AI業內人士對2027的預測都有一項不約而同的共識就是2027會出現很嚴重的網路攻擊事件.md"
+    "data/IEObserve 國際經濟觀察/2026-12-31_Anthropic被抓到後自己承認錯誤道歉我好奇民主黨和自由派媒體會不會用同樣的炮火檢視A社.md",
+    "data/IEObserve 國際經濟觀察/2026-12-31_GPU記憶體電力都缺過一輪了AI-下一個缺的是什麼.md",
+    "data/IEObserve 國際經濟觀察/2026-12-30_每出一個資安事件都要漲的話那噴到月球都不夠漲因為頻率只會越來越高.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

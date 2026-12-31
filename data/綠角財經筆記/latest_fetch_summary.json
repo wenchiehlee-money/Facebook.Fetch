@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-30T07:48:56.381808+00:00",
+  "fetched_at_utc": "2026-12-31T07:52:56.090858+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1609557314310996"
+    "1610576654209062",
+    "1609892360944158"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-29_最近看到中文媒體轉載-美國財經節目Mad-Money主持者Jim-Cramer著作How-to-Make-Money-in-Any-Market的部分內容其中充.md"
+    "data/綠角財經筆記/2026-12-30_昨天看到財富階梯The-Wealth-Ladder-作者Nick-Maggiulli在2026的最後一篇發文標題是The-End-of-An-Era一個時代的終.md",
+    "data/綠角財經筆記/2026-12-30_The-Power-of-Passive-Investing的作者用專章分析既然指數化投資是個那麼好的選擇為什麼那麼多投資人仍執意進行主動投資呢.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61564607679559",
   "final_url": "https://www.facebook.com/profile.php?id=61564607679559",
-  "fetched_at_utc": "2026-12-30T07:49:35.890662+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:21.871983+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "122215862534486922",
-    "122215839416486922",
-    "122215806596486922"
+    "122215970168486922",
+    "122215969352486922",
+    "122215966574486922"
   ],
   "new_markdown_files": [
-    "data/美股老司機 3.0/2026-12-30_Salesforce-董事長兼-CEO-Marc-Benioff-和美軍印太司令部司令-Samuel-J.-Paparo-上將在-2026-年-12-月-24.md",
-    "data/美股老司機 3.0/2026-12-30_超級比一比.md",
-    "data/美股老司機 3.0/2026-12-29_超級比一比.md"
+    "data/美股老司機 3.0/2026-12-31_諾哥.md",
+    "data/美股老司機 3.0/2026-12-31_小朋友賬號.md",
+    "data/美股老司機 3.0/2026-12-31_二十四節氣.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股老司機 3.0",

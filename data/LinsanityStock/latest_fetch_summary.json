@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-30T07:50:02.921587+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:40.993050+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1727526189417881",
-    "1726997726137394"
+    "1728729825964184"
   ],
   "new_markdown_files": [
-    "data/LinsanityStock/2026-12-30_這一波PCB相關個股算是AI零組件的重災區之一而之前12月初日本載板大廠揖斐電的CEO接受彭博專訪時表示目前產能已經被預訂至2035年根據研調機構預測由於主流晶.md",
-    "data/LinsanityStock/2026-12-29_據外電消息輝達Nvidia計劃於下周CES期間發布Nemotron-AI模型直接對標Anthropic該模型據稱將向企業開放模型權重並主打降低營運成本提升Tok.md"
+    "data/LinsanityStock/2026-12-31_這個盤還是老話一句大漲大跌時記得反向思考打底需要一些時間做反覆測試.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",

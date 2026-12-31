@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2026-12-30T07:50:07.420395+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:44.094190+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1624596826369194",
-    "1622269509935259",
-    "1624474843048059"
+    "1625688972926646",
+    "1625661266262750",
+    "1625574926271384"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2026-12-30_一邊看-Netflix一邊滑朋友傳來的-IG-短影音上班開會寫文件還讓-AI-在背景跑任務.md",
-    "data/商業周刊商周.com/2026-12-30_全球化早已不只發生在跨國企業的會議室.md",
-    "data/商業周刊商周.com/2026-12-30_週休三日還有移工年薪破百萬連員工自願離職老闆都會送上一筆感謝金.md"
+    "data/商業周刊商周.com/2026-12-31_台達電創辦人鄭崇華辭世享耆壽92歲.md",
+    "data/商業周刊商周.com/2026-12-31_AI輔導百工百業度過轉型痛點在各自的舞台上各放異彩經濟部舉辦AI轉型百強頒獎典禮從逾四百件案例中選出橫跨37種行業的100家標竿企業其中超過七成是中小企業.md",
+    "data/商業周刊商周.com/2026-12-31_台股封關日早盤一度跌逾550點中華資安安碁資訊邁達特等資安股卻逆勢漲停.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

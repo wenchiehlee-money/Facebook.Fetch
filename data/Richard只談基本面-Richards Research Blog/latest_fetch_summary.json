@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=100054201473657",
   "final_url": "https://www.facebook.com/profile.php?id=100054201473657",
-  "fetched_at_utc": "2026-12-30T07:49:23.817658+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:13.848684+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,13 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 1,
-  "new_post_count": 1,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1718940419922657"
+    "1719824676500898",
+    "1719330899883609",
+    "1719306509886048"
   ],
   "new_markdown_files": [
-    "data/Richard只談基本面-Richards Research Blog/2026-12-30_DC-Gap現象.md"
+    "data/Richard只談基本面-Richards Research Blog/2026-12-31_1.根據數發部新聞公布被駭客繞過的身份驗證程式由A資服廠商開發B資服廠商營運七月上線前B廠商自行進行源碼資安檢測沒發現弱點九月數發部委託國內專業資安C公司程式資.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-30_各位同仁以後有正當理由睡覺了.md",
+    "data/Richard只談基本面-Richards Research Blog/2026-12-30_外界目前只能确认攻击者在测试环境里停留了整整两天时间对于习惯了严谨审计的谷歌以及-AI-行业安全审计人员来说看不清资产流失的完整边界往往比直接看到损失更加焦虑毕.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Richard只談基本面-Richards Research Blog",
@@ -24,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 2 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

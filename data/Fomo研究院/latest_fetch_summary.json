@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-30T07:49:10.423440+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:04.686868+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "122211032246771552",
-    "122210952200771552"
+    "122211127862771552",
+    "122211052646771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-30_快跨年了逼自己做了件一直想偷懶逃避的事.md",
-    "data/Fomo研究院/2026-12-29_美國炸了古巴你的持股會受影響嗎.md"
+    "data/Fomo研究院/2026-12-31_2026-年美股最現實的一課同一檔股票同一年買進年初進場的人可能賺了幾倍年中追進去的人卻已經虧掉七成.md",
+    "data/Fomo研究院/2026-12-30_2026-倒數第二天終於把2027-十大展望交稿了.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

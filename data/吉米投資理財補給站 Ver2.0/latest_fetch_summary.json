@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2026-12-30T07:49:31.963576+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:19.449338+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122243486330502956",
-    "122243408984502956",
-    "122243406482502956"
+    "122243504762502956"
   ],
   "new_markdown_files": [
-    "data/吉米投資理財補給站 Ver2.0/2026-12-30_Cerebras-三大雲端巨頭到位AI-推論需求正在升溫.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-29_NVIDIA雲端算力需求仍是主引擎.md",
-    "data/吉米投資理財補給站 Ver2.0/2026-12-29_SpaceX-將成為-2027-年-AI-基礎建設的重要推手.md"
+    "data/吉米投資理財補給站 Ver2.0/2026-12-30_NAND-下一波成長動能可能來自-AI-Agent-與實體-AI.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",

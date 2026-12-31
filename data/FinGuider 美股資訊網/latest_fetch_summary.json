@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2026-12-30T07:48:52.004555+00:00",
+  "fetched_at_utc": "2026-12-31T07:52:53.157647+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1677575527745921",
-    "1677401501096657",
-    "1677329934437147"
+    "1678746500962157",
+    "1678566207646853",
+    "1678507034319437"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2026-12-30_三星電子本季跌約-34韓股恐創-26-年最差一季.md",
-    "data/FinGuider 美股資訊網/2026-12-30_Google-擴大-TPU-對外供應AWS-B200-預約價再漲-10.md",
-    "data/FinGuider 美股資訊網/2026-12-30_SpaceXSPCX申請部署-605-顆-Lunarlink-衛星將通訊服務拓展至月球.md"
+    "data/FinGuider 美股資訊網/2026-12-31_美國公布加密演算法汰換時程資安股逆勢上漲比特幣開發者達成妥協幣價一度突破-5.1-萬美元.md",
+    "data/FinGuider 美股資訊網/2026-12-31_紐約時報12-月-30-日報導SpaceXSPCX工程師一年多來持續利用-AnthropicANT的-Claude-改良-Grok雙方爆發爭議後SpaceX-與.md",
+    "data/FinGuider 美股資訊網/2026-12-31_聯準會紀要兩位與會者曾考慮一次升-2-碼.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

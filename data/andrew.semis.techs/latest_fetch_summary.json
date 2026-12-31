@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/andrew.semis.techs",
   "final_url": "https://www.facebook.com/andrew.semis.techs",
-  "fetched_at_utc": "2026-12-30T07:49:57.982181+00:00",
+  "fetched_at_utc": "2026-12-31T07:53:37.340458+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1734987594651379"
+    "1736013551215450"
   ],
   "new_markdown_files": [
-    "data/andrew.semis.techs/2026-12-30_Google-自研-TPU-可從內部資產擴展為可外租資產多租戶編譯互連記憶體與先進封裝有潛在受惠但需核實平台世代與具名供應訂單目前雖然-Cruxs-0.5GW.md"
+    "data/andrew.semis.techs/2026-12-31_昨天我們才出報告分析谷歌雲業務擴大銷售TPU透過Crux外租2027年0.5GW的75算力給Meta之前也透過博通外租1612億美元5年算力每年約2GW算力給A.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/andrew.semis.techs",

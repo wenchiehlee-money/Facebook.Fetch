@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/stocksardine",
   "final_url": "https://www.facebook.com/stocksardine",
-  "fetched_at_utc": "2026-12-30T07:49:02.806102+00:00",
+  "fetched_at_utc": "2026-12-31T07:52:59.246024+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1662923845873698",
+    "1662783489221067",
+    "1662685069230909"
+  ],
+  "new_markdown_files": [
+    "data/股魚/2026-12-31_OverBooking重複下單的鬼故事又來了最近一次發生的時間點是在2022年左右的科技業庫存調整當時發生產能供不應求導致客戶透過超額下單來取得足夠的數量.md",
+    "data/股魚/2026-12-31_發行滿一年的主動式ETF只有00985A-擊敗了大盤.md",
+    "data/股魚/2026-12-31_別再把投資當集點卡滿手重複-ETF只會讓你大盤回檔時一起痛.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/股魚",
   "notes": [

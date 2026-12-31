@@ -4,22 +4,22 @@ title: "最近看到中文媒體轉載 美國財經節目Mad Money主持者Jim C
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid026UAgz7MKzqo1QhaAMmbaHPVtbk4xnKNkfBSRjWU1TcVUCekF6xfh2hc7EpNZeVbcl"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid02vXW4wiy9gkvYFLoxjgo48PfrRPHzvbdWoUSLaMV7d6G6BkrqSLyQA3koQr3MYycl"
 creation_time_utc: "2026-12-29T23:45:02+00:00"
-fetched_at_utc: "2026-12-30T07:48:56.381808+00:00"
+fetched_at_utc: "2026-12-31T07:52:56.090858+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938076020_1609171161016278_1048444261330361869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ctZN0Fj7_GkQ7kNvwHAY6Kf&_nc_oc=AdqQ6d8xHiTYIGIxARkOGRo-sBD87z_DlxThB1H7PEhZAs5YjZyj__okOo5SnBorKSI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Unj3TwgMjQflNxbq9qyr1Q&_nc_ss=7932e&oh=00_AQZHQ-c3Q8oRqcp5BkRswX1o_--00ogFTFHVIwMqgKxi_Q&oe=6B3A7658"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMjZVQWd6N01LenFvMVFoYUFNbWJhSFBWdGJrNHhuS05rZkJTUmpXVTFUY1ZVQ2VrRjZ4ZmgyaGM3RXBOWmVWYmNs"
+image_url: "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938076020_1609171161016278_1048444261330361869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ownaql-B0ZAQ7kNvwGOsZJ4&_nc_oc=Adqs4euN7qcb_GN5O7QUd7XqtdrDCdGjY8WWz4dWIvzAvBJlslcrMFRn5bimQOWcZ8c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQbN3eN2ecVtIU1id7Uz8IE-28_n6Vb60OakOea8JueoXg&oe=6B3BC7D8"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnZYVzR3aXk5Z2t2WUZMb3hqZ280OFBmclJQSHp2YmRXb1VTTGFNVjdkNkc2QmtycVNMeVFBM2tvUXIzTVl5Y2w="
 page_canonical_url: ""
 ---
 
 # 最近看到中文媒體轉載 美國財經節目Mad Money主持者Jim Cramer著作，”How to Make Money in Any Market”的部分內容。其中充滿各種對指數化投資的錯誤認知。本文進行討論。
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid026UAgz7MKzqo1QhaAMmbaHPVtbk4xnKNkfBSRjWU1TcVUCekF6xfh2hc7EpNZeVbcl
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid02vXW4wiy9gkvYFLoxjgo48PfrRPHzvbdWoUSLaMV7d6G6BkrqSLyQA3koQr3MYycl
 
-![最近看到中文媒體轉載 美國財經節目Mad Money主持者Jim Cramer著作，”How to Make Money in Any Market”的部分內容。其中充滿各種對指數化投資的錯誤認知。本文進行討論。](https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938076020_1609171161016278_1048444261330361869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ctZN0Fj7_GkQ7kNvwHAY6Kf&_nc_oc=AdqQ6d8xHiTYIGIxARkOGRo-sBD87z_DlxThB1H7PEhZAs5YjZyj__okOo5SnBorKSI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Unj3TwgMjQflNxbq9qyr1Q&_nc_ss=7932e&oh=00_AQZHQ-c3Q8oRqcp5BkRswX1o_--00ogFTFHVIwMqgKxi_Q&oe=6B3A7658)
+![最近看到中文媒體轉載 美國財經節目Mad Money主持者Jim Cramer著作，”How to Make Money in Any Market”的部分內容。其中充滿各種對指數化投資的錯誤認知。本文進行討論。](https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938076020_1609171161016278_1048444261330361869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ownaql-B0ZAQ7kNvwGOsZJ4&_nc_oc=Adqs4euN7qcb_GN5O7QUd7XqtdrDCdGjY8WWz4dWIvzAvBJlslcrMFRn5bimQOWcZ8c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQbN3eN2ecVtIU1id7Uz8IE-28_n6Vb60OakOea8JueoXg&oe=6B3BC7D8)
 最近看到中文媒體轉載 美國財經節目Mad Money主持者Jim Cramer著作，”How to Make Money in Any Market”的部分內容。其中充滿各種對指數化投資的錯誤認知。本文進行討論。
 
 首先文中提到:
@@ -72,7 +72,7 @@ Jim Cramer說:”另一種也是同樣真實的風險，那就是錯過長期下
 
 這些高報酬的股票數量太少。主動選股的風險之一，就是非常可能錯過這些大漲的股票。
 
-Jim Cramer說自己不是指數化投資的傳教士，這真的是太看得其自己了。他連指數化投資的基本道理都不懂，卻將自己的錯誤觀念寫進書裡。不僅在美國傳播錯誤觀念，現在還翻譯成中文版，要在台灣散布。
+Jim Cramer說自己不是指數化投資的傳教士，這真的是太看得起自己了。他連指數化投資的基本道理都不懂，卻將自己的錯誤觀念寫進書裡。不僅在美國傳播錯誤觀念，現在還翻譯成中文版，要在台灣散布。
 
 他其實是指數化投資的汙衊者。讓許多讀者與投資者，產生錯誤印象，失去了一個使用非常好的投資工具的機會。
 
