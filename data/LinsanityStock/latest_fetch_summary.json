@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/LinsanityStock",
   "final_url": "https://www.facebook.com/LinsanityStock",
-  "fetched_at_utc": "2026-12-31T07:53:40.993050+00:00",
+  "fetched_at_utc": "2027-01-01T08:04:09.099055+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1728729825964184"
-  ],
-  "new_markdown_files": [
-    "data/LinsanityStock/2026-12-31_這個盤還是老話一句大漲大跌時記得反向思考打底需要一些時間做反覆測試.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/LinsanityStock",
   "notes": [

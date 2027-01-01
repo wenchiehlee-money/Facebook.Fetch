@@ -4,22 +4,22 @@ title: "昨天看到《財富階梯》(The Wealth Ladder) 作者Nick Maggiulli�
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid02p7MGaabQa4N8mK5mzfr6cRzLvGMrCeN9LG8y4Cb9EqLVz6PmD7XjPeaytQkbhCo3l"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0kZi5fQy3j2kssungu4tmXfh1DqQtyccnJ9ixDn4ug6VrVduXZDUbNUniNbbprggCl"
 creation_time_utc: "2026-12-30T23:38:03+00:00"
-fetched_at_utc: "2026-12-31T07:52:56.090858+00:00"
+fetched_at_utc: "2027-01-01T08:03:07.066898+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/940719583_1610183084248419_4348769536451517985_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H52pBibWe6sQ7kNvwFL-BZ0&_nc_oc=Adr52Mex1fw6Iddekbjdm6DOWyTbPf7n068mynxJ8sRvKdFuFT7iWZHfe9j6Wx9KVBU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQbH8ibbT2q3c6AQnPuXHQlKYqqlQ1OBZe0RUAHX8V3U-g&oe=6B3BEEA5"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwMnA3TUdhYWJRYTROOG1LNW16ZnI2Y1J6THZHTXJDZU45TEc4eTRDYjlFcUxWejZQbUQ3WGpQZWF5dFFrYmhDbzNs"
+image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/940719583_1610183084248419_4348769536451517985_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H52pBibWe6sQ7kNvwHGhPSm&_nc_oc=Adqgb3zkDJ4qr4wLmWdKxGiClUU185VZnoE7hOkwtfpV5582IGP00MsUREx5YOYmS4Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=vIh7stS1ih4eNF2rzUWZ6A&_nc_ss=7932e&oh=00_AQbsdKEtJUFEIRNcHExztOZTwSYUfGrR146rvPG-lgLt6Q&oe=6B3D4025"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwa1ppNWZReTNqMmtzc3VuZ3U0dG1YZmgxRHFRdHljY25KOWl4RG40dWc2VnJWZHVYWkRVYk5VbmlOYmJwcmdnQ2w="
 page_canonical_url: ""
 ---
 
 # 昨天看到《財富階梯》(The Wealth Ladder) 作者Nick Maggiulli在2026的最後一篇發文。標題是”The End of An Era”。一個時代的終結。
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid02p7MGaabQa4N8mK5mzfr6cRzLvGMrCeN9LG8y4Cb9EqLVz6PmD7XjPeaytQkbhCo3l
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0kZi5fQy3j2kssungu4tmXfh1DqQtyccnJ9ixDn4ug6VrVduXZDUbNUniNbbprggCl
 
-![昨天看到《財富階梯》(The Wealth Ladder) 作者Nick Maggiulli在2026的最後一篇發文。標題是”The End of An Era”。一個時代的終結。](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/940719583_1610183084248419_4348769536451517985_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H52pBibWe6sQ7kNvwFL-BZ0&_nc_oc=Adr52Mex1fw6Iddekbjdm6DOWyTbPf7n068mynxJ8sRvKdFuFT7iWZHfe9j6Wx9KVBU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQbH8ibbT2q3c6AQnPuXHQlKYqqlQ1OBZe0RUAHX8V3U-g&oe=6B3BEEA5)
+![昨天看到《財富階梯》(The Wealth Ladder) 作者Nick Maggiulli在2026的最後一篇發文。標題是”The End of An Era”。一個時代的終結。](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/940719583_1610183084248419_4348769536451517985_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H52pBibWe6sQ7kNvwHGhPSm&_nc_oc=Adqgb3zkDJ4qr4wLmWdKxGiClUU185VZnoE7hOkwtfpV5582IGP00MsUREx5YOYmS4Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=vIh7stS1ih4eNF2rzUWZ6A&_nc_ss=7932e&oh=00_AQbsdKEtJUFEIRNcHExztOZTwSYUfGrR146rvPG-lgLt6Q&oe=6B3D4025)
 昨天看到《財富階梯》(The Wealth Ladder) 作者Nick Maggiulli在2026的最後一篇發文。標題是”The End of An Era”。一個時代的終結。
 
 文章主要講述他這十年來部落格寫作的點滴。他發現自己網站的流量從2025開始明顯下降。

@@ -4,22 +4,22 @@ title: "The Power of Passive Investing的作者用專章分析，既然指數化
 page_title: ""
 requested_url: "https://www.facebook.com/GreenHornFans"
 final_url: "https://www.facebook.com/GreenHornFans"
-post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid0cdAnwXcLx1jmZhMiLYewiop9yP7b6g1xoCvgeJCtiFFag2tmUe6RJzW9veGGHM7bl"
+post_url: "https://www.facebook.com/GreenHornFans/posts/pfbid02fzeyZYxxyhR7EZvYYRNTpjyAKX4ew1X9sCTGgT5qJkeJwwFHyvMXM2tuCwQLANt7l"
 creation_time_utc: "2026-12-30T08:27:16+00:00"
-fetched_at_utc: "2026-12-31T07:52:56.090858+00:00"
+fetched_at_utc: "2027-01-01T08:03:07.066898+00:00"
 source: "public_graphql"
 attachment_type: "Photo"
 attachment_url: ""
-image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935770078_1609892204277507_1500631805914884007_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2-FgTE60PA0Q7kNvwEf4xtW&_nc_oc=Adp-BSg29LYME3KsM3qOvvKqURNpf0eMWAtCHy5KH6U2nKeKZeKIplmD2pBX7LubPo0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQYLkY6mBkiRU_IaYDWI8xW0Fu5KkUY8tcqIk00vgTjY1Q&oe=6B3BDB47"
-feedback_id: "ZmVlZGJhY2s6cGZiaWQwY2RBbndYY0x4MWptWmhNaUxZZXdpb3A5eVA3YjZnMXhvQ3ZnZUpDdGlGRmFnMnRtVWU2Ukp6Vzl2ZUdHSE03Ymw="
+image_url: "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935770078_1609892204277507_1500631805914884007_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pVi74NFIaJIQ7kNvwHENWkT&_nc_oc=AdpSas-w_Jg3XuV9KKeDon8zfYYJ5jDktpZzEFG2op5JpEzrnCCsbmt9cMROy5JYh5g&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=vIh7stS1ih4eNF2rzUWZ6A&_nc_ss=7932e&oh=00_AQbaKxpPgntnTCqAPS2-X8tadof64bGlpA-N4WpoPyIlOw&oe=6B3D2CC7"
+feedback_id: "ZmVlZGJhY2s6cGZiaWQwMmZ6ZXlaWXh4eWhSN0VadllZUk5UcGp5QUtYNGV3MVg5c0NUR2dUNXFKa2VKd3dGSHl2TVhNMnR1Q3dRTEFOdDds"
 page_canonical_url: ""
 ---
 
 # The Power of Passive Investing的作者用專章分析，既然指數化投資是個那麼好的選擇，為什麼那麼多投資人仍執意進行主動投資呢?
 
-原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid0cdAnwXcLx1jmZhMiLYewiop9yP7b6g1xoCvgeJCtiFFag2tmUe6RJzW9veGGHM7bl
+原文連結: https://www.facebook.com/GreenHornFans/posts/pfbid02fzeyZYxxyhR7EZvYYRNTpjyAKX4ew1X9sCTGgT5qJkeJwwFHyvMXM2tuCwQLANt7l
 
-![The Power of Passive Investing的作者用專章分析，既然指數化投資是個那麼好的選擇，為什麼那麼多投資人仍執意進行主動投資呢?](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935770078_1609892204277507_1500631805914884007_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2-FgTE60PA0Q7kNvwEf4xtW&_nc_oc=Adp-BSg29LYME3KsM3qOvvKqURNpf0eMWAtCHy5KH6U2nKeKZeKIplmD2pBX7LubPo0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=GxnVEG5AQFR8K_ecIWKyQw&_nc_ss=7932e&oh=00_AQYLkY6mBkiRU_IaYDWI8xW0Fu5KkUY8tcqIk00vgTjY1Q&oe=6B3BDB47)
+![The Power of Passive Investing的作者用專章分析，既然指數化投資是個那麼好的選擇，為什麼那麼多投資人仍執意進行主動投資呢?](https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935770078_1609892204277507_1500631805914884007_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pVi74NFIaJIQ7kNvwHENWkT&_nc_oc=AdpSas-w_Jg3XuV9KKeDon8zfYYJ5jDktpZzEFG2op5JpEzrnCCsbmt9cMROy5JYh5g&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=vIh7stS1ih4eNF2rzUWZ6A&_nc_ss=7932e&oh=00_AQbaKxpPgntnTCqAPS2-X8tadof64bGlpA-N4WpoPyIlOw&oe=6B3D2CC7)
 The Power of Passive Investing的作者用專章分析，既然指數化投資是個那麼好的選擇，為什麼那麼多投資人仍執意進行主動投資呢?
 
 作者條列出三種可能。一是不知者，一是反對者，另一則是拖延者。

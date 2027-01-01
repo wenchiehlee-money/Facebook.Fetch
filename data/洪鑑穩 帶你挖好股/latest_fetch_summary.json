@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/iqvalue",
   "final_url": "https://www.facebook.com/iqvalue",
-  "fetched_at_utc": "2026-12-31T07:53:33.956088+00:00",
+  "fetched_at_utc": "2027-01-01T08:03:58.488338+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,16 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1651969373611506",
-    "1651959993612444"
+    "1653286733479770",
+    "1653010753507368",
+    "1652989693509474"
   ],
   "new_markdown_files": [
-    "data/洪鑑穩 帶你挖好股/2026-12-30_美國銀行股示警2027衰退風險怎麼看.md",
-    "data/洪鑑穩 帶你挖好股/2026-12-30_不投資股票光靠薪水很難致富.md"
+    "data/洪鑑穩 帶你挖好股/2027-01-01_前-SEC-主席根斯勒警告AI-已形成泡沫股市恐提前見頂.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-31_資服股3天漲17.48為什麼上漲家數從11家縮到7家.md",
+    "data/洪鑑穩 帶你挖好股/2026-12-31_台股封關跌241點為什麼過半股票反而上漲.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/洪鑑穩 帶你挖好股",

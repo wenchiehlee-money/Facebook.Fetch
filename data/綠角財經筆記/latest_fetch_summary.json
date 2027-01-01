@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2026-12-31T07:52:56.090858+00:00",
+  "fetched_at_utc": "2027-01-01T08:03:07.066898+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1610576654209062",
-    "1609892360944158"
+    "1611747637425297"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-30_昨天看到財富階梯The-Wealth-Ladder-作者Nick-Maggiulli在2026的最後一篇發文標題是The-End-of-An-Era一個時代的終.md",
-    "data/綠角財經筆記/2026-12-30_The-Power-of-Passive-Investing的作者用專章分析既然指數化投資是個那麼好的選擇為什麼那麼多投資人仍執意進行主動投資呢.md"
+    "data/綠角財經筆記/2026-12-31_注意力商人這本書的核心主題在於人的注意力是一種很有價值的商品注意力商人就是收割人們的注意力然後將其轉售出去的業者.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

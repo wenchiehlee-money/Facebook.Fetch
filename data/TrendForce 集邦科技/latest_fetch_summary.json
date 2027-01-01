@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2026-12-31T07:53:48.203178+00:00",
+  "fetched_at_utc": "2027-01-01T08:04:16.253707+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,12 +12,12 @@
   "checked_post_count": 3,
   "new_post_count": 2,
   "new_post_ids": [
-    "1605587354925017",
-    "1605542744929478"
+    "1607928704690882",
+    "1606706931479726"
   ],
   "new_markdown_files": [
-    "data/TrendForce 集邦科技/2026-12-30_2027年第一季MLCC合約價從持平到季增逾30供應商定價出現分歧A-I規格仍有供給缺口兩大龍頭如何對ODM客戶以控量取代漲價TrendForce-解析2027.md",
-    "data/TrendForce 集邦科技/2026-12-30_來自-TrendForce-的-NAND_Flash-每週現貨均價比較圖.md"
+    "data/TrendForce 集邦科技/2027-01-01_不拚擴產三星與SK海力士2027年聚焦NAND製程轉換.md",
+    "data/TrendForce 集邦科技/2026-12-31_光通訊零組件全面吃緊1.6T-光模組-成本大漲2026-年第四季三吋-InP-基板已升至-2025-年同期的-3.56-倍mSAP-光模組-PCB-全年累計漲幅.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",

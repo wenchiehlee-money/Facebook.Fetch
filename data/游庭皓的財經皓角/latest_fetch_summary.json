@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2026-12-31T07:52:47.419122+00:00",
+  "fetched_at_utc": "2027-01-01T08:02:55.545424+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,17 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
-  "new_post_ids": [
-    "1498117535138958",
-    "1259333369991347",
-    "1259332399991444"
-  ],
-  "new_markdown_files": [
-    "data/游庭皓的財經皓角/2026-12-31_20261231四還是正報酬美股四年牛市-2027AI-盛宴誰買單台美同步陷入錢荒電荒早晨財經速解讀.md",
-    "data/游庭皓的財經皓角/2026-12-30_AI基礎建設投資規模超越歷次工業革命市場預估2025年至2032年美國AI基礎建設投資將超過10兆美元平均每年相當於GDP的3.6遠高於1870年至1890年鐵.md",
-    "data/游庭皓的財經皓角/2026-12-30_股票賠錢消費疲軟台灣11月內需消費出現降溫跡象零售業營業額為4482億元年增僅0.4若排除汽機車零售業更轉為年減1.2.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [

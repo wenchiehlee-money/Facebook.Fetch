@@ -1,14 +1,10 @@
 {
   "requested_url": "https://www.facebook.com/saved/?list_id=10222174769398438&referrer=SAVE_DASHBOARD_NAVIGATION_PANEL",
-  "fetched_at_utc": "2026-12-31T07:52:42.443883+00:00",
+  "fetched_at_utc": "2027-01-01T08:02:46.369580+00:00",
   "list_title": "股票",
   "total_items": 9,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "10228792281752111"
-  ],
-  "new_markdown_files": [
-    "data/我的珍藏-股票/2026-12-31_Yahoo財經有一篇新聞寫交易人數急凍但是其實那一篇計算的交易人數是在聖誕節前一天本來人數就會比較少.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "posts_directory": "data/我的珍藏-股票"
 }

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2026-12-31T07:53:02.025857+00:00",
+  "fetched_at_utc": "2027-01-01T08:03:14.973828+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -9,15 +9,17 @@
     "image": null,
     "follower_count": null
   },
-  "checked_post_count": 2,
-  "new_post_count": 2,
+  "checked_post_count": 3,
+  "new_post_count": 3,
   "new_post_ids": [
-    "1627002066140391",
-    "1626248502882414"
+    "1628366542670610",
+    "1628289302678334",
+    "1627874196053178"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2026-12-31_今年的11份非農就業報告只有3份落在所有華爾街機構經濟學家的預測範圍內準確率不到三成4份偏高4份偏低.md",
-    "data/美股探路客/2026-12-30_歲末年終推算一下-2027-年-台積電-2330-的合理樂觀目標價.md"
+    "data/美股探路客/2027-01-01_ANT-Anthropic真是個毫無責任感沒有羞恥心的公司推出個工程團隊負責人寫個避重就輕的道歉聲明文意是自己披露的隱私事件實則是被抓包踢爆.md",
+    "data/美股探路客/2027-01-01_2026年SP-500指數收在7265.61距離1217貼文分析年底指數期權具強大磁吸效應的7250只差了15點.md",
+    "data/美股探路客/2026-12-31_幾個月前就移除Claude結果一查發現還是有來自Anthropic的第三方追蹤程式私下在運作蒐集了包含私人對話等資訊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",
@@ -26,7 +28,6 @@
     "本次已成功用公開 GraphQL 擷取到 3 篇貼文。",
     "目前腳本會優先使用公開 GraphQL timeline query；失敗時才退回 HTML 解析。",
     "如果公開查詢被 Facebook 調整或限制，可以改用登入後 Cookie 再抓一次。",
-    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。",
-    "已依中文至少 10 字規則排除 1 篇貼文。"
+    "既有文章會依最新解析結果重寫，並且會移除中文少於 80 字的貼文。"
   ]
 }

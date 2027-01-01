@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2026-12-31T07:52:50.568691+00:00",
+  "fetched_at_utc": "2027-01-01T08:02:59.859855+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "1486642326912741"
-  ],
-  "new_markdown_files": [
-    "data/行銷資料科學/2026-12-30_年終自評還在寫我很努力一年的-Excel-丟給-AI-三分鐘寫完.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",
   "notes": [

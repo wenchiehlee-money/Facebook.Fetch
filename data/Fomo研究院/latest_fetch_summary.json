@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2026-12-31T07:53:04.686868+00:00",
+  "fetched_at_utc": "2027-01-01T08:03:18.355152+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,14 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
+  "new_post_count": 1,
   "new_post_ids": [
-    "122211127862771552",
-    "122211052646771552"
+    "122211168374771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-31_2026-年美股最現實的一課同一檔股票同一年買進年初進場的人可能賺了幾倍年中追進去的人卻已經虧掉七成.md",
-    "data/Fomo研究院/2026-12-30_2026-倒數第二天終於把2027-十大展望交稿了.md"
+    "data/Fomo研究院/2026-12-31_2026-年的最後一天想跟你們聊幾句.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",
