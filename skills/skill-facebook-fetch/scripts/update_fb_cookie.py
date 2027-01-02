@@ -42,6 +42,7 @@ import json
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 import webbrowser
 from pathlib import Path
@@ -87,6 +88,16 @@ EXTENSION_INSTRUCTIONS = """
 # CDP WebSocket automatic extraction
 # ---------------------------------------------------------------------------
 
+def _is_facebook_url(url: str) -> bool:
+    host = (urllib.parse.urlparse(url or "").hostname or "").lower()
+    return host == "facebook.com" or host.endswith(".facebook.com")
+
+
+def _is_facebook_domain(domain: str) -> bool:
+    host = (domain or "").strip().lstrip(".").lower()
+    return host == "facebook.com" or host.endswith(".facebook.com")
+
+
 def try_auto_extract_via_cdp() -> tuple[str, str] | None:
     """Attempt to extract cookies and fb_dtsg via local Chrome CDP port 9222."""
     print(CDP_INSTRUCTIONS.strip())
@@ -99,7 +110,7 @@ def try_auto_extract_via_cdp() -> tuple[str, str] | None:
 
     fb_page = None
     for p in pages:
-        if "facebook.com" in p.get("url", ""):
+        if _is_facebook_url(p.get("url", "")):
             fb_page = p
             break
     if not fb_page and pages:
@@ -200,7 +211,7 @@ def _parse_cookie_editor_json(path: Path) -> dict[str, str] | None:
     return {
         c["name"]: c["value"]
         for c in data
-        if "facebook.com" in c.get("domain", "")
+        if _is_facebook_domain(c.get("domain", ""))
     } or None
 
 

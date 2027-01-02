@@ -194,8 +194,10 @@ def is_post_like_dict(node: dict[str, Any]) -> bool:
     if not keys.intersection(signal_keys):
         return False
     url_value = node.get("post_url") or node.get("wwwURL") or node.get("url")
-    if isinstance(url_value, str) and "facebook.com" in url_value:
-        return True
+    if isinstance(url_value, str):
+        host = (parse.urlparse(url_value).hostname or "").lower()
+        if host == "facebook.com" or host.endswith(".facebook.com"):
+            return True
     if "creation_time" in node and (
         "message" in node or "feedback" in node or "post_id" in node
     ):
