@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/bwnet.fans",
   "final_url": "https://www.facebook.com/bwnet.fans",
-  "fetched_at_utc": "2027-01-01T08:04:12.343622+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:56.165164+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1627085542786989",
-    "1626983999463810",
-    "1626928692802674"
+    "1628136422681901",
+    "1628014952694048",
+    "1627269819435228"
   ],
   "new_markdown_files": [
-    "data/商業周刊商周.com/2027-01-01_論技術指標拍立得幾乎每一項都不如智慧型手機畫質更差相紙更貴還要等一段時間才顯影但就是這樣又慢又貴的相機反而成為新寵.md",
-    "data/商業周刊商周.com/2027-01-01_我不准你用我的產品美中歐啟動AI貿易戰.md",
-    "data/商業周刊商周.com/2027-01-01_預售屋解約潮狂燒基隆卻出現6字頭建案花蓮屏東也有建案衝上4字頭.md"
+    "data/商業周刊商周.com/2027-01-02_過去一年你有多少次和朋友說改天一起吃飯最後卻遲遲沒有約成.md",
+    "data/商業周刊商周.com/2027-01-02_我還是回家躺一下身體比較舒服.md",
+    "data/商業周刊商周.com/2027-01-01_對標米其林拒絕被叫吃到飽饗賓怎麼把Buffet做成百億生意懂商業看商周Ep.182.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/商業周刊商周.com",

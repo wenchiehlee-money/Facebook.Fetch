@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/intleconobserve",
   "final_url": "https://www.facebook.com/intleconobserve",
-  "fetched_at_utc": "2027-01-01T08:03:33.006056+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:24.598761+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1715554423262512",
-    "1715343946616893",
-    "1714754183342536"
+    "1716695746481713",
+    "1716481453169809",
+    "1716382576513030"
   ],
   "new_markdown_files": [
-    "data/IEObserve 國際經濟觀察/2027-01-01_馬斯克還特別強調說Grok-5每天都在進步Grok有明確的道路通往第一名而且不會因為用戶在處理AI相關工作而削弱能力.md",
-    "data/IEObserve 國際經濟觀察/2027-01-01_搞了很久的神秘Tesla終於放出Optimus人形機器人第三代出來.md",
-    "data/IEObserve 國際經濟觀察/2026-12-31_一路嘟到2027.md"
+    "data/IEObserve 國際經濟觀察/2027-01-02_黃仁勳被拍到在戶外炒飯.md",
+    "data/IEObserve 國際經濟觀察/2027-01-02_美國今年將上任的民主黨眾議院議長主要議程暫停美國先進AI發展直到安全得到確保並支持強制獨立安全測試.md",
+    "data/IEObserve 國際經濟觀察/2027-01-01_2027天崩開局美國和以色列又開始對伊朗大規模空襲以色列目標刺殺最高領袖伊朗也開始還擊.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/IEObserve 國際經濟觀察",

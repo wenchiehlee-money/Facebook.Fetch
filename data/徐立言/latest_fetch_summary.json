@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/hsulylab",
   "final_url": "https://www.facebook.com/hsulylab",
-  "fetched_at_utc": "2027-01-01T08:03:46.381283+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:34.002565+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,14 +12,14 @@
   "checked_post_count": 3,
   "new_post_count": 3,
   "new_post_ids": [
-    "1476766377954845",
-    "1476684184629731",
-    "1475879781376838"
+    "1477775401187276",
+    "1477675564530593",
+    "1477189817912501"
   ],
   "new_markdown_files": [
-    "data/徐立言/2027-01-01_三星與SK海力士不擴NAND晶圓為何供應仍會增加.md",
-    "data/徐立言/2027-01-01_一則未有決定的消息為何足以改寫年結.md",
-    "data/徐立言/2026-12-31_你以為打工儲錢最穩陣37-年數據揭開美國-89-與-0.4-的財富分水嶺.md"
+    "data/徐立言/2027-01-02_沒有人在幕後操控機械人憑甚麼踢完一場球.md",
+    "data/徐立言/2027-01-02_一則未有決定的消息為何足以改寫年結.md",
+    "data/徐立言/2027-01-01_一道關稅把銅鎖進美國世界其他地方為何反而更缺銅.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/徐立言",

@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61573146584049",
   "final_url": "https://www.facebook.com/profile.php?id=61573146584049",
-  "fetched_at_utc": "2027-01-01T08:03:18.355152+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:10.160301+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,12 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
+  "new_post_count": 2,
   "new_post_ids": [
-    "122211168374771552"
+    "122211285902771552",
+    "122211268616771552"
   ],
   "new_markdown_files": [
-    "data/Fomo研究院/2026-12-31_2026-年的最後一天想跟你們聊幾句.md"
+    "data/Fomo研究院/2027-01-01_2027和自己說過今年要有一個新突破往影音發展.md",
+    "data/Fomo研究院/2027-01-01_2027-年第一天先寫一個很可能被打臉的看法也是一個我希望被打臉的看法.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/Fomo研究院",

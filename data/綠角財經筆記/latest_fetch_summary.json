@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/GreenHornFans",
   "final_url": "https://www.facebook.com/GreenHornFans",
-  "fetched_at_utc": "2027-01-01T08:03:07.066898+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:00.065914+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -12,10 +12,10 @@
   "checked_post_count": 3,
   "new_post_count": 1,
   "new_post_ids": [
-    "1611747637425297"
+    "1612990003967727"
   ],
   "new_markdown_files": [
-    "data/綠角財經筆記/2026-12-31_注意力商人這本書的核心主題在於人的注意力是一種很有價值的商品注意力商人就是收割人們的注意力然後將其轉售出去的業者.md"
+    "data/綠角財經筆記/2027-01-02_誰需要全球化投資組合.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/綠角財經筆記",

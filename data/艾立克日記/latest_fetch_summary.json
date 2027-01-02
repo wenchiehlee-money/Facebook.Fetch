@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61591563193133",
   "final_url": "https://www.facebook.com/profile.php?id=61591563193133",
-  "fetched_at_utc": "2027-01-01T08:04:20.432523+00:00",
+  "fetched_at_utc": "2027-01-02T07:41:03.187250+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,13 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 1,
-  "new_post_ids": [
-    "122159980905385439"
-  ],
-  "new_markdown_files": [
-    "data/艾立克日記/2027-01-01_年線還往上拉回就是買點37-年來像現在的-7-次全部都還有更低價-追蹤者.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/艾立克日記",
   "notes": [

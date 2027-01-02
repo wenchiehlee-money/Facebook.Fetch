@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/TrendForce.tw",
   "final_url": "https://www.facebook.com/TrendForce.tw",
-  "fetched_at_utc": "2027-01-01T08:04:16.253707+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:59.776299+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,15 +10,9 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 2,
-  "new_post_ids": [
-    "1607928704690882",
-    "1606706931479726"
-  ],
-  "new_markdown_files": [
-    "data/TrendForce 集邦科技/2027-01-01_不拚擴產三星與SK海力士2027年聚焦NAND製程轉換.md",
-    "data/TrendForce 集邦科技/2026-12-31_光通訊零組件全面吃緊1.6T-光模組-成本大漲2026-年第四季三吋-InP-基板已升至-2025-年同期的-3.56-倍mSAP-光模組-PCB-全年累計漲幅.md"
-  ],
+  "new_post_count": 0,
+  "new_post_ids": [],
+  "new_markdown_files": [],
   "removed_markdown_files": [],
   "posts_directory": "data/TrendForce 集邦科技",
   "notes": [

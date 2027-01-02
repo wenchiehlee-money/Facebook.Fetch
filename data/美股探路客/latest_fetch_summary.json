@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/raikk6",
   "final_url": "https://www.facebook.com/raikk6",
-  "fetched_at_utc": "2027-01-01T08:03:14.973828+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:07.202884+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,14 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 2,
   "new_post_ids": [
-    "1628366542670610",
-    "1628289302678334",
-    "1627874196053178"
+    "1629508955889702",
+    "1628950245945573"
   ],
   "new_markdown_files": [
-    "data/美股探路客/2027-01-01_ANT-Anthropic真是個毫無責任感沒有羞恥心的公司推出個工程團隊負責人寫個避重就輕的道歉聲明文意是自己披露的隱私事件實則是被抓包踢爆.md",
-    "data/美股探路客/2027-01-01_2026年SP-500指數收在7265.61距離1217貼文分析年底指數期權具強大磁吸效應的7250只差了15點.md",
-    "data/美股探路客/2026-12-31_幾個月前就移除Claude結果一查發現還是有來自Anthropic的第三方追蹤程式私下在運作蒐集了包含私人對話等資訊.md"
+    "data/美股探路客/2027-01-02_2027開年就重演2026的老劇本希望結果也如預期.md",
+    "data/美股探路客/2027-01-02_如果你花錢雇用的Agent拒絕執行指派的24小時工作理由是人類不願意做為什麼AI要做.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/美股探路客",

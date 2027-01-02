@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/profile.php?id=61565088683715",
   "final_url": "https://www.facebook.com/profile.php?id=61565088683715",
-  "fetched_at_utc": "2027-01-01T08:03:36.301839+00:00",
+  "fetched_at_utc": "2027-01-02T07:40:27.418873+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "122243768444502956",
+    "122243768120502956",
+    "122243766908502956"
+  ],
+  "new_markdown_files": [
+    "data/吉米投資理財補給站 Ver2.0/2027-01-01_Anthropic-執行長AI-正進入指數級加速階段超越人類能力的領域將快速擴大.md",
+    "data/吉米投資理財補給站 Ver2.0/2027-01-01_川普發表-2027-年新年賀詞美國將迎來歷史上最輝煌的一年.md",
+    "data/吉米投資理財補給站 Ver2.0/2027-01-01_新年快樂Happy-New-Year.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/吉米投資理財補給站 Ver2.0",
   "notes": [

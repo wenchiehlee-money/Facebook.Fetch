@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/MarketingDataScienceTMR",
   "final_url": "https://www.facebook.com/MarketingDataScienceTMR",
-  "fetched_at_utc": "2027-01-01T08:02:59.859855+00:00",
+  "fetched_at_utc": "2027-01-02T07:39:52.762851+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,15 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 2,
+  "new_post_ids": [
+    "1489090926667881",
+    "1488939263349714"
+  ],
+  "new_markdown_files": [
+    "data/行銷資料科學/2027-01-01_交換禮物不踩雷AI-幫你挑禮物Excel-保證不抽到自己.md",
+    "data/行銷資料科學/2027-01-01_Excel--AI-免費直播課.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/行銷資料科學",
   "notes": [

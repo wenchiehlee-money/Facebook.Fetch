@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/FinGuider",
   "final_url": "https://www.facebook.com/FinGuider",
-  "fetched_at_utc": "2027-01-01T08:03:03.307873+00:00",
+  "fetched_at_utc": "2027-01-02T07:39:56.313567+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,16 +10,12 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 3,
+  "new_post_count": 1,
   "new_post_ids": [
-    "1679745684195572",
-    "1679712780865529",
-    "1678854764284664"
+    "1680644967438977"
   ],
   "new_markdown_files": [
-    "data/FinGuider 美股資訊網/2027-01-01_美股連跌-4-天封關三大指數全年正報酬但個股分化.md",
-    "data/FinGuider 美股資訊網/2027-01-01_美國-ETF-新品快速增加前-11-月淨增-954-檔.md",
-    "data/FinGuider 美股資訊網/2026-12-31_美國精煉銅關稅-2027-年元旦起課-152028-年升至-30倫敦銅價盤中漲逾-9.md"
+    "data/FinGuider 美股資訊網/2027-01-02_你以為買大盤就是分散了嗎.md"
   ],
   "removed_markdown_files": [],
   "posts_directory": "data/FinGuider 美股資訊網",

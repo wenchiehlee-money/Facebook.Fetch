@@ -1,7 +1,7 @@
 {
   "requested_url": "https://www.facebook.com/yutinghaosfinance",
   "final_url": "https://www.facebook.com/yutinghaosfinance",
-  "fetched_at_utc": "2027-01-01T08:02:55.545424+00:00",
+  "fetched_at_utc": "2027-01-02T07:39:49.045281+00:00",
   "page": {
     "title": null,
     "description": null,
@@ -10,9 +10,17 @@
     "follower_count": null
   },
   "checked_post_count": 3,
-  "new_post_count": 0,
-  "new_post_ids": [],
-  "new_markdown_files": [],
+  "new_post_count": 3,
+  "new_post_ids": [
+    "1261594963098521",
+    "1261594029765281",
+    "1261591303098887"
+  ],
+  "new_markdown_files": [
+    "data/游庭皓的財經皓角/2027-01-01_台灣攝護腺癌首度超越肝癌衛福部最新癌症登記報告顯示2024年全台新增13萬9113名癌症患者較前一年增加1062人平均每天約有380人確診癌症每3分47秒就有1.md",
+    "data/游庭皓的財經皓角/2027-01-01_為何摩爾定律放緩台積電技術護城河反而擴大高盛發布年度半導體產業研究報告指出摩爾定律逐漸逼近物理極限並不代表算力需求停止成長而是產業將從單一晶片微縮轉向系統級技術.md",
+    "data/游庭皓的財經皓角/2027-01-01_IMF公布經濟展望台灣2026年經濟成長率預估高達10.7僅次於受惠於石油產業快速擴張成長率達22.3的蓋亞那位居全球第二亞洲第一超越吉爾吉斯的9越南的8.4及.md"
+  ],
   "removed_markdown_files": [],
   "posts_directory": "data/游庭皓的財經皓角",
   "notes": [
